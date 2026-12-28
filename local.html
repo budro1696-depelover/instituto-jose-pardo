@@ -133,7 +133,7 @@
 
             <div class="ns-portada ns-portada-compacta local-portada">
 
-                <img src="img/local/local-1.jpeg"
+                <img src="img/local/historia-antigua.png"
                      alt="Local institucional del Instituto José Pardo">
 
                 <div class="ns-overlay"></div>
@@ -205,9 +205,9 @@
 
                 <button class="local-foto local-foto-principal"
                         type="button"
-                        data-imagen="img/local/local-1.jpeg"
+                        data-imagen="img/local/patio.png"
                         aria-label="Ampliar fotografía 1">
-                    <img src="img/local/local-1.jpeg"
+                    <img src="img/local/patio.png"
                          alt="Vista principal del Instituto José Pardo"
                          loading="lazy">
                     <span><i class="fa-solid fa-expand"></i> Ver fotografía</span>
@@ -215,9 +215,9 @@
 
                 <button class="local-foto"
                         type="button"
-                        data-imagen="img/local/local-2.jpeg"
+                        data-imagen="img/local/cancha1.png"
                         aria-label="Ampliar fotografía 2">
-                    <img src="img/local/local-2.jpeg"
+                    <img src="img/local/cancha1.png"
                          alt="Instalaciones del Instituto José Pardo"
                          loading="lazy">
                     <span><i class="fa-solid fa-expand"></i> Ver fotografía</span>
@@ -225,9 +225,9 @@
 
                 <button class="local-foto"
                         type="button"
-                        data-imagen="img/local/local-3.jpeg"
+                        data-imagen="img/local/parque.png"
                         aria-label="Ampliar fotografía 3">
-                    <img src="img/local/local-3.jpeg"
+                    <img src="img/local/parque.png"
                          alt="Espacios institucionales"
                          loading="lazy">
                     <span><i class="fa-solid fa-expand"></i> Ver fotografía</span>
@@ -235,9 +235,9 @@
 
                 <button class="local-foto"
                         type="button"
-                        data-imagen="img/local/local-4.jpeg"
+                        data-imagen="img/local/pasillo.png"
                         aria-label="Ampliar fotografía 4">
-                    <img src="img/local/local-4.jpeg"
+                    <img src="img/local/pasillo.png"
                          alt="Ambientes del instituto"
                          loading="lazy">
                     <span><i class="fa-solid fa-expand"></i> Ver fotografía</span>
@@ -245,9 +245,9 @@
 
                 <button class="local-foto"
                         type="button"
-                        data-imagen="img/local/local-5.jpeg"
+                        data-imagen="img/local/cancha2.png"
                         aria-label="Ampliar fotografía 5">
-                    <img src="img/local/local-5.jpeg"
+                    <img src="img/local/cancha2.png"
                          alt="Infraestructura del Instituto José Pardo"
                          loading="lazy">
                     <span><i class="fa-solid fa-expand"></i> Ver fotografía</span>
@@ -258,31 +258,47 @@
         </div>
     </section>
 
-    <!-- UBICACIÓN -->
-    <section class="ns-seccion">
-        <div class="contenedor">
-            <div class="local-ubicacion">
+   
+<!-- UBICACIÓN -->
+<section class="ns-seccion">
+    <div class="contenedor">
+        <div class="local-ubicacion">
 
-                <div>
-                    <span class="ns-subtitulo">VISÍTANOS</span>
-                    <h2>Ubicación institucional</h2>
-                    <p>
-                        Av. Miguel Grau 620 - La Victoria,
-                        Lima - Perú.
-                    </p>
-                </div>
-
-                <a href="https://www.google.com/maps/search/?api=1&query=Instituto+Jose+Pardo+Av+Miguel+Grau+620+Lima"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn btn-primario">
-                    <i class="fa-solid fa-location-dot"></i>
-                    Cómo llegar
-                </a>
-
+            <div>
+                <span class="ns-subtitulo">VISÍTANOS</span>
+                <h2>Ubicación institucional</h2>
+                <p>
+                    Av. Miguel Grau 620 - La Victoria,
+                    Lima - Perú.
+                </p>
             </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Instituto+Jose+Pardo+Av+Miguel+Grau+620+Lima"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primario">
+                <i class="fa-solid fa-location-dot"></i>
+                Cómo llegar
+            </a>
+
         </div>
-    </section>
+
+        <!-- MINIMAPA GOOGLE MAPS -->
+        <div class="local-mapa">
+            <iframe
+                src="https://maps.google.com/maps?q=Instituto%20Jose%20Pardo%20Av%20Miguel%20Grau%20620%20La%20Victoria%20Lima&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="380"
+                style="border:0;"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación del Instituto José Pardo">
+            </iframe>
+        </div>
+
+    </div>
+</section>
 
     <!-- VISOR DE FOTOGRAFÍAS -->
     <div class="local-modal" id="visorLocal" hidden>

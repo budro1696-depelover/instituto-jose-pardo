@@ -207,3 +207,32 @@
         height: 36px;
     }
 }
+
+/* MAPA INSTITUCIONAL */
+.local-mapa {
+    width: 100%;
+    margin-top: 30px;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 25px rgba(13, 34, 51, 0.10);
+}
+
+.local-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 380px;
+    border: 0;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 768px) {
+    .local-mapa {
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+
+    .local-mapa iframe {
+        height: 280px;
+    }
+}
