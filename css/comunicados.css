@@ -1,0 +1,252 @@
+
+/* =====================================
+   COMUNICADOS INSTITUCIONALES
+===================================== */
+
+.comunicados-portada {
+    padding: 65px 0;
+    background: linear-gradient(120deg, #0d2233, #1b4669);
+    color: white;
+    border-bottom: 4px solid #eecd2f;
+}
+
+.comunicados-etiqueta {
+    color: #eecd2f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.comunicados-portada h1 {
+    margin: 12px 0;
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+.comunicados-portada p {
+    max-width: 650px;
+    line-height: 1.7;
+    color: #dce6ee;
+}
+
+.comunicados-seccion {
+    padding-top: 55px;
+    padding-bottom: 70px;
+}
+
+.comunicados-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.comunicados-titulo h2 {
+    color: #0d2233;
+    margin-top: 8px;
+}
+
+.comunicados-contador {
+    font-size: 13px;
+    color: #526174;
+    background: #eef2f6;
+    padding: 9px 14px;
+    border-radius: 20px;
+}
+
+/* =====================================
+   MOSAICO DE COMUNICADOS
+===================================== */
+
+.comunicados-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.comunicado-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    overflow: hidden;
+    background: white;
+    cursor: pointer;
+    aspect-ratio: 3 / 4;
+    box-shadow: 0 3px 12px rgba(13, 34, 51, .07);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.comunicado-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #f1f4f7;
+}
+
+.comunicado-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(13, 34, 51, .17);
+}
+
+.comunicado-ver {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 13px 5px;
+    background: rgba(13, 34, 51, .91);
+    color: white;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+
+.comunicado-card:hover .comunicado-ver,
+.comunicado-card:focus-visible .comunicado-ver {
+    opacity: 1;
+}
+
+/* =====================================
+   AMPLIAR IMAGEN AL CENTRO
+===================================== */
+
+.modal-comunicado {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .88);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-comunicado.activo {
+    display: flex;
+}
+
+.modal-comunicado img {
+    display: block;
+    max-width: 90%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+    background: white;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, .4);
+}
+
+.cerrar-comunicado {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.cerrar-comunicado:hover {
+    color: #eecd2f;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+    .comunicados-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+    }
+}
+
+/* =====================================
+   CELULAR
+===================================== */
+
+@media (max-width: 600px) {
+
+    .comunicados-portada {
+        padding: 42px 0;
+    }
+
+    .comunicados-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .comunicados-titulo {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .comunicado-ver {
+        opacity: 1;
+        padding: 9px 3px;
+        font-size: 10px;
+    }
+
+    .modal-comunicado {
+        padding: 10px;
+    }
+
+    .modal-comunicado img {
+        max-width: 96%;
+        max-height: 85vh;
+    }
+
+    .cerrar-comunicado {
+        top: 12px;
+        right: 18px;
+        font-size: 35px;
+    }
+}
+
+/* CONTENEDOR DE CADA COMUNICADO */
+.comunicado-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+/* BOTÓN DE LA IMAGEN */
+.comunicado-card {
+    font: inherit;
+    text-align: center;
+}
+
+/* DESCRIPCIÓN DEBAJO DE LA IMAGEN */
+.comunicado-descripcion {
+    margin: 0;
+    padding: 0 4px;
+    color: #0d2233;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+    .comunicado-descripcion {
+        font-size: 13px;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    .comunicado-descripcion {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+}

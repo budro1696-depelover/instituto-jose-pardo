@@ -1,0 +1,1487 @@
+
+/* =========================================
+   01. VARIABLES GENERALES
+========================================= */
+
+.pagina-mecatronica {
+
+    --ma-azul: #0d2233;
+    --ma-azul-claro: #1b4669;
+    --ma-amarillo: #eecd2f;
+    --ma-fondo: #f5f7fa;
+    --ma-blanco: #ffffff;
+    --ma-borde: #e0e6ed;
+    --ma-texto: #526174;
+
+}
+
+.pagina-mecatronica [hidden] {
+    display: none !important;
+}
+
+.pagina-mecatronica section[id] {
+    scroll-margin-top: 100px;
+}
+
+.ma-seccion {
+    padding: 35px 0;
+}
+
+.ma-fondo-claro {
+    background: var(--ma-fondo);
+}
+
+
+/* =========================================
+   02. PORTADA
+========================================= */
+
+.ma-hero {
+    padding: 18px 0;
+}
+
+.ma-migas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: var(--ma-texto);
+}
+
+.ma-migas a {
+    color: var(--ma-azul-claro);
+    text-decoration: none;
+}
+
+.ma-migas a:hover {
+    text-decoration: underline;
+}
+
+.ma-migas i {
+    font-size: 10px;
+}
+
+.ma-hero-portada {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 420px;
+    overflow: hidden;
+    border-radius: 14px;
+    background: var(--ma-azul);
+}
+
+.ma-hero-portada > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ma-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(13, 34, 51, .97) 0%,
+        rgba(13, 34, 51, .83) 40%,
+        rgba(13, 34, 51, .12) 100%
+    );
+}
+
+.ma-hero-contenido {
+    position: relative;
+    z-index: 1;
+    padding: 45px;
+    max-width: 650px;
+    color: white;
+}
+
+.ma-hero-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--ma-amarillo);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.ma-hero-contenido h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(34px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.ma-hero-contenido h1 span {
+    display: block;
+    color: var(--ma-amarillo);
+}
+
+.ma-hero-contenido p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #e2e8f0;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.ma-hero-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.ma-btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: white;
+    background: transparent;
+    border: 1px solid #ffffff90;
+    border-radius: 7px;
+    padding: 13px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.ma-btn-secundario:hover {
+    background: white;
+    color: var(--ma-azul);
+}
+
+
+/* =========================================
+   03. INFORMACIÓN GENERAL
+========================================= */
+
+.ma-info {
+    padding: 0 0 18px;
+}
+
+.ma-info-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.ma-info-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 12px;
+    border: 1px solid var(--ma-borde);
+    border-radius: 10px;
+    background: white;
+    transition: .3s ease;
+}
+
+.ma-info-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--ma-azul-claro);
+    box-shadow: 0 6px 18px #0d223310;
+}
+
+.ma-info-card > i {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: #eaf0f6;
+    color: var(--ma-azul-claro);
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.ma-info-card span {
+    color: var(--ma-texto);
+    font-size: 11px;
+}
+
+.ma-info-card h3 {
+    color: var(--ma-azul);
+    font-size: 13px;
+    margin: 4px 0 0;
+}
+
+
+/* =========================================
+   04. NAVEGACIÓN INTERNA
+========================================= */
+
+.ma-nav-interna {
+    background: white;
+    border-top: 1px solid var(--ma-borde);
+    border-bottom: 1px solid var(--ma-borde);
+}
+
+.ma-nav-interna .contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    overflow-x: auto;
+}
+
+.ma-nav-interna a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 15px 0;
+    white-space: nowrap;
+    color: var(--ma-azul);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    transition: .2s;
+}
+
+.ma-nav-interna a:hover,
+.ma-nav-interna a.activo {
+    border-bottom-color: var(--ma-amarillo);
+    color: var(--ma-azul-claro);
+}
+
+
+/* =========================================
+   05. TÍTULOS DE SECCIONES
+========================================= */
+
+.ma-titulo {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.ma-subtitulo {
+    display: block;
+    color: var(--ma-azul-claro);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.ma-titulo h2,
+.ma-perfil-texto h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.3;
+    color: var(--ma-azul);
+    margin-bottom: 12px;
+}
+
+.ma-titulo h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    border-radius: 4px;
+    background: var(--ma-amarillo);
+    margin: 12px auto;
+}
+
+.ma-titulo p,
+.ma-perfil-texto p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ma-texto);
+}
+
+
+/* =========================================
+   06. PERFIL PROFESIONAL
+========================================= */
+
+.ma-perfil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.ma-perfil-imagen {
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--ma-fondo);
+}
+
+.ma-perfil-imagen img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+}
+
+.ma-perfil-texto p {
+    margin-bottom: 12px;
+}
+
+.ma-habilidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.ma-habilidades > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px;
+    background: var(--ma-fondo);
+    border: 1px solid var(--ma-borde);
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ma-azul);
+}
+
+.ma-habilidades i {
+    color: var(--ma-azul-claro);
+}
+
+
+/* =========================================
+   07. CAMPO LABORAL
+========================================= */
+
+.ma-laboral-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.ma-laboral-card {
+    padding: 22px;
+    background: white;
+    border: 1px solid var(--ma-borde);
+    border-radius: 10px;
+    transition: .3s ease;
+}
+
+.ma-laboral-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--ma-azul-claro);
+    box-shadow: 0 8px 20px #0d223312;
+}
+
+.ma-laboral-card > i {
+    display: inline-grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    background: #eaf0f6;
+    color: var(--ma-azul-claro);
+    border-radius: 9px;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.ma-laboral-card h3 {
+    font-size: 16px;
+    color: var(--ma-azul);
+    margin-bottom: 8px;
+}
+
+.ma-laboral-card p {
+    color: var(--ma-texto);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   08. MÓDULOS FORMATIVOS
+========================================= */
+
+.ma-modulos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.ma-modulo {
+    position: relative;
+    padding: 25px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--ma-azul);
+    border-bottom: 4px solid var(--ma-amarillo);
+    color: white;
+    transition: .3s ease;
+}
+
+.ma-modulo:hover {
+    background: var(--ma-azul-claro);
+    transform: translateY(-4px);
+}
+
+.ma-modulo-numero {
+    position: absolute;
+    top: -15px;
+    right: 15px;
+    color: #ffffff15;
+    font-size: 65px;
+    font-weight: 800;
+}
+
+.ma-modulo > i {
+    color: var(--ma-amarillo);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.ma-modulo h3 {
+    position: relative;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.ma-modulo p {
+    position: relative;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #d5dce4;
+}
+
+
+/* =========================================
+   09. SELECTOR GENERAL DE MALLA
+========================================= */
+
+.ma-selector-principal {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--ma-amarillo);
+    background: var(--ma-azul);
+}
+
+.ma-selector-icono {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #ffffff15;
+    color: var(--ma-amarillo);
+    font-size: 28px;
+}
+
+.ma-selector-texto {
+    flex: 1;
+}
+
+.ma-selector-texto h3 {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.ma-selector-texto p {
+    color: #d5dce4;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ma-campo {
+    flex: 1;
+    min-width: 0;
+}
+
+.ma-campo label,
+.ma-label {
+    display: block;
+    color: var(--ma-azul);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.ma-selector-principal .ma-campo {
+    flex: 0 1 320px;
+}
+
+.ma-selector-principal label {
+    color: var(--ma-amarillo);
+}
+
+.ma-select {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 13px;
+    border: 1px solid #ccd6e0;
+    border-radius: 7px;
+    background: white;
+    color: var(--ma-azul);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    outline: none;
+}
+
+.ma-select:focus {
+    border-color: var(--ma-azul-claro);
+    box-shadow: 0 0 0 3px #1b466920;
+}
+
+select.ma-select {
+    cursor: pointer;
+}
+
+.ma-resumen-malla {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.ma-resumen-malla span {
+    padding: 8px 12px;
+    border: 1px solid #d8e2ec;
+    border-radius: 6px;
+    background: #eaf0f6;
+    color: var(--ma-azul-claro);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   10. TARJETAS DE SEMESTRES
+========================================= */
+
+.ma-semestres-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.ma-semestre {
+    overflow: hidden;
+    border: 1px solid var(--ma-borde);
+    border-radius: 10px;
+    background: white;
+    transition: .3s ease;
+}
+
+.ma-semestre:hover {
+    box-shadow: 0 8px 20px #0d223315;
+}
+
+.ma-semestre-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: var(--ma-azul);
+    color: white;
+    border-bottom: 3px solid var(--ma-amarillo);
+}
+
+.ma-semestre-numero {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 7px;
+    background: var(--ma-amarillo);
+    color: var(--ma-azul);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.ma-semestre-header h3 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.ma-cursos {
+    list-style: none;
+    padding: 6px 16px;
+    margin: 0;
+}
+
+.ma-cursos li {
+    position: relative;
+    padding: 12px 0 12px 21px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ma-azul);
+}
+
+.ma-cursos li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--ma-azul-claro);
+    font-weight: 800;
+}
+
+.ma-cursos li:last-child {
+    border-bottom: none;
+}
+
+.ma-pendiente {
+    padding: 20px;
+    text-align: center;
+    color: var(--ma-texto);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   11. FILTROS DE SÍLABOS
+========================================= */
+
+.ma-filtros {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 18px;
+    background: var(--ma-fondo);
+    border: 1px solid var(--ma-borde);
+    border-radius: 10px;
+}
+
+.ma-malla-activa {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid #ccd6e0;
+    border-radius: 7px;
+    background: #eaf0f6;
+    color: var(--ma-azul-claro);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   12. BIBLIOTECA DE SÍLABOS
+========================================= */
+
+.ma-biblioteca {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.ma-lista-panel {
+    overflow: hidden;
+    border: 1px solid var(--ma-borde);
+    border-radius: 10px;
+    background: white;
+}
+
+.ma-lista-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 53px;
+    padding: 14px;
+    background: var(--ma-azul);
+    color: white;
+}
+
+.ma-lista-header > i {
+    color: var(--ma-amarillo);
+}
+
+.ma-lista-header h3 {
+    flex: 1;
+    font-size: 13px;
+    margin: 0;
+}
+
+.ma-lista-header span {
+    padding: 4px 9px;
+    border-radius: 5px;
+    background: var(--ma-amarillo);
+    color: var(--ma-azul);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ma-lista-silabus {
+    max-height: 635px;
+    overflow-y: auto;
+}
+
+.ma-silabo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border-bottom: 1px solid var(--ma-borde);
+    transition: .2s ease;
+}
+
+.ma-silabo-item:hover {
+    background: var(--ma-fondo);
+}
+
+.ma-silabo-item:last-child {
+    border-bottom: none;
+}
+
+.ma-silabo-item.seleccionado {
+    background: #eaf0f6;
+    box-shadow: inset 4px 0 var(--ma-azul-claro);
+}
+
+.ma-icono-pdf {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 45px;
+    flex-shrink: 0;
+    background: #fff0f0;
+    color: #c62828;
+    border-radius: 7px;
+    font-size: 22px;
+}
+
+.ma-silabo-texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.ma-silabo-texto h4 {
+    color: var(--ma-azul);
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 0 4px;
+}
+
+.ma-silabo-texto span {
+    color: var(--ma-texto);
+    font-size: 11px;
+}
+
+.ma-ver-pdf {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 6px;
+    background: var(--ma-azul-claro);
+    color: white;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.ma-ver-pdf:hover {
+    background: var(--ma-azul);
+}
+
+.ma-ver-pdf:disabled {
+    background: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.ma-vacio {
+    padding: 30px 15px;
+    text-align: center;
+    color: var(--ma-texto);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   13. VISOR PDF
+========================================= */
+
+.ma-visor-pdf {
+    overflow: hidden;
+    min-width: 0;
+    border: 1px solid var(--ma-borde);
+    border-radius: 10px;
+    background: #e2e8f0;
+}
+
+.ma-visor-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 53px;
+    padding: 14px;
+    background: var(--ma-azul);
+    color: white;
+    font-size: 13px;
+}
+
+.ma-visor-header i {
+    color: var(--ma-amarillo);
+}
+
+.ma-visor-controles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    background: var(--ma-azul-claro);
+    color: white;
+}
+
+.ma-visor-controles button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 5px;
+    background: #ffffff20;
+    color: white;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.ma-visor-controles button:hover {
+    background: #ffffff40;
+}
+
+.ma-visor-controles button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+.ma-visor-controles span {
+    font-size: 12px;
+}
+
+.ma-separador {
+    width: 1px;
+    height: 24px;
+    background: #ffffff40;
+}
+
+.ma-visor-contenido {
+    height: 580px;
+    padding: 18px;
+    overflow: auto;
+}
+
+.ma-visor-contenido canvas {
+    display: block;
+    margin: 0 auto;
+    max-width: none;
+    background: white;
+    box-shadow: 0 3px 15px #00000025;
+}
+
+.ma-visor-mensaje {
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    text-align: center;
+    color: var(--ma-texto);
+    font-size: 14px;
+}
+
+.ma-visor-mensaje i {
+    color: #94a3b8;
+    font-size: 65px;
+}
+
+.ma-visor-pie {
+    padding: 12px;
+    background: white;
+    color: var(--ma-texto);
+    font-size: 11px;
+    text-align: center;
+}
+
+.ma-visor-pie i {
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   14. GALERÍA
+========================================= */
+
+.ma-galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.ma-foto {
+    position: relative;
+    padding: 0;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--ma-fondo);
+    cursor: zoom-in;
+}
+
+.ma-foto img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.ma-foto span {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: #0d223365;
+    color: white;
+    font-size: 30px;
+    opacity: 0;
+    transition: .3s;
+}
+
+.ma-foto:hover img {
+    transform: scale(1.08);
+}
+
+.ma-foto:hover span,
+.ma-foto:focus-visible span {
+    opacity: 1;
+}
+
+
+/* MODAL */
+
+.ma-modal {
+    margin: auto;
+    padding: 12px;
+    max-width: 95vw;
+    max-height: 95vh;
+    border: none;
+    background: transparent;
+}
+
+.ma-modal::backdrop {
+    background: #000000e0;
+}
+
+.ma-modal img {
+    display: block;
+    max-width: 85vw;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.ma-modal-cerrar {
+    display: block;
+    margin: 0 0 10px auto;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: var(--ma-azul);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   15. SOLICITAR INFORMACIÓN
+========================================= */
+
+.ma-cta {
+    padding: 28px 0;
+}
+
+.ma-cta-contenido {
+    padding: 35px;
+    border-radius: 12px;
+    background: var(--ma-azul);
+    color: white;
+    text-align: center;
+}
+
+.ma-cta-contenido h2 {
+    font-size: clamp(22px, 3vw, 30px);
+    margin-bottom: 12px;
+}
+
+.ma-cta-contenido p {
+    color: #d5dce4;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.ma-cta-botones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* =========================================
+   16. ANIMACIONES
+========================================= */
+
+.ma-reveal.preparado {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        opacity .6s ease,
+        transform .6s ease;
+}
+
+.ma-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ma-entrada {
+    animation: maAparecer .35s ease;
+}
+
+@keyframes maAparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   17. RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .ma-info-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ma-semestres-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ma-nav-interna .contenedor {
+        justify-content: flex-start;
+    }
+
+    .ma-hero-contenido {
+        padding: 30px;
+    }
+
+    .ma-filtros {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   18. RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+
+    .ma-seccion {
+        padding: 25px 0;
+    }
+
+    .ma-hero-portada {
+        min-height: 390px;
+    }
+
+    .ma-hero-contenido {
+        padding: 25px;
+    }
+
+    .ma-hero-overlay {
+        background: rgba(13, 34, 51, .8);
+    }
+
+    .ma-perfil-grid,
+    .ma-biblioteca,
+    .ma-filtros {
+        grid-template-columns: 1fr;
+    }
+
+    .ma-info-grid,
+    .ma-laboral-grid,
+    .ma-modulos-grid,
+    .ma-galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ma-perfil-imagen img {
+        height: 280px;
+    }
+
+    .ma-selector-principal {
+        flex-wrap: wrap;
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .ma-selector-principal .ma-campo {
+        flex: 1 1 100%;
+    }
+
+    .ma-selector-icono {
+        width: 45px;
+        height: 45px;
+        font-size: 23px;
+    }
+
+    .ma-selector-texto h3 {
+        font-size: 16px;
+    }
+
+    .ma-lista-silabus {
+        max-height: 330px;
+    }
+
+    .ma-visor-contenido {
+        height: 460px;
+        padding: 10px;
+    }
+
+    .ma-foto img {
+        height: 190px;
+    }
+
+    /* Menú móvil de la carrera */
+
+    .pagina-mecatronica .header .nav.activo {
+        display: flex;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .pagina-mecatronica .nav-item-submenu.abierto .submenu {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   19. CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .ma-hero-contenido {
+        padding: 20px;
+    }
+
+    .ma-hero-botones {
+        flex-direction: column;
+    }
+
+    .ma-info-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ma-semestres-grid,
+    .ma-modulos-grid,
+    .ma-habilidades {
+        grid-template-columns: 1fr;
+    }
+
+    .ma-laboral-card {
+        padding: 14px;
+    }
+
+    .ma-laboral-card h3 {
+        font-size: 14px;
+    }
+
+    .ma-foto img {
+        height: 150px;
+    }
+
+    .ma-cta-contenido {
+        padding: 22px;
+    }
+
+}
+
+
+/* =========================================
+   20. ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-mecatronica *,
+    .pagina-mecatronica *::before,
+    .pagina-mecatronica *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+
+/* =========================================
+   21. OCULTAR VISOR AL IMPRIMIR
+========================================= */
+
+@media print {
+
+    .ma-visor-pdf {
+        display: none !important;
+    }
+
+}
+
+/* =========================================
+   CARRUSEL PRINCIPAL DE LA CARRERA
+========================================= */
+
+.ma-hero-portada {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+}
+
+/* CONTENEDOR DE IMÁGENES */
+
+.ma-hero-carrusel {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+/* DIAPOSITIVAS */
+
+.ma-hero-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 1s ease,
+        visibility 1s ease;
+}
+
+.ma-hero-slide.activo {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* IMÁGENES */
+
+.ma-hero-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* CAPA OSCURA */
+
+.ma-hero-overlay {
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* CONTENIDO FIJO */
+
+.ma-hero-contenido {
+    position: relative;
+    z-index: 2;
+    padding: 45px 65px;
+}
+
+/* FLECHAS */
+
+.ma-hero-flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: rgba(255, 255, 255, .15);
+    backdrop-filter: blur(5px);
+
+    border: 1px solid rgba(255, 255, 255, .4);
+    border-radius: 50%;
+
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.ma-hero-flecha:hover {
+    background: #eecd2f;
+    color: #0d2233;
+    border-color: #eecd2f;
+}
+
+.ma-hero-anterior {
+    left: 12px;
+}
+
+.ma-hero-siguiente {
+    right: 12px;
+}
+
+/* INDICADORES INFERIORES */
+
+.ma-hero-indicadores {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    z-index: 3;
+}
+
+.ma-hero-indicador {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+
+    border: none;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, .5);
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.ma-hero-indicador.activo {
+    width: 30px;
+    background: #eecd2f;
+}
+
+/* BOTÓN PAUSAR */
+
+.ma-hero-pausa {
+    position: absolute;
+    bottom: 12px;
+    right: 15px;
+    z-index: 3;
+
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, .4);
+    color: white;
+
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+
+    .ma-hero-portada {
+        min-height: 420px;
+    }
+
+    .ma-hero-contenido {
+        padding: 35px 45px 55px;
+    }
+
+    .ma-hero-flecha {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .ma-hero-anterior {
+        left: 6px;
+    }
+
+    .ma-hero-siguiente {
+        right: 6px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ma-hero-slide {
+        transition: none;
+    }
+
+}
+/* MOSTRAR SUBMENÚ SELECCIONADO */
+
+.header .nav-lista .nav-item-submenu.abierto > .submenu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+/* MOSTRAR MENÚ RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+    .header .nav.abierto {
+        display: block;
+    }
+
+}

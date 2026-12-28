@@ -1,0 +1,1052 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mesa de Partes Virtual | Instituto José Pardo</title>
+
+    <meta name="description"
+          content="Mesa de Partes Virtual del Instituto José Pardo. Descarga el FUT, completa tu formulario en línea y presenta tus trámites académicos.">
+
+    <!-- FUENTES -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- ICONOS -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ESTILOS -->
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="stylesheet" href="css/nosotros.css">
+
+    <link rel="stylesheet" href="css/mesapartes.css">
+    <link rel="stylesheet" href="css/visor-pdf.css?v=1">
+
+<style>
+    .mp-mail-dialog { width: min(440px, calc(100% - 32px)); max-height: 90vh; overflow: auto; margin: auto; padding: 0; border: 0; border-radius: 14px; background: #fff; color: #0d2233; box-shadow: 0 18px 60px #0004; font-family: Inter, sans-serif; }
+    .mp-mail-dialog::backdrop { background: rgba(13,34,51,.7); }
+    .mp-mail-head { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:18px; background:#0d2233; color:#fff; border-bottom:3px solid #eecd2f; }
+    .mp-mail-head h2 { font-size:18px; margin:0; color:#fff; }
+    .mp-mail-close { background:transparent; color:white; border:0; font-size:26px; cursor:pointer; padding:4px 10px; }
+    .mp-mail-body { padding:20px; display:grid; gap:12px; }
+    .mp-mail-body p { margin:0; font-size:14px; line-height:1.5; }
+    .mp-mail-option { display:flex; align-items:center; gap:14px; padding:14px; border:1px solid #dbe3eb; border-radius:9px; color:#0d2233; text-decoration:none; }
+    .mp-mail-option:hover, .mp-mail-option:focus-visible { background:#f0f5fa; border-color:#1b4669; }
+    .mp-mail-option i { font-size:25px; width:30px; text-align:center; }
+    .mp-mail-option span { flex:1; }
+    .mp-mail-option small { display:block; color:#526174; font-size:12px; margin-top:4px; }
+    .mp-mail-note { background:#f2f5f8; border-radius:8px; padding:12px; }
+</style>
+
+</head>
+
+<body class="pagina-nosotros pagina-mesapartes">
+
+
+<!-- =========================================
+     01. HEADER INSTITUCIONAL
+========================================= -->
+
+<header class="header">
+
+    <div class="header-contenido">
+
+        <a href="index.html" class="header-logo">
+
+            <img src="img/logo-solo.png"
+                 alt="Logo José Pardo">
+
+            <div class="nombre-instituto">
+
+                José Pardo
+
+                <span>Instituto Superior Tecnológico Público</span>
+
+            </div>
+
+        </a>
+
+        <nav class="nav" id="navegacion">
+
+            <ul class="nav-lista">
+
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+
+                <!-- NOSOTROS -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Nosotros ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="index.html#nosotros">Presentación</a></li>
+                        <li><a href="mision.html">Misión, Visión y Valores</a></li>
+                        <li><a href="conocenos.html">Reseña histórica</a></li>
+                        <li><a href="organizacion.html">Organización Institucional</a></li>
+                        <li><a href="plana.html">Plana Jerárquica</a></li>
+                        <li><a href="docentes.html">Plana Docente</a></li>
+                        <li><a href="local.html">Local Institucional</a></li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+
+                    <a href="index.html#carreras">
+                        Programas de Estudios
+                    </a>
+
+                </li>
+
+                <!-- ADMISIÓN Y MATRÍCULA -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Admisión y Matrícula ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="admision.html">Proceso de Admisión</a></li>
+                        <li><a href="matricula.html">Matrícula</a></li>
+                        <li><a href="becas.html">Becas y Créditos</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- TRANSPARENCIA -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Transparencia ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="convocatorias.html">Convocatorias</a></li>
+                        <li><a href="reglamento.html">Reglamento Interno Institucional</a></li>
+                        <li><a href="reclamaciones.html">Convenios Institucionales</a></li>
+                        <li><a href="licenciamiento.html">Licenciamiento</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- TRÁMITES -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Trámites ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li>
+
+                            <a href="mesapartes.html"
+                               aria-current="page">
+
+                                Mesa de Partes
+
+                            </a>
+
+                        </li>
+
+                        <li><a href="tramites.html">Procesos Académicos</a></li>
+                        <li><a href="tupa.html">TUPA</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- SERVICIOS -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Servicios ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="pps.html">Programa de Producción y Servicios</a></li>
+                        <li><a href="biblioteca.html">Biblioteca Virtual</a></li>
+                        <li><a href="bolsatrabajo.html">Bolsa de Trabajo</a></li>
+                        <li><a href="repositorio.html">Repositorio Institucional</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- OTRAS PÁGINAS -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Otras Páginas ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="links.html">Links Institucionales</a></li>
+                        <li><a href="comunicados.html">Comunicados</a></li>
+
+                    </ul>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <button class="menu-hamburguesa"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="navegacion"
+                aria-expanded="false">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<!-- =========================================
+     02. PORTADA
+========================================= -->
+
+<section class="ns-hero">
+
+    <div class="contenedor">
+
+        <div class="ns-migas">
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Inicio
+
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>Trámites</span>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>Mesa de Partes</span>
+
+        </div>
+
+        <div class="ns-portada mp-portada">
+
+            <img src="img/nosotros/portadanosotros.jpeg"
+                 alt="Instituto José Pardo">
+
+            <div class="ns-overlay"></div>
+
+            <div class="ns-portada-contenido">
+
+                <span class="ns-etiqueta">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    SERVICIOS INSTITUCIONALES
+
+                </span>
+
+                <h1>
+
+                    Mesa de Partes <span>Virtual</span>
+
+                </h1>
+
+                <p>
+
+                    Accede a nuestros servicios de atención
+                    documentaria y presenta tus solicitudes
+                    de manera sencilla y organizada.
+
+                </p>
+
+                <a href="#servicios-mesa"
+                   class="mp-btn mp-btn-amarillo">
+
+                    Realizar trámite
+
+                    <i class="fa-solid fa-arrow-down"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     03. INFORMACIÓN Y SERVICIOS
+========================================= -->
+
+<section class="mp-seccion" id="servicios-mesa">
+
+    <div class="contenedor">
+
+        <div class="ns-titulo">
+
+            <span class="ns-subtitulo">
+
+                ATENCIÓN DOCUMENTARIA
+
+            </span>
+
+            <h2>Realiza tus trámites virtuales</h2>
+
+            <p>
+
+                Encuentra los formularios y canales de atención
+                necesarios para presentar tus solicitudes.
+
+            </p>
+
+        </div>
+
+
+        <!-- INFORMACIÓN IMPORTANTE -->
+
+        <div class="mp-aviso ns-reveal">
+
+            <div class="mp-aviso-icono">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+            </div>
+
+            <div class="mp-aviso-texto">
+
+                <h3>Información importante</h3>
+
+                <p>
+
+                    Todos los trámites por Mesa de Partes Virtual
+                    deben enviarse únicamente al correo institucional
+
+                    <a href="mailto:mesapartes@jpardo.edu.pe" data-elegir-correo>
+
+                        mesapartes@jpardo.edu.pe
+
+                    </a>.
+
+                    Además, es obligatorio completar el
+                    <strong>Formulario Único de Trámites (FUT)</strong>
+                    y cumplir con los requisitos específicos
+                    de cada proceso académico.
+
+                </p>
+
+                <p>
+
+                    Se recomienda revisar cuidadosamente la
+                    documentación antes de enviarla para evitar
+                    observaciones o retrasos.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- TARJETAS DE SERVICIOS -->
+
+        <div class="mp-servicios-grid">
+
+
+            <!-- ENVIAR DOCUMENTACIÓN -->
+
+            <article class="mp-servicio ns-reveal">
+
+                <div class="mp-servicio-icono">
+
+                    <i class="fa-solid fa-envelope-open-text"></i>
+
+                </div>
+
+                <span class="mp-servicio-etiqueta">
+
+                    CANAL OFICIAL
+
+                </span>
+
+                <h3>Enviar documentación</h3>
+
+                <p>
+
+                    Envía tu Formulario Único de Trámites
+                    debidamente completado junto con los
+                    documentos requeridos al correo institucional.
+
+                </p>
+
+                <div class="mp-correo">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="mailto:mesapartes@jpardo.edu.pe" data-elegir-correo>
+
+                        mesapartes@jpardo.edu.pe
+
+                    </a>
+
+                </div>
+
+                <a href="mailto:mesapartes@jpardo.edu.pe?subject=Solicitud%20de%20tr%C3%A1mite" data-elegir-correo
+                   class="mp-btn mp-btn-azul">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Enviar correo
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- FUT DIGITAL -->
+
+            <article class="mp-servicio ns-reveal">
+
+                <div class="mp-servicio-icono">
+
+                    <i class="fa-solid fa-file-signature"></i>
+
+                </div>
+
+                <span class="mp-servicio-etiqueta">
+
+                    FORMULARIO EN LÍNEA
+
+                </span>
+
+                <h3>Completar FUT Digital</h3>
+
+                <p>
+
+                    Accede al sistema de llenado del Formulario
+                    Único de Trámites y completa los datos
+                    correspondientes a tu solicitud.
+
+                </p>
+
+                <div class="mp-correo">
+
+                    <i class="fa-solid fa-laptop-file"></i>
+
+                    Formulario Único de Trámites
+
+                </div>
+
+                <!-- REEMPLAZAR CON LA URL REAL DEL SISTEMA -->
+
+                <a href="https://fut.jpardo.edu.pe/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="mp-btn mp-btn-amarillo">
+
+                    <i class="fa-solid fa-file-pen"></i>
+
+                    Completar FUT en línea
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     04. PASOS PARA REALIZAR UN TRÁMITE
+========================================= -->
+
+<section class="mp-seccion mp-fondo-claro">
+
+    <div class="contenedor">
+
+        <div class="ns-titulo ns-reveal">
+
+            <span class="ns-subtitulo">
+
+                GUÍA DE ATENCIÓN
+
+            </span>
+
+            <h2>¿Cómo realizar un trámite?</h2>
+
+            <p>
+
+                Sigue estos pasos para presentar correctamente
+                tu documentación.
+
+            </p>
+
+        </div>
+
+        <div class="mp-pasos-grid">
+
+
+            <!-- PASO 1 -->
+
+            <article class="mp-paso ns-reveal">
+
+                <span class="mp-paso-numero">01</span>
+
+                <div class="mp-paso-icono">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                </div>
+
+                <h3>Revisa los requisitos</h3>
+
+                <p>
+
+                    Identifica el trámite que deseas realizar
+                    y consulta los requisitos correspondientes.
+
+                </p>
+
+                <a href="tramites.html">
+
+                    Ver procesos académicos
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- PASO 2 -->
+
+            <article class="mp-paso ns-reveal">
+
+                <span class="mp-paso-numero">02</span>
+
+                <div class="mp-paso-icono">
+
+                    <i class="fa-solid fa-file-pen"></i>
+
+                </div>
+
+                <h3>Completa el FUT</h3>
+
+                <p>
+
+                    Descarga el formulario o utiliza el sistema
+                    de llenado en línea para completar tu solicitud.
+
+                </p>
+
+                <a href="#formulario-fut">
+
+                    Ver formulario
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- PASO 3 -->
+
+            <article class="mp-paso ns-reveal">
+
+                <span class="mp-paso-numero">03</span>
+
+                <div class="mp-paso-icono">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                </div>
+
+                <h3>Adjunta los documentos</h3>
+
+                <p>
+
+                    Reúne los documentos exigidos para tu trámite
+                    y verifica que estén completos y legibles.
+
+                </p>
+
+            </article>
+
+
+            <!-- PASO 4 -->
+
+            <article class="mp-paso ns-reveal">
+
+                <span class="mp-paso-numero">04</span>
+
+                <div class="mp-paso-icono">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </div>
+
+                <h3>Envía tu solicitud</h3>
+
+                <p>
+
+                    Remite el FUT y los documentos correspondientes
+                    al correo oficial de Mesa de Partes.
+
+                </p>
+
+                <a href="mailto:mesapartes@jpardo.edu.pe" data-elegir-correo>
+
+                    Enviar documentación
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     05. FORMULARIO ÚNICO DE TRÁMITES
+========================================= -->
+
+<section class="mp-seccion" id="formulario-fut">
+
+    <div class="contenedor">
+
+        <div class="ns-titulo ns-reveal">
+
+            <span class="ns-subtitulo">
+
+                DOCUMENTOS INSTITUCIONALES
+
+            </span>
+
+            <h2>Formulario Único de Trámites</h2>
+
+            <p>
+
+                Visualiza y descarga el formato FUT para
+                presentar tus solicitudes ante la institución.
+
+            </p>
+
+        </div>
+
+
+        <div class="mp-pdf-layout">
+
+
+            <!-- INFORMACIÓN LATERAL -->
+
+            <aside class="mp-pdf-informacion ns-reveal">
+
+                <div class="mp-pdf-icono">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                </div>
+
+                <h3>Formulario Único de Trámites (FUT)</h3>
+
+                <p>
+
+                    Documento requerido para la presentación
+                    de solicitudes y trámites ante el Instituto
+                    José Pardo.
+
+                </p>
+
+                <div class="mp-archivo-datos">
+
+                    <div>
+
+                        <span>Documento</span>
+
+                        <strong>FUT</strong>
+
+                    </div>
+
+                    <div>
+
+                        <span>Formato</span>
+
+                        <strong>PDF</strong>
+
+                    </div>
+
+                    <div>
+
+                        <span>Disponibilidad</span>
+
+                        <strong>Descarga libre</strong>
+
+                    </div>
+
+                </div>
+
+                <a href="fut/FUT_PAGINA_WEB.pdf"
+                   download="FUT-Jose-Pardo.pdf"
+                   class="mp-btn mp-btn-azul">
+
+                    <i class="fa-solid fa-download"></i>
+
+                    Descargar FUT
+
+                </a>
+
+                <a href="fut/FUT_PAGINA_WEB.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="mp-btn mp-btn-borde">
+
+                    <i class="fa-solid fa-expand"></i>
+
+                    Abrir PDF completo
+
+                </a>
+
+                <!-- REEMPLAZAR CON LA URL REAL DEL SISTEMA -->
+
+                <a href="https://fut.jpardo.edu.pe/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="mp-btn mp-btn-amarillo">
+
+                    <i class="fa-solid fa-file-signature"></i>
+
+                    Llenar FUT en línea
+
+                </a>
+
+                <div class="mp-pdf-nota">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <p>
+
+                        Verifica que todos los campos requeridos
+                        estén completos antes de enviar tu solicitud.
+
+                    </p>
+
+                </div>
+
+            </aside>
+
+
+            <!-- VISOR PDF RESPONSIVE -->
+
+            <div class="vp-visor"
+                 data-visor-pdf="fut/FUT_PAGINA_WEB.pdf"
+                 data-titulo="Formulario Único de Trámites (FUT)">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     06. PROCESOS ACADÉMICOS Y TUPA
+========================================= -->
+
+<section class="mp-seccion mp-fondo-claro">
+
+    <div class="contenedor">
+
+        <div class="ns-titulo ns-reveal">
+
+            <span class="ns-subtitulo">
+
+                INFORMACIÓN COMPLEMENTARIA
+
+            </span>
+
+            <h2>Consulta antes de realizar tu trámite</h2>
+
+        </div>
+
+        <div class="mp-enlaces-grid">
+
+            <a href="tramites.html"
+               class="mp-enlace ns-reveal">
+
+                <div class="mp-enlace-icono">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>Procesos Académicos</h3>
+
+                    <p>Consulta los requisitos de cada trámite.</p>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </a>
+
+            <a href="tupa.html"
+               class="mp-enlace ns-reveal">
+
+                <div class="mp-enlace-icono">
+
+                    <i class="fa-solid fa-book"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>TUPA</h3>
+
+                    <p>Texto Único de Procedimientos Administrativos.</p>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================
+     07. FOOTER INSTITUCIONAL
+========================================= -->
+
+<footer class="footer">
+
+    <div class="contenedor footer-contenido">
+
+        <div>
+
+            <a href="index.html" class="header-logo">
+
+                <img src="img/logo-solo.png"
+                     alt="Logo José Pardo">
+
+                <div class="nombre-instituto">
+
+                    José Pardo
+
+                    <span>
+                        Instituto Superior Tecnológico Público
+                    </span>
+
+                </div>
+
+            </a>
+
+            <p class="descripcion-footer">
+
+                Formamos profesionales técnicos competentes,
+                comprometidos con la innovación, la tecnología
+                y el desarrollo del país.
+
+            </p>
+
+        </div>
+
+
+        <!-- ENLACES RÁPIDOS -->
+
+        <div>
+
+            <h4>Enlaces rápidos</h4>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="index.html#nosotros">Nosotros</a>
+
+            <a href="index.html#carreras">
+                Programas de Estudios
+            </a>
+
+            <a href="admision.html">Admisión</a>
+
+            <a href="mesapartes.html">Mesa de Partes</a>
+
+        </div>
+
+
+        <!-- CONTACTO -->
+
+        <div>
+
+            <h4>Contáctanos</h4>
+
+            <p>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Av. Miguel Grau 620 - La Victoria, Lima - Perú
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                <a href="tel:+5116804482">
+                    (01) 6804482
+                </a>
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <a href="mailto:mesapartes@jpardo.edu.pe" data-elegir-correo>
+                    mesapartes@jpardo.edu.pe
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-final">
+
+        © 2026 IESTP José Pardo.
+        Todos los derechos reservados.
+
+    </div>
+
+</footer>
+
+
+<!-- VOLVER ARRIBA -->
+
+<button class="btn-volver-arriba"
+        type="button"
+        aria-label="Volver arriba">
+
+    <i class="fa-solid fa-chevron-up"></i>
+
+</button>
+
+
+<!-- JAVASCRIPT GENERAL -->
+
+<script src="js/nosotros.js"></script>
+<script src="js/visor-pdf.js?v=1"></script>
+
+<!-- SELECTOR DE CORREO -->
+<dialog id="mp-selector-correo" class="mp-mail-dialog" aria-labelledby="mp-mail-title">
+    <div class="mp-mail-head">
+        <h2 id="mp-mail-title">Enviar documentación</h2>
+        <form method="dialog"><button class="mp-mail-close" aria-label="Cerrar" type="submit">&times;</button></form>
+    </div>
+    <div class="mp-mail-body">
+        <p>Selecciona tu servicio de correo electrónico.</p>
+        <a class="mp-mail-option" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mesapartes%40jpardo.edu.pe&amp;su=Solicitud%20de%20tr%C3%A1mite" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-google" style="color:#d93025" aria-hidden="true"></i>
+            <span><strong>Gmail</strong><small>Cuenta de Google</small></span>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <a class="mp-mail-option" href="https://outlook.live.com/mail/0/deeplink/compose?to=mesapartes%40jpardo.edu.pe&amp;subject=Solicitud%20de%20tr%C3%A1mite" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-microsoft" style="color:#0078d4" aria-hidden="true"></i>
+            <span><strong>Outlook / Hotmail</strong><small>Cuenta personal de Microsoft</small></span>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <a class="mp-mail-option" href="https://outlook.office.com/mail/deeplink/compose?to=mesapartes%40jpardo.edu.pe&amp;subject=Solicitud%20de%20tr%C3%A1mite" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-envelope" style="color:#0078d4" aria-hidden="true"></i>
+            <span><strong>Outlook institucional</strong><small>Cuenta educativa o laboral de Microsoft 365</small></span>
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </a>
+        <p class="mp-mail-note">Recuerda adjuntar tu FUT y los documentos requeridos antes de enviar el correo.</p>
+    </div>
+</dialog>
+<script>
+(() => {
+    const dialog = document.getElementById('mp-selector-correo');
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+    document.querySelectorAll('[data-elegir-correo]').forEach(enlace => {
+        enlace.addEventListener('click', evento => {
+            evento.preventDefault();
+            if (!dialog.open) dialog.showModal();
+        });
+    });
+    dialog.querySelectorAll('.mp-mail-option').forEach(enlace => {
+        enlace.addEventListener('click', () => dialog.close());
+    });
+    dialog.addEventListener('click', evento => {
+        if (evento.target === dialog) dialog.close();
+    });
+})();
+</script>
+
+</body>
+
+</html>

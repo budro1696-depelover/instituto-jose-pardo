@@ -1,0 +1,472 @@
+[26-Sep-2026 18:30:41 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-admin/js/oaiview.php on line 3
+[26-Sep-2026 18:30:41 UTC] PHP Stack trace:
+[26-Sep-2026 18:30:41 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Sep-2026 18:30:41 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Sep-2026 18:30:41 UTC] PHP   3. require() /home/jpardo/public_html/wp-blog-header.php:11
+[29-Sep-2026 04:59:03 UTC] PHP Warning:  opendir(/home/jpardo/public_html/wp-admin/maint/slot88): Failed to open directory: Permission denied in /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php on line 49
+[29-Sep-2026 04:59:03 UTC] PHP Stack trace:
+[29-Sep-2026 04:59:03 UTC] PHP   1. {main}() /home/jpardo/public_html/wp-cron.php:0
+[29-Sep-2026 04:59:03 UTC] PHP   2. do_action_ref_array($hook_name = 'wordfence_email_activity_report', $args = []) /home/jpardo/public_html/wp-cron.php:191
+[29-Sep-2026 04:59:03 UTC] PHP   3. WP_Hook->do_action($args = []) /home/jpardo/public_html/wp-includes/plugin.php:571
+[29-Sep-2026 04:59:03 UTC] PHP   4. WP_Hook->apply_filters($value = '', $args = []) /home/jpardo/public_html/wp-includes/class-wp-hook.php:377
+[29-Sep-2026 04:59:03 UTC] PHP   5. wfActivityReport::executeCronJob() /home/jpardo/public_html/wp-includes/class-wp-hook.php:353
+[29-Sep-2026 04:59:03 UTC] PHP   6. wfActivityReport->sendReportViaEmail($email_addresses = [0 => 'artesaniasinka2025@gmail.com']) /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:66
+[29-Sep-2026 04:59:03 UTC] PHP   7. wfActivityReport->toEmailView() /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:503
+[29-Sep-2026 04:59:03 UTC] PHP   8. wfActivityReport->getFullReport() /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:493
+[29-Sep-2026 04:59:03 UTC] PHP   9. wfActivityReport->getRecentFilesModified($limit = 10, $directory = *uninitialized*, $time_range = *uninitialized*, $directory_limit = *uninitialized*) /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:179
+[29-Sep-2026 04:59:03 UTC] PHP  10. wfDirectoryIterator->run() /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:404
+[29-Sep-2026 04:59:03 UTC] PHP  11. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:44
+[29-Sep-2026 04:59:03 UTC] PHP  12. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[29-Sep-2026 04:59:03 UTC] PHP  13. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/wp-admin') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:63
+[29-Sep-2026 04:59:03 UTC] PHP  14. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/wp-admin') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[29-Sep-2026 04:59:03 UTC] PHP  15. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/wp-admin/maint') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:63
+[29-Sep-2026 04:59:03 UTC] PHP  16. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/wp-admin/maint') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[29-Sep-2026 04:59:03 UTC] PHP  17. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/wp-admin/maint/slot88') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:63
+[29-Sep-2026 04:59:03 UTC] PHP  18. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/wp-admin/maint/slot88') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[29-Sep-2026 04:59:03 UTC] PHP  19. opendir($directory = '/home/jpardo/public_html/wp-admin/maint/slot88') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:49
+[29-Sep-2026 04:59:03 UTC] PHP Fatal error:  Uncaught TypeError: readdir(): Argument #1 ($dir_handle) must be of type resource or null, bool given in /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:51
+Stack trace:
+#0 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(51): readdir()
+#1 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#2 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(63): wfRecentlyModifiedFiles->scan()
+#3 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#4 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(63): wfRecentlyModifiedFiles->scan()
+#5 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#6 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(63): wfRecentlyModifiedFiles->scan()
+#7 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#8 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(44): wfRecentlyModifiedFiles->scan()
+#9 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(404): wfDirectoryIterator->run()
+#10 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(179): wfActivityReport->getRecentFilesModified()
+#11 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(493): wfActivityReport->getFullReport()
+#12 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(503): wfActivityReport->toEmailView()
+#13 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(66): wfActivityReport->sendReportViaEmail()
+#14 /home/jpardo/public_html/wp-includes/class-wp-hook.php(353): wfActivityReport::executeCronJob()
+#15 /home/jpardo/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters()
+#16 /home/jpardo/public_html/wp-includes/plugin.php(571): WP_Hook->do_action()
+#17 /home/jpardo/public_html/wp-cron.php(191): do_action_ref_array()
+#18 {main}
+  thrown in /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php on line 51
+[21-Oct-2026 06:51:36 UTC] MxChat: Telegram webhook has no secret configured and the request is not from a Telegram IP range; rejected. Set a webhook secret to secure it.
+[21-Oct-2026 06:51:36 UTC] MxChat: Telegram webhook has no secret configured and the request is not from a Telegram IP range; rejected. Set a webhook secret to secure it.
+[23-Oct-2026 22:52:25 UTC] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 2097152 bytes) in /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php on line 100
+[23-Oct-2026 22:52:25 UTC] PHP Stack trace:
+[23-Oct-2026 22:52:25 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Oct-2026 22:52:25 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[23-Oct-2026 22:52:25 UTC] PHP   3. require_once() /home/jpardo/public_html/wp-blog-header.php:13
+[23-Oct-2026 22:52:25 UTC] PHP   4. require_once() /home/jpardo/public_html/wp-load.php:50
+[23-Oct-2026 22:52:25 UTC] PHP   5. require_once() /home/jpardo/public_html/wp-config.php:107
+[23-Oct-2026 22:52:25 UTC] PHP   6. do_action($hook_name = 'plugins_loaded') /home/jpardo/public_html/wp-settings.php:630
+[23-Oct-2026 22:52:25 UTC] PHP   7. WP_Hook->do_action($args = [0 => '']) /home/jpardo/public_html/wp-includes/plugin.php:523
+[23-Oct-2026 22:52:25 UTC] PHP   8. WP_Hook->apply_filters($value = '', $args = [0 => '']) /home/jpardo/public_html/wp-includes/class-wp-hook.php:377
+[23-Oct-2026 22:52:25 UTC] PHP   9. pum_init_legacy('') /home/jpardo/public_html/wp-includes/class-wp-hook.php:353
+[23-Oct-2026 22:52:25 UTC] PHP  10. pum() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:125
+[23-Oct-2026 22:52:25 UTC] PHP  11. Popup_Maker::instance() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:168
+[23-Oct-2026 22:52:25 UTC] PHP  12. Popup_Maker->init() /home/jpardo/public_html/wp-content/plugins/popup-maker/includes/legacy/class-popup-maker.php:113
+[23-Oct-2026 22:52:25 UTC] PHP  13. pum_autoloader($class_name = 'PUM_AssetCache') /home/jpardo/public_html/wp-content/plugins/popup-maker/includes/legacy/class-popup-maker.php:166
+[23-Oct-2026 22:52:25 UTC] PHP  14. require_once() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:100
+[23-Oct-2026 22:53:02 UTC] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 2097152 bytes) in /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php on line 100
+[23-Oct-2026 22:53:02 UTC] PHP Stack trace:
+[23-Oct-2026 22:53:02 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Oct-2026 22:53:02 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[23-Oct-2026 22:53:02 UTC] PHP   3. require_once() /home/jpardo/public_html/wp-blog-header.php:13
+[23-Oct-2026 22:53:02 UTC] PHP   4. require_once() /home/jpardo/public_html/wp-load.php:50
+[23-Oct-2026 22:53:02 UTC] PHP   5. require_once() /home/jpardo/public_html/wp-config.php:107
+[23-Oct-2026 22:53:02 UTC] PHP   6. do_action($hook_name = 'plugins_loaded') /home/jpardo/public_html/wp-settings.php:630
+[23-Oct-2026 22:53:02 UTC] PHP   7. WP_Hook->do_action($args = [0 => '']) /home/jpardo/public_html/wp-includes/plugin.php:523
+[23-Oct-2026 22:53:02 UTC] PHP   8. WP_Hook->apply_filters($value = '', $args = [0 => '']) /home/jpardo/public_html/wp-includes/class-wp-hook.php:377
+[23-Oct-2026 22:53:02 UTC] PHP   9. pum_init_legacy('') /home/jpardo/public_html/wp-includes/class-wp-hook.php:353
+[23-Oct-2026 22:53:02 UTC] PHP  10. pum() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:125
+[23-Oct-2026 22:53:02 UTC] PHP  11. Popup_Maker::instance() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:168
+[23-Oct-2026 22:53:02 UTC] PHP  12. Popup_Maker->init() /home/jpardo/public_html/wp-content/plugins/popup-maker/includes/legacy/class-popup-maker.php:113
+[23-Oct-2026 22:53:02 UTC] PHP  13. pum_autoloader($class_name = 'PUM_AssetCache') /home/jpardo/public_html/wp-content/plugins/popup-maker/includes/legacy/class-popup-maker.php:166
+[23-Oct-2026 22:53:02 UTC] PHP  14. require_once() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:100
+[23-Oct-2026 22:53:43 UTC] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 2097152 bytes) in /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php on line 100
+[23-Oct-2026 22:53:43 UTC] PHP Stack trace:
+[23-Oct-2026 22:53:43 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Oct-2026 22:53:43 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[23-Oct-2026 22:53:43 UTC] PHP   3. require_once() /home/jpardo/public_html/wp-blog-header.php:13
+[23-Oct-2026 22:53:43 UTC] PHP   4. require_once() /home/jpardo/public_html/wp-load.php:50
+[23-Oct-2026 22:53:43 UTC] PHP   5. require_once() /home/jpardo/public_html/wp-config.php:107
+[23-Oct-2026 22:53:43 UTC] PHP   6. do_action($hook_name = 'plugins_loaded') /home/jpardo/public_html/wp-settings.php:630
+[23-Oct-2026 22:53:43 UTC] PHP   7. WP_Hook->do_action($args = [0 => '']) /home/jpardo/public_html/wp-includes/plugin.php:523
+[23-Oct-2026 22:53:43 UTC] PHP   8. WP_Hook->apply_filters($value = '', $args = [0 => '']) /home/jpardo/public_html/wp-includes/class-wp-hook.php:377
+[23-Oct-2026 22:53:43 UTC] PHP   9. pum_init_legacy('') /home/jpardo/public_html/wp-includes/class-wp-hook.php:353
+[23-Oct-2026 22:53:43 UTC] PHP  10. pum() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:125
+[23-Oct-2026 22:53:43 UTC] PHP  11. Popup_Maker::instance() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:168
+[23-Oct-2026 22:53:43 UTC] PHP  12. Popup_Maker->init() /home/jpardo/public_html/wp-content/plugins/popup-maker/includes/legacy/class-popup-maker.php:113
+[23-Oct-2026 22:53:43 UTC] PHP  13. pum_autoloader($class_name = 'PUM_AssetCache') /home/jpardo/public_html/wp-content/plugins/popup-maker/includes/legacy/class-popup-maker.php:166
+[23-Oct-2026 22:53:43 UTC] PHP  14. require_once() /home/jpardo/public_html/wp-content/plugins/popup-maker/bootstrap.legacy.php:100
+[14-Nov-2026 18:50:28 UTC] Telegram send error: cURL error 28: Operation timed out after 5001 milliseconds with 0 bytes received
+[23-Nov-2026 07:59:17 UTC] PHP Warning:  require(/home/jpardo/public_html/wp-blog-header.php): Failed to open stream: No such file or directory in /home/jpardo/public_html/index.php on line 17
+[23-Nov-2026 07:59:17 UTC] PHP Stack trace:
+[23-Nov-2026 07:59:17 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Nov-2026 07:59:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/jpardo/public_html/wp-blog-header.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/jpardo/public_html/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/jpardo/public_html/index.php on line 17
+[23-Nov-2026 07:59:19 UTC] PHP Warning:  require(/home/jpardo/public_html/wp-blog-header.php): Failed to open stream: No such file or directory in /home/jpardo/public_html/index.php on line 17
+[23-Nov-2026 07:59:19 UTC] PHP Stack trace:
+[23-Nov-2026 07:59:19 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Nov-2026 07:59:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/jpardo/public_html/wp-blog-header.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/jpardo/public_html/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/jpardo/public_html/index.php on line 17
+[23-Nov-2026 07:59:57 UTC] PHP Warning:  require(/home/jpardo/public_html/wp-blog-header.php): Failed to open stream: No such file or directory in /home/jpardo/public_html/index.php on line 17
+[23-Nov-2026 07:59:57 UTC] PHP Stack trace:
+[23-Nov-2026 07:59:57 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Nov-2026 07:59:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/jpardo/public_html/wp-blog-header.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/jpardo/public_html/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/jpardo/public_html/index.php on line 17
+[23-Nov-2026 22:46:41 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[23-Nov-2026 22:46:41 UTC] PHP Stack trace:
+[23-Nov-2026 22:46:41 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[23-Nov-2026 22:46:41 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[24-Nov-2026 04:05:15 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[24-Nov-2026 04:05:15 UTC] PHP Stack trace:
+[24-Nov-2026 04:05:15 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[24-Nov-2026 04:05:15 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[25-Nov-2026 22:49:41 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[25-Nov-2026 22:49:41 UTC] PHP Stack trace:
+[25-Nov-2026 22:49:41 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[25-Nov-2026 22:49:41 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[25-Nov-2026 22:49:42 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[25-Nov-2026 22:49:42 UTC] PHP Stack trace:
+[25-Nov-2026 22:49:42 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[25-Nov-2026 22:49:42 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[25-Nov-2026 22:49:45 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[25-Nov-2026 22:49:45 UTC] PHP Stack trace:
+[25-Nov-2026 22:49:45 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[25-Nov-2026 22:49:45 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 06:17:36 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[26-Nov-2026 06:17:36 UTC] PHP Stack trace:
+[26-Nov-2026 06:17:36 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Nov-2026 06:17:36 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 12:46:13 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[26-Nov-2026 12:46:13 UTC] PHP Stack trace:
+[26-Nov-2026 12:46:13 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Nov-2026 12:46:13 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 12:46:14 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[26-Nov-2026 12:46:14 UTC] PHP Stack trace:
+[26-Nov-2026 12:46:14 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Nov-2026 12:46:14 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 12:46:17 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[26-Nov-2026 12:46:17 UTC] PHP Stack trace:
+[26-Nov-2026 12:46:17 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Nov-2026 12:46:17 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 12:46:18 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[26-Nov-2026 12:46:18 UTC] PHP Stack trace:
+[26-Nov-2026 12:46:18 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Nov-2026 12:46:18 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 14:19:50 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[26-Nov-2026 14:19:50 UTC] PHP Stack trace:
+[26-Nov-2026 14:19:50 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[26-Nov-2026 14:19:50 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[26-Nov-2026 18:42:00 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/jpardo/public_html/wp-settings.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/jpardo/public_html/wp-settings.php on line 34
+[27-Nov-2026 04:58:36 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home/jpardo/public_html/wp-settings.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/jpardo/public_html/wp-settings.php on line 34
+[27-Nov-2026 06:14:08 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[27-Nov-2026 06:14:08 UTC] PHP Stack trace:
+[27-Nov-2026 06:14:08 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[27-Nov-2026 06:14:08 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[27-Nov-2026 06:14:09 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[27-Nov-2026 06:14:09 UTC] PHP Stack trace:
+[27-Nov-2026 06:14:09 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[27-Nov-2026 06:14:09 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[27-Nov-2026 06:14:11 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[27-Nov-2026 06:14:11 UTC] PHP Stack trace:
+[27-Nov-2026 06:14:11 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[27-Nov-2026 06:14:11 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[27-Nov-2026 06:14:12 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[27-Nov-2026 06:14:12 UTC] PHP Stack trace:
+[27-Nov-2026 06:14:12 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[27-Nov-2026 06:14:12 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[27-Nov-2026 23:59:51 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[27-Nov-2026 23:59:51 UTC] PHP Stack trace:
+[27-Nov-2026 23:59:51 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[27-Nov-2026 23:59:51 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 07:44:24 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 07:44:24 UTC] PHP Stack trace:
+[28-Nov-2026 07:44:24 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 07:44:24 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:00 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:00 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:00 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:00 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:19 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:19 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:19 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:19 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:22 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:22 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:22 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:22 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:24 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:24 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:24 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:24 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:26 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:26 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:26 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:26 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:36 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:36 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:36 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:36 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:39 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:39 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:39 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:39 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:47:58 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:47:58 UTC] PHP Stack trace:
+[28-Nov-2026 18:47:58 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:47:58 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:48:12 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:48:12 UTC] PHP Stack trace:
+[28-Nov-2026 18:48:12 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:48:12 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:48:16 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:48:16 UTC] PHP Stack trace:
+[28-Nov-2026 18:48:16 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:48:16 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:48:42 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:48:42 UTC] PHP Stack trace:
+[28-Nov-2026 18:48:42 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:48:42 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:48:54 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:48:54 UTC] PHP Stack trace:
+[28-Nov-2026 18:48:54 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:48:54 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 18:49:59 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 18:49:59 UTC] PHP Stack trace:
+[28-Nov-2026 18:49:59 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 18:49:59 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[28-Nov-2026 21:00:15 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[28-Nov-2026 21:00:15 UTC] PHP Stack trace:
+[28-Nov-2026 21:00:15 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[28-Nov-2026 21:00:15 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:09 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:09 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:09 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:09 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:12 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:12 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:12 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:12 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:19 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:19 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:19 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:19 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:25 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:25 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:25 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:25 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:29 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:29 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:29 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:29 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:31 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:31 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:31 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:31 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:33 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:33 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:33 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:33 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:35 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:35 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:35 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:35 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:37 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:37 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:37 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:37 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:39 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:39 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:39 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:39 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:41 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:41 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:41 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:41 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:46 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:46 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:46 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:46 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:49 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:49 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:49 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:49 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:54 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:54 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:54 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:54 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:55:58 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:55:58 UTC] PHP Stack trace:
+[30-Nov-2026 01:55:58 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:55:58 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:02 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:02 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:02 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:02 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:07 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:07 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:07 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:07 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:09 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:09 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:09 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:09 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:11 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:11 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:11 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:11 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:13 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:13 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:13 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:13 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:15 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:15 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:15 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:15 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:17 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:17 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:17 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:17 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:20 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:20 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:20 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:20 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:22 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:22 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:22 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:22 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 01:56:27 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[30-Nov-2026 01:56:27 UTC] PHP Stack trace:
+[30-Nov-2026 01:56:27 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[30-Nov-2026 01:56:27 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[30-Nov-2026 22:24:46 UTC] MxChat: Telegram webhook has no secret configured and the request is not from a Telegram IP range; rejected. Set a webhook secret to secure it.
+[30-Nov-2026 22:24:46 UTC] MxChat: Telegram webhook has no secret configured and the request is not from a Telegram IP range; rejected. Set a webhook secret to secure it.
+[01-Dec-2026 00:14:51 UTC] PHP Warning:  opendir(/home/jpardo/public_html/wp-admin/maint/slot88): Failed to open directory: Permission denied in /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php on line 49
+[01-Dec-2026 00:14:51 UTC] PHP Stack trace:
+[01-Dec-2026 00:14:51 UTC] PHP   1. {main}() /home/jpardo/public_html/wp-cron.php:0
+[01-Dec-2026 00:14:51 UTC] PHP   2. do_action_ref_array($hook_name = 'wordfence_email_activity_report', $args = []) /home/jpardo/public_html/wp-cron.php:191
+[01-Dec-2026 00:14:51 UTC] PHP   3. WP_Hook->do_action($args = []) /home/jpardo/public_html/wp-includes/plugin.php:571
+[01-Dec-2026 00:14:51 UTC] PHP   4. WP_Hook->apply_filters($value = '', $args = []) /home/jpardo/public_html/wp-includes/class-wp-hook.php:377
+[01-Dec-2026 00:14:51 UTC] PHP   5. wfActivityReport::executeCronJob() /home/jpardo/public_html/wp-includes/class-wp-hook.php:353
+[01-Dec-2026 00:14:51 UTC] PHP   6. wfActivityReport->sendReportViaEmail($email_addresses = [0 => 'artesaniasinka2025@gmail.com']) /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:66
+[01-Dec-2026 00:14:51 UTC] PHP   7. wfActivityReport->toEmailView() /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:503
+[01-Dec-2026 00:14:51 UTC] PHP   8. wfActivityReport->getFullReport() /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:493
+[01-Dec-2026 00:14:51 UTC] PHP   9. wfActivityReport->getRecentFilesModified($limit = 10, $directory = *uninitialized*, $time_range = *uninitialized*, $directory_limit = *uninitialized*) /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:179
+[01-Dec-2026 00:14:51 UTC] PHP  10. wfDirectoryIterator->run() /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:404
+[01-Dec-2026 00:14:51 UTC] PHP  11. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:44
+[01-Dec-2026 00:14:51 UTC] PHP  12. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[01-Dec-2026 00:14:51 UTC] PHP  13. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/wp-admin') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:63
+[01-Dec-2026 00:14:51 UTC] PHP  14. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/wp-admin') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[01-Dec-2026 00:14:51 UTC] PHP  15. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/wp-admin/maint') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:63
+[01-Dec-2026 00:14:51 UTC] PHP  16. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/wp-admin/maint') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[01-Dec-2026 00:14:51 UTC] PHP  17. wfRecentlyModifiedFiles->scan($dir = '/home/jpardo/public_html/wp-admin/maint/slot88') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:63
+[01-Dec-2026 00:14:51 UTC] PHP  18. wfDirectoryIterator->scan($dir = '/home/jpardo/public_html/wp-admin/maint/slot88') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php:665
+[01-Dec-2026 00:14:51 UTC] PHP  19. opendir($directory = '/home/jpardo/public_html/wp-admin/maint/slot88') /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:49
+[01-Dec-2026 00:14:51 UTC] PHP Fatal error:  Uncaught TypeError: readdir(): Argument #1 ($dir_handle) must be of type resource or null, bool given in /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php:51
+Stack trace:
+#0 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(51): readdir()
+#1 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#2 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(63): wfRecentlyModifiedFiles->scan()
+#3 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#4 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(63): wfRecentlyModifiedFiles->scan()
+#5 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#6 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(63): wfRecentlyModifiedFiles->scan()
+#7 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(665): wfDirectoryIterator->scan()
+#8 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php(44): wfRecentlyModifiedFiles->scan()
+#9 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(404): wfDirectoryIterator->run()
+#10 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(179): wfActivityReport->getRecentFilesModified()
+#11 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(493): wfActivityReport->getFullReport()
+#12 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(503): wfActivityReport->toEmailView()
+#13 /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfActivityReport.php(66): wfActivityReport->sendReportViaEmail()
+#14 /home/jpardo/public_html/wp-includes/class-wp-hook.php(353): wfActivityReport::executeCronJob()
+#15 /home/jpardo/public_html/wp-includes/class-wp-hook.php(377): WP_Hook->apply_filters()
+#16 /home/jpardo/public_html/wp-includes/plugin.php(571): WP_Hook->do_action()
+#17 /home/jpardo/public_html/wp-cron.php(191): do_action_ref_array()
+#18 {main}
+  thrown in /home/jpardo/public_html/wp-content/plugins/wordfence/lib/wfDirectoryIterator.php on line 51
+[01-Dec-2026 01:11:46 UTC] Telegram send error: cURL error 28: Operation timed out after 5000 milliseconds with 0 bytes received
+[01-Dec-2026 01:11:56 UTC] Telegram send error: cURL error 28: Operation timed out after 5001 milliseconds with 0 bytes received
+[01-Dec-2026 01:53:46 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[01-Dec-2026 01:53:46 UTC] PHP Stack trace:
+[01-Dec-2026 01:53:46 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[01-Dec-2026 01:53:46 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[01-Dec-2026 10:23:13 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[01-Dec-2026 10:23:13 UTC] PHP Stack trace:
+[01-Dec-2026 10:23:13 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[01-Dec-2026 10:23:13 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[01-Dec-2026 13:31:57 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[01-Dec-2026 13:31:57 UTC] PHP Stack trace:
+[01-Dec-2026 13:31:57 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[01-Dec-2026 13:31:57 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[01-Dec-2026 21:33:23 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[01-Dec-2026 21:33:23 UTC] PHP Stack trace:
+[01-Dec-2026 21:33:23 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[01-Dec-2026 21:33:23 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 08:23:28 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 08:23:28 UTC] PHP Stack trace:
+[02-Dec-2026 08:23:28 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 08:23:28 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 09:00:20 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 09:00:20 UTC] PHP Stack trace:
+[02-Dec-2026 09:00:20 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 09:00:20 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 09:00:22 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 09:00:22 UTC] PHP Stack trace:
+[02-Dec-2026 09:00:22 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 09:00:22 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 11:29:31 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 11:29:31 UTC] PHP Stack trace:
+[02-Dec-2026 11:29:31 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 11:29:31 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 11:29:33 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 11:29:33 UTC] PHP Stack trace:
+[02-Dec-2026 11:29:33 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 11:29:33 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 11:29:36 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 11:29:36 UTC] PHP Stack trace:
+[02-Dec-2026 11:29:36 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 11:29:36 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[02-Dec-2026 16:39:24 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[02-Dec-2026 16:39:24 UTC] PHP Stack trace:
+[02-Dec-2026 16:39:24 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[02-Dec-2026 16:39:24 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[03-Dec-2026 04:38:29 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[03-Dec-2026 04:38:29 UTC] PHP Stack trace:
+[03-Dec-2026 04:38:29 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[03-Dec-2026 04:38:29 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[03-Dec-2026 09:59:51 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[03-Dec-2026 09:59:51 UTC] PHP Stack trace:
+[03-Dec-2026 09:59:51 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[03-Dec-2026 09:59:51 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[04-Dec-2026 07:36:36 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[04-Dec-2026 07:36:36 UTC] PHP Stack trace:
+[04-Dec-2026 07:36:36 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[04-Dec-2026 07:36:36 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[04-Dec-2026 16:55:09 UTC] Telegram send error: cURL error 28: Connection timed out after 5001 milliseconds
+[04-Dec-2026 18:00:50 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[04-Dec-2026 18:00:50 UTC] PHP Stack trace:
+[04-Dec-2026 18:00:50 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[04-Dec-2026 18:00:50 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[04-Dec-2026 18:00:51 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[04-Dec-2026 18:00:51 UTC] PHP Stack trace:
+[04-Dec-2026 18:00:51 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[04-Dec-2026 18:00:51 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[04-Dec-2026 18:00:54 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[04-Dec-2026 18:00:54 UTC] PHP Stack trace:
+[04-Dec-2026 18:00:54 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[04-Dec-2026 18:00:54 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17
+[04-Dec-2026 21:41:48 UTC] PHP Warning:  Undefined array key "HTTP_USER_AGENT" in /home/jpardo/public_html/wp-blog-header.php on line 5
+[04-Dec-2026 21:41:48 UTC] PHP Stack trace:
+[04-Dec-2026 21:41:48 UTC] PHP   1. {main}() /home/jpardo/public_html/index.php:0
+[04-Dec-2026 21:41:48 UTC] PHP   2. require() /home/jpardo/public_html/index.php:17

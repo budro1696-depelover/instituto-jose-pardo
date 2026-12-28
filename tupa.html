@@ -1,0 +1,738 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TUPA | Instituto José Pardo</title>
+
+    <meta name="description"
+          content="Consulta el Texto Único de Procedimientos Administrativos del Instituto José Pardo.">
+
+    <!-- FUENTES -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- ICONOS -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ESTILOS -->
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/nosotros.css">
+    <link rel="stylesheet" href="css/tramites.css">
+    <link rel="stylesheet" href="css/visor-pdf.css?v=1">
+
+</head>
+
+<body class="pagina-nosotros pagina-tramites pagina-tupa">
+
+
+<!-- =========================================
+     01. HEADER INSTITUCIONAL
+========================================= -->
+
+<header class="header">
+
+    <div class="header-contenido">
+
+        <a href="index.html" class="header-logo">
+
+            <img src="img/logo-solo.png"
+                 alt="Logo José Pardo">
+
+            <div class="nombre-instituto">
+
+                José Pardo
+
+                <span>
+                    Instituto Superior Tecnológico Público
+                </span>
+
+            </div>
+
+        </a>
+
+        <nav class="nav" id="navegacion">
+
+            <ul class="nav-lista">
+
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+
+                <!-- NOSOTROS -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Nosotros ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="index.html#nosotros">Presentación</a></li>
+                        <li><a href="mision.html">Misión, Visión y Valores</a></li>
+                        <li><a href="conocenos.html">Reseña histórica</a></li>
+                        <li><a href="organizacion.html">Organización Institucional</a></li>
+                        <li><a href="plana.html">Plana Jerárquica</a></li>
+                        <li><a href="docentes.html">Plana Docente</a></li>
+                        <li><a href="local.html">Local Institucional</a></li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+
+                    <a href="index.html#carreras">
+                        Programas de Estudios
+                    </a>
+
+                </li>
+
+                <!-- ADMISIÓN Y MATRÍCULA -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Admisión y Matrícula ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="admision.html">Proceso de Admisión</a></li>
+                        <li><a href="matricula.html">Matrícula</a></li>
+                        <li><a href="becas.html">Becas y Créditos</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- TRANSPARENCIA -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Transparencia ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="convocatorias.html">Convocatorias</a></li>
+                        <li><a href="reglamento.html">Reglamento Interno Institucional</a></li>
+                        <li><a href="reclamaciones.html">Convenios Institucionales</a></li>
+                        <li><a href="licenciamiento.html">Licenciamiento</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- TRÁMITES -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Trámites ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li>
+                            <a href="mesapartes.html">
+                                Mesa de Partes
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="tramites.html">
+                                Procesos Administrativos
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="tupa.html"
+                               aria-current="page">
+                                TUPA
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <!-- SERVICIOS -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Servicios ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="pps.html">Programa de Producción y Servicios</a></li>
+                        <li><a href="biblioteca.html">Biblioteca Virtual</a></li>
+                        <li><a href="bolsatrabajo.html">Bolsa de Trabajo</a></li>
+                        <li><a href="repositorio.html">Repositorio Institucional</a></li>
+
+                    </ul>
+
+                </li>
+
+                <!-- OTRAS PÁGINAS -->
+
+                <li class="nav-item-submenu">
+
+                    <a href="#" class="enlace-submenu">
+                        Otras Páginas ▾
+                    </a>
+
+                    <ul class="submenu">
+
+                        <li><a href="links.html">Links Institucionales</a></li>
+                        <li><a href="comunicados.html">Comunicados</a></li>
+
+                    </ul>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <button class="menu-hamburguesa"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="navegacion"
+                aria-expanded="false">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<!-- =========================================
+     02. PORTADA INSTITUCIONAL
+========================================= -->
+
+<section class="ns-hero">
+
+    <div class="contenedor">
+
+        <div class="ns-migas">
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Inicio
+
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>Trámites</span>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>TUPA</span>
+
+        </div>
+
+        <div class="ns-portada pa-portada">
+
+            <img src="img/nosotros/portadanosotros.jpeg"
+                 alt="Instituto José Pardo">
+
+            <div class="ns-overlay"></div>
+
+            <div class="ns-portada-contenido">
+
+                <span class="ns-etiqueta">
+
+                    <i class="fa-solid fa-book"></i>
+
+                    GESTIÓN ADMINISTRATIVA
+
+                </span>
+
+                <h1>
+
+                    Texto Único de Procedimientos
+                    <span>Administrativos</span>
+
+                </h1>
+
+                <p>
+
+                    Consulta los procedimientos, requisitos
+                    y derechos de tramitación establecidos
+                    en nuestro documento institucional.
+
+                </p>
+
+                <a href="#documento-tupa"
+                   class="pa-btn pa-btn-amarillo">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    Consultar TUPA
+
+                    <i class="fa-solid fa-arrow-down"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     03. DOCUMENTO TUPA
+========================================= -->
+
+<section class="pa-seccion" id="documento-tupa">
+
+    <div class="contenedor">
+
+        <div class="ns-titulo">
+
+            <span class="ns-subtitulo">
+
+                DOCUMENTACIÓN INSTITUCIONAL
+
+            </span>
+
+            <h2>Documento TUPA institucional</h2>
+
+            <p>
+
+                Accede al Texto Único de Procedimientos
+                Administrativos del Instituto José Pardo
+                y consulta la información correspondiente
+                a tus trámites.
+
+            </p>
+
+        </div>
+
+        <div class="pa-layout">
+
+
+            <!-- INFORMACIÓN LATERAL -->
+
+            <aside class="pa-informacion ns-reveal">
+
+                <div class="pa-documento-icono">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                </div>
+
+                <span class="pa-etiqueta">
+
+                    DOCUMENTO INSTITUCIONAL
+
+                </span>
+
+                <h3>TUPA</h3>
+
+                <div class="pa-linea"></div>
+
+                <p>
+
+                    El Texto Único de Procedimientos
+                    Administrativos es un instrumento de
+                    gestión que reúne información sobre los
+                    procedimientos administrativos y servicios
+                    prestados en exclusividad por la institución.
+
+                </p>
+
+
+                <!-- DATOS DEL DOCUMENTO -->
+
+                <div class="pa-datos">
+
+                    <div>
+
+                        <span>
+
+                            <i class="fa-solid fa-file"></i>
+
+                            Formato
+
+                        </span>
+
+                        <strong>PDF</strong>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+
+                            <i class="fa-solid fa-globe"></i>
+
+                            Acceso
+
+                        </span>
+
+                        <strong>Público</strong>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+
+                            <i class="fa-solid fa-download"></i>
+
+                            Descarga
+
+                        </span>
+
+                        <strong>Gratuita</strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTONES -->
+
+                <div class="pa-botones">
+
+                    <a href="documentos/tupa.pdf"
+                       download="TUPA-Jose-Pardo.pdf"
+                       class="pa-btn pa-btn-azul">
+
+                        <i class="fa-solid fa-download"></i>
+
+                        Descargar TUPA
+
+                    </a>
+
+                    <a href="documentos/tupa.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="pa-btn pa-btn-borde">
+
+                        <i class="fa-solid fa-expand"></i>
+
+                        Abrir PDF completo
+
+                    </a>
+
+                </div>
+
+
+                <!-- NOTA INFORMATIVA -->
+
+                <div class="pa-nota">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <p>
+
+                        Consulta los requisitos, plazos y
+                        derechos de tramitación correspondientes
+                        antes de presentar tu solicitud.
+
+                    </p>
+
+                </div>
+
+
+                <!-- MESA DE PARTES -->
+
+                <div class="pa-mesa">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    <h4>¿Deseas realizar un trámite?</h4>
+
+                    <p>
+
+                        Accede a Mesa de Partes Virtual,
+                        completa tu FUT y presenta tu
+                        documentación.
+
+                    </p>
+
+                    <a href="mesapartes.html"
+                       class="pa-btn pa-btn-amarillo">
+
+                        Mesa de Partes
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+
+            <!-- =================================
+                 VISOR PDF
+            ================================= -->
+
+            <div class="vp-visor"
+                 data-visor-pdf="documentos/tupa.pdf"
+                 data-titulo="TUPA Institucional">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     04. ENLACES COMPLEMENTARIOS
+========================================= -->
+
+<section class="pa-seccion pa-fondo-claro">
+
+    <div class="contenedor">
+
+        <div class="ns-titulo ns-reveal">
+
+            <span class="ns-subtitulo">
+
+                SERVICIOS INSTITUCIONALES
+
+            </span>
+
+            <h2>Enlaces de interés</h2>
+
+        </div>
+
+        <div class="pa-enlaces-grid">
+
+
+            <!-- MESA DE PARTES -->
+
+            <a href="mesapartes.html"
+               class="pa-enlace ns-reveal">
+
+                <div class="pa-enlace-icono">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                </div>
+
+                <div class="pa-enlace-texto">
+
+                    <h3>Mesa de Partes Virtual</h3>
+
+                    <p>
+
+                        Completa tu Formulario Único de
+                        Trámites y presenta tus solicitudes.
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </a>
+
+
+            <!-- PROCESOS ADMINISTRATIVOS -->
+
+            <a href="tramites.html"
+               class="pa-enlace ns-reveal">
+
+                <div class="pa-enlace-icono">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                </div>
+
+                <div class="pa-enlace-texto">
+
+                    <h3>Procesos Administrativos</h3>
+
+                    <p>
+
+                        Consulta la guía de procedimientos
+                        y requisitos institucionales.
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================
+     05. FOOTER INSTITUCIONAL
+========================================= -->
+
+<footer class="footer">
+
+    <div class="contenedor footer-contenido">
+
+
+        <!-- INFORMACIÓN INSTITUCIONAL -->
+
+        <div>
+
+            <a href="index.html" class="header-logo">
+
+                <img src="img/logo-solo.png"
+                     alt="Logo José Pardo">
+
+                <div class="nombre-instituto">
+
+                    José Pardo
+
+                    <span>
+                        Instituto Superior Tecnológico Público
+                    </span>
+
+                </div>
+
+            </a>
+
+            <p class="descripcion-footer">
+
+                Formamos profesionales técnicos competentes,
+                comprometidos con la innovación, la tecnología
+                y el desarrollo del país.
+
+            </p>
+
+        </div>
+
+
+        <!-- ENLACES RÁPIDOS -->
+
+        <div>
+
+            <h4>Enlaces rápidos</h4>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="index.html#nosotros">Nosotros</a>
+
+            <a href="index.html#carreras">
+                Programas de Estudios
+            </a>
+
+            <a href="admision.html">Admisión</a>
+
+            <a href="mesapartes.html">Mesa de Partes</a>
+
+        </div>
+
+
+        <!-- CONTACTO -->
+
+        <div>
+
+            <h4>Contáctanos</h4>
+
+            <p>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Av. Miguel Grau 620 - La Victoria, Lima - Perú
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                <a href="tel:+5116804482">
+                    (01) 6804482
+                </a>
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <a href="mailto:mesapartes@jpardo.edu.pe">
+                    mesapartes@jpardo.edu.pe
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- DERECHOS RESERVADOS -->
+
+    <div class="footer-final">
+
+        © 2026 IESTP José Pardo.
+        Todos los derechos reservados.
+
+    </div>
+
+</footer>
+
+
+<!-- VOLVER ARRIBA -->
+
+<button class="btn-volver-arriba"
+        type="button"
+        aria-label="Volver arriba">
+
+    <i class="fa-solid fa-chevron-up"></i>
+
+</button>
+
+
+<!-- JAVASCRIPT GENERAL -->
+
+<script src="js/nosotros.js"></script>
+<script src="js/visor-pdf.js?v=1"></script>
+
+</body>
+
+</html>

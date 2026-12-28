@@ -1,0 +1,793 @@
+
+/* =========================================
+   PROCESOS ADMINISTRATIVOS
+========================================= */
+
+.pagina-tramites {
+    --pa-azul: #0d2233;
+    --pa-azul-claro: #1b4669;
+    --pa-amarillo: #eecd2f;
+    --pa-texto: #526174;
+    --pa-borde: #e0e6ed;
+    --pa-fondo: #f5f7fa;
+
+    background: #ffffff;
+}
+
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.pagina-tramites .pa-portada {
+    min-height: 310px;
+}
+
+.pagina-tramites .pa-portada h1 {
+    font-size: clamp(30px, 4vw, 48px);
+}
+
+.pa-portada p {
+    max-width: 580px;
+}
+
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.pa-seccion {
+    padding: 35px 0;
+}
+
+.pa-fondo-claro {
+    background: var(--pa-fondo);
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.pa-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 44px;
+    padding: 12px 18px;
+
+    border: 1px solid transparent;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.pa-btn:hover {
+    transform: translateY(-2px);
+}
+
+.pa-btn-azul {
+    background: var(--pa-azul);
+    color: #ffffff;
+}
+
+.pa-btn-azul:hover {
+    background: var(--pa-azul-claro);
+    color: #ffffff;
+}
+
+.pa-btn-amarillo {
+    background: var(--pa-amarillo);
+    color: var(--pa-azul);
+}
+
+.pa-btn-amarillo:hover {
+    background: #d9b91d;
+    color: var(--pa-azul);
+}
+
+.pa-btn-borde {
+    background: #ffffff;
+    color: var(--pa-azul-claro);
+
+    border-color: var(--pa-borde);
+}
+
+.pa-btn-borde:hover {
+    background: #edf3f8;
+
+    border-color: var(--pa-azul-claro);
+}
+
+
+/* =========================================
+   DISTRIBUCIÓN PRINCIPAL
+========================================= */
+
+.pa-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, .85fr) minmax(0, 2fr);
+
+    align-items: start;
+
+    gap: 25px;
+}
+
+
+/* =========================================
+   INFORMACIÓN LATERAL
+========================================= */
+
+.pa-informacion {
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--pa-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(13,34,51,.05);
+}
+
+.pa-documento-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 18px;
+
+    background: #fcebec;
+    color: #c0392b;
+
+    border-radius: 12px;
+
+    font-size: 32px;
+}
+
+.pa-etiqueta {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--pa-azul-claro);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.pa-informacion h3 {
+    margin: 0 0 12px;
+
+    color: var(--pa-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.pa-linea {
+    width: 40px;
+    height: 3px;
+
+    margin-bottom: 16px;
+
+    background: var(--pa-amarillo);
+
+    border-radius: 3px;
+}
+
+.pa-informacion > p {
+    margin: 0 0 20px;
+
+    color: var(--pa-texto);
+
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+
+/* =========================================
+   DATOS DEL DOCUMENTO
+========================================= */
+
+.pa-datos {
+    margin-bottom: 20px;
+
+    background: var(--pa-fondo);
+
+    border: 1px solid var(--pa-borde);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.pa-datos > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+    padding: 13px;
+
+    border-bottom: 1px solid var(--pa-borde);
+
+    font-size: 12px;
+}
+
+.pa-datos > div:last-child {
+    border-bottom: none;
+}
+
+.pa-datos span {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--pa-texto);
+}
+
+.pa-datos span i {
+    width: 15px;
+
+    color: var(--pa-azul-claro);
+
+    text-align: center;
+}
+
+.pa-datos strong {
+    color: var(--pa-azul);
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   BOTONES LATERALES
+========================================= */
+
+.pa-botones {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.pa-botones .pa-btn {
+    width: 100%;
+}
+
+
+/* =========================================
+   NOTA INFORMATIVA
+========================================= */
+
+.pa-nota {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin-top: 18px;
+    padding: 14px;
+
+    background: #fffcf0;
+
+    border-left: 3px solid var(--pa-amarillo);
+    border-radius: 0 7px 7px 0;
+}
+
+.pa-nota i {
+    margin-top: 3px;
+
+    color: #947710;
+}
+
+.pa-nota p {
+    margin: 0;
+
+    color: #655a30;
+
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+
+/* =========================================
+   TARJETA MESA DE PARTES
+========================================= */
+
+.pa-mesa {
+    margin-top: 22px;
+    padding: 22px 17px;
+
+    background: linear-gradient(
+        135deg,
+        #0d2233,
+        #1b4669
+    );
+
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.pa-mesa > i {
+    margin-bottom: 12px;
+
+    color: var(--pa-amarillo);
+
+    font-size: 30px;
+}
+
+.pa-mesa h4 {
+    margin: 0 0 10px;
+
+    color: #ffffff;
+
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.pa-mesa p {
+    margin: 0 0 17px;
+
+    color: #dce6ee;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.pa-mesa .pa-btn {
+    width: 100%;
+}
+
+
+/* =========================================
+   VISOR PDF
+========================================= */
+
+.pa-visor {
+    min-width: 0;
+
+    background: #e8edf2;
+
+    border: 1px solid var(--pa-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(13,34,51,.07);
+
+    overflow: hidden;
+}
+
+
+/* CABECERA DEL VISOR */
+
+.pa-visor-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+    padding: 14px 18px;
+
+    background: var(--pa-azul);
+
+    border-bottom: 3px solid var(--pa-amarillo);
+}
+
+.pa-visor-titulo {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+
+    gap: 12px;
+}
+
+.pa-visor-titulo > i {
+    flex-shrink: 0;
+
+    color: var(--pa-amarillo);
+
+    font-size: 25px;
+}
+
+.pa-visor-titulo strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pa-visor-titulo span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #c5d3e0;
+
+    font-size: 11px;
+}
+
+
+/* CONTROLES DEL VISOR */
+
+.pa-visor-controles {
+    display: flex;
+
+    flex-shrink: 0;
+
+    gap: 8px;
+}
+
+.pa-visor-controles a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    background: rgba(255,255,255,.1);
+    color: #ffffff;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    transition: .3s ease;
+}
+
+.pa-visor-controles a:hover {
+    background: var(--pa-amarillo);
+    color: var(--pa-azul);
+}
+
+
+/* =========================================
+   DOCUMENTO PDF
+========================================= */
+
+.pa-pdf {
+    display: block;
+
+    width: 100%;
+    height: 850px;
+
+    background: #e8edf2;
+
+    border: none;
+}
+
+
+/* PIE DEL VISOR */
+
+.pa-visor-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+    padding: 13px;
+
+    background: #ffffff;
+
+    border-top: 1px solid var(--pa-borde);
+
+    color: var(--pa-texto);
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   VISOR ALTERNATIVO
+========================================= */
+
+.pa-pdf-alternativo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+
+    min-height: 350px;
+    padding: 30px;
+
+    text-align: center;
+}
+
+.pa-pdf-alternativo > i {
+    color: #c0392b;
+
+    font-size: 55px;
+}
+
+.pa-pdf-alternativo h3 {
+    color: var(--pa-azul);
+
+    font-size: 20px;
+}
+
+.pa-pdf-alternativo p {
+    color: var(--pa-texto);
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   ENLACES COMPLEMENTARIOS
+========================================= */
+
+.pa-enlaces-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.pa-enlace {
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--pa-borde);
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.pa-enlace:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--pa-amarillo);
+
+    box-shadow: 0 6px 20px rgba(13,34,51,.08);
+}
+
+.pa-enlace-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 55px;
+    height: 55px;
+
+    background: #edf3f8;
+    color: var(--pa-azul-claro);
+
+    border-radius: 10px;
+
+    font-size: 24px;
+
+    transition: .3s ease;
+}
+
+.pa-enlace:hover .pa-enlace-icono {
+    background: var(--pa-azul);
+    color: var(--pa-amarillo);
+}
+
+.pa-enlace-texto {
+    flex: 1;
+}
+
+.pa-enlace h3 {
+    margin: 0 0 7px;
+
+    color: var(--pa-azul);
+
+    font-size: 16px;
+}
+
+.pa-enlace p {
+    margin: 0;
+
+    color: var(--pa-texto);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.pa-enlace > i:last-child {
+    color: var(--pa-azul-claro);
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pa-btn:focus-visible,
+.pa-enlace:focus-visible,
+.pa-visor-controles a:focus-visible {
+    outline: 3px solid var(--pa-amarillo);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .pa-layout {
+        grid-template-columns:
+            minmax(0, 1fr) minmax(0, 1.7fr);
+
+        gap: 18px;
+    }
+
+    .pa-informacion {
+        padding: 20px;
+    }
+
+    .pa-pdf {
+        height: 780px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 768px) {
+
+    .pagina-tramites .pa-portada {
+        min-height: 290px;
+    }
+
+    .pa-seccion {
+        padding: 25px 0;
+    }
+
+    .pa-layout,
+    .pa-enlaces-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pa-informacion {
+        padding: 22px;
+    }
+
+    .pa-pdf {
+        height: 600px;
+    }
+
+    .pa-visor-header {
+        padding: 12px;
+    }
+
+    .pa-visor-titulo strong {
+        font-size: 12px;
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 480px) {
+
+    .pa-pdf {
+        height: 500px;
+    }
+
+    .pa-visor-controles a {
+        width: 30px;
+        height: 30px;
+    }
+
+    .pa-visor-titulo > i {
+        font-size: 20px;
+    }
+
+    .pa-visor-footer {
+        font-size: 11px;
+    }
+
+    .pa-enlace {
+        padding: 17px;
+        gap: 12px;
+    }
+
+}
+
+
+/* REDUCIR MOVIMIENTO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pa-btn,
+    .pa-enlace,
+    .pa-enlace-icono {
+        transition: none;
+    }
+
+    .pa-btn:hover,
+    .pa-enlace:hover {
+        transform: none;
+    }
+
+}
+/* =========================================
+   AJUSTES ESPECÍFICOS - TUPA
+========================================= */
+
+.pagina-tupa .pa-portada {
+    min-height: 340px;
+}
+
+.pagina-tupa .ns-portada-contenido {
+    max-width: 850px;
+}
+
+.pagina-tupa .pa-portada h1 {
+    max-width: 780px;
+
+    font-size: clamp(28px, 3.5vw, 43px);
+    line-height: 1.25;
+}
+
+.pagina-tupa .pa-portada p {
+    max-width: 620px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .pagina-tupa .pa-portada {
+        min-height: 320px;
+    }
+
+    .pagina-tupa .pa-portada h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .pagina-tupa .pa-portada h1 {
+        font-size: 26px;
+    }
+
+}

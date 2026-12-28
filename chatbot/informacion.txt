@@ -1,0 +1,86 @@
+
+[PREGUNTA]
+hola | buenos dias | buenas tardes | buenas noches| pregunta
+[RESPUESTA]
+¡Bienvenido al Instituto José Pardo! Puedo ayudarte con información sobre nuestros programas de estudio, admisión, ubicación y contacto.
+
+[PREGUNTA]
+carreras | programas | que carreras ofrecen | oferta educativa
+[RESPUESTA]
+Contamos con 7 programas de estudio:
+
+1. Desarrollo de Sistemas de Información.
+2. Mecatrónica Automotriz.
+3. Electrónica Industrial.
+4. Metalurgia.
+5. Construcción Civil.
+6. Mecánica de Producción Industrial.
+7. Electricidad Industrial.
+
+[PREGUNTA]
+duracion | cuantos años | cuanto dura
+[RESPUESTA]
+Nuestros programas de estudio tienen una duración de 3 años.
+
+[PREGUNTA]
+ubicacion | direccion | donde queda | donde estan
+[RESPUESTA]
+Estamos ubicados en Av. Miguel Grau 620, La Victoria, Lima - Perú.
+
+[PREGUNTA]
+contacto | telefono | correo | email
+[RESPUESTA]
+Puedes comunicarte con nosotros mediante:
+
+Teléfono: (01) 6804482
+Correo: mesapartes@jpardo.edu.pe
+
+[PREGUNTA]
+admision | matricula | matricularme | inscripcion | postular
+[RESPUESTA]
+Para obtener información sobre el proceso de admisión, visita la sección Admisión de nuestra página web o selecciona el botón MATRÍCÚLATE AHORA.
+
+[PREGUNTA]
+instituto | historia | quienes son
+[RESPUESTA]
+El Instituto José Pardo brinda educación superior tecnológica orientada a la formación práctica y profesional.
+
+[PREGUNTA]
+desarrollo de sistemas | dsi | programacion | informatica
+[RESPUESTA]
+El programa de Desarrollo de Sistemas de Información está orientado al diseño, programación y desarrollo de soluciones tecnológicas.
+
+[PREGUNTA]
+mecatronica | automotriz
+[RESPUESTA]
+Mecatrónica Automotriz integra conocimientos de mecánica, electrónica y tecnología aplicada al sector automotriz.
+
+[PREGUNTA]
+electronica | electronica industrial
+[RESPUESTA]
+Electrónica Industrial está orientada al aprendizaje de circuitos, sistemas electrónicos y automatización.
+
+[PREGUNTA]
+metalurgia
+[RESPUESTA]
+El programa de Metalurgia desarrolla conocimientos relacionados con los procesos metalúrgicos.
+
+[PREGUNTA]
+construccion | construccion civil
+[RESPUESTA]
+Construcción Civil está orientada a la planificación, ejecución y supervisión de proyectos de construcción.
+
+[PREGUNTA]
+mecanica de produccion | mpi
+[RESPUESTA]
+Mecánica de Producción Industrial está orientada a los procesos de fabricación, producción y mantenimiento industrial.
+
+[PREGUNTA]
+electricidad | electricidad industrial
+[RESPUESTA]
+Electricidad Industrial desarrolla conocimientos sobre instalaciones, sistemas eléctricos y mantenimiento industrial.
+
+[PREGUNTA]
+gracias | muchas gracias
+[RESPUESTA]
+¡Gracias por comunicarte con nosotros! Estamos para ayudarte.

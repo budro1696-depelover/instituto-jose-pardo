@@ -1,0 +1,1004 @@
+
+/* =========================================
+   MESA DE PARTES VIRTUAL
+========================================= */
+
+.pagina-mesapartes {
+    --mp-azul: #0d2233;
+    --mp-azul-claro: #1b4669;
+    --mp-amarillo: #eecd2f;
+    --mp-fondo: #f5f7fa;
+    --mp-texto: #526174;
+    --mp-borde: #e0e6ed;
+
+    background: #ffffff;
+}
+
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.pagina-mesapartes .mp-portada {
+    min-height: 320px;
+}
+
+.pagina-mesapartes .mp-portada h1 {
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+.mp-portada p {
+    max-width: 550px;
+}
+
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.mp-seccion {
+    padding: 35px 0;
+}
+
+.mp-fondo-claro {
+    background: var(--mp-fondo);
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.mp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 44px;
+    padding: 12px 18px;
+
+    border: 1px solid transparent;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        background .3s ease,
+        color .3s ease,
+        transform .3s ease;
+}
+
+.mp-btn:hover {
+    transform: translateY(-2px);
+}
+
+.mp-btn-azul {
+    background: var(--mp-azul);
+    color: #ffffff;
+}
+
+.mp-btn-azul:hover {
+    background: var(--mp-azul-claro);
+    color: #ffffff;
+}
+
+.mp-btn-amarillo {
+    background: var(--mp-amarillo);
+    color: var(--mp-azul);
+}
+
+.mp-btn-amarillo:hover {
+    background: #d9b91d;
+    color: var(--mp-azul);
+}
+
+.mp-btn-borde {
+    background: #ffffff;
+    color: var(--mp-azul-claro);
+
+    border-color: var(--mp-borde);
+}
+
+.mp-btn-borde:hover {
+    background: #edf3f8;
+
+    border-color: var(--mp-azul-claro);
+}
+
+
+/* =========================================
+   AVISO IMPORTANTE
+========================================= */
+
+.mp-aviso {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 18px;
+
+    padding: 22px;
+    margin-bottom: 25px;
+
+    background: #fffcf0;
+
+    border: 1px solid #eee2ac;
+    border-left: 4px solid var(--mp-amarillo);
+    border-radius: 9px;
+}
+
+.mp-aviso-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 45px;
+    height: 45px;
+
+    background: #f7edbd;
+    color: #947710;
+
+    border-radius: 9px;
+
+    font-size: 22px;
+}
+
+.mp-aviso-texto h3 {
+    margin: 0 0 10px;
+
+    color: #665318;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.mp-aviso-texto p {
+    margin: 0 0 8px;
+
+    color: #655a30;
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.mp-aviso-texto p:last-child {
+    margin-bottom: 0;
+}
+
+.mp-aviso-texto a {
+    color: var(--mp-azul-claro);
+
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+}
+
+.mp-aviso-texto a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   TARJETAS DE SERVICIOS
+========================================= */
+
+.mp-servicios-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+.mp-servicio {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 28px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(13,34,51,.04);
+
+    overflow: hidden;
+
+    transition: .3s ease;
+}
+
+.mp-servicio::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: var(--mp-azul);
+}
+
+.mp-servicio:nth-child(2)::before {
+    background: var(--mp-amarillo);
+}
+
+.mp-servicio:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--mp-amarillo);
+
+    box-shadow: 0 10px 25px rgba(13,34,51,.09);
+}
+
+.mp-servicio-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 18px;
+
+    background: #edf3f8;
+    color: var(--mp-azul-claro);
+
+    border-radius: 12px;
+
+    font-size: 28px;
+
+    transition: .3s ease;
+}
+
+.mp-servicio:hover .mp-servicio-icono {
+    background: var(--mp-azul);
+    color: var(--mp-amarillo);
+}
+
+.mp-servicio-etiqueta {
+    margin-bottom: 8px;
+
+    color: var(--mp-azul-claro);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.mp-servicio h3 {
+    margin: 0 0 12px;
+
+    color: var(--mp-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+}
+
+.mp-servicio p {
+    margin: 0 0 18px;
+
+    color: var(--mp-texto);
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.mp-correo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    margin-top: auto;
+    margin-bottom: 15px;
+    padding: 13px;
+
+    background: var(--mp-fondo);
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 7px;
+
+    color: var(--mp-azul-claro);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+}
+
+.mp-correo i {
+    flex-shrink: 0;
+}
+
+.mp-servicio .mp-btn {
+    width: 100%;
+}
+
+.mp-servicio .mp-btn i:last-child {
+    margin-left: auto;
+}
+
+
+/* =========================================
+   PASOS PARA REALIZAR TRÁMITES
+========================================= */
+
+.mp-pasos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+.mp-paso {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 10px;
+
+    transition: .3s ease;
+}
+
+.mp-paso:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--mp-amarillo);
+
+    box-shadow: 0 8px 20px rgba(13,34,51,.08);
+}
+
+.mp-paso-numero {
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+
+    color: #c9d3df;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.mp-paso-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    margin-bottom: 18px;
+
+    background: #edf3f8;
+    color: var(--mp-azul-claro);
+
+    border-radius: 9px;
+
+    font-size: 22px;
+
+    transition: .3s ease;
+}
+
+.mp-paso:hover .mp-paso-icono {
+    background: var(--mp-azul);
+    color: var(--mp-amarillo);
+}
+
+.mp-paso h3 {
+    margin: 0 0 10px;
+
+    color: var(--mp-azul);
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.mp-paso p {
+    margin: 0 0 15px;
+
+    color: var(--mp-texto);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.mp-paso a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-top: auto;
+    padding-top: 12px;
+
+    border-top: 1px solid var(--mp-borde);
+
+    color: var(--mp-azul-claro);
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.mp-paso a:hover {
+    color: #a58a13;
+}
+
+
+/* =========================================
+   DISTRIBUCIÓN DEL PDF
+========================================= */
+
+.mp-pdf-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, .85fr) minmax(0, 1.8fr);
+
+    align-items: start;
+
+    gap: 25px;
+}
+
+
+/* =========================================
+   INFORMACIÓN LATERAL DEL PDF
+========================================= */
+
+.mp-pdf-informacion {
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(13,34,51,.04);
+}
+
+.mp-pdf-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 18px;
+
+    background: #fcebec;
+    color: #c0392b;
+
+    border-radius: 12px;
+
+    font-size: 32px;
+}
+
+.mp-pdf-informacion h3 {
+    margin: 0 0 12px;
+
+    color: var(--mp-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.mp-pdf-informacion > p {
+    margin: 0 0 20px;
+
+    color: var(--mp-texto);
+
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+
+/* DATOS DEL ARCHIVO */
+
+.mp-archivo-datos {
+    margin-bottom: 20px;
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.mp-archivo-datos > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 12px;
+
+    border-bottom: 1px solid var(--mp-borde);
+
+    font-size: 12px;
+}
+
+.mp-archivo-datos > div:last-child {
+    border-bottom: none;
+}
+
+.mp-archivo-datos span {
+    color: var(--mp-texto);
+}
+
+.mp-archivo-datos strong {
+    color: var(--mp-azul);
+}
+
+
+/* BOTONES LATERALES */
+
+.mp-pdf-informacion .mp-btn {
+    display: flex;
+
+    width: 100%;
+
+    margin-bottom: 10px;
+}
+
+
+/* NOTA */
+
+.mp-pdf-nota {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin-top: 20px;
+    padding: 14px;
+
+    background: var(--mp-fondo);
+
+    border-left: 3px solid var(--mp-amarillo);
+    border-radius: 0 6px 6px 0;
+}
+
+.mp-pdf-nota i {
+    margin-top: 3px;
+
+    color: var(--mp-azul-claro);
+}
+
+.mp-pdf-nota p {
+    margin: 0;
+
+    color: var(--mp-texto);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   VISOR PDF
+========================================= */
+
+.mp-visor {
+    min-width: 0;
+
+    background: #e8edf2;
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(13,34,51,.08);
+
+    overflow: hidden;
+}
+
+
+/* CABECERA DEL VISOR */
+
+.mp-visor-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding: 12px 17px;
+
+    background: var(--mp-azul);
+
+    border-bottom: 3px solid var(--mp-amarillo);
+}
+
+.mp-visor-titulo {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+
+    gap: 10px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.mp-visor-titulo i {
+    flex-shrink: 0;
+
+    color: var(--mp-amarillo);
+
+    font-size: 20px;
+}
+
+.mp-visor-titulo span {
+    overflow-wrap: anywhere;
+}
+
+.mp-visor-controles {
+    display: flex;
+
+    flex-shrink: 0;
+
+    gap: 7px;
+}
+
+.mp-visor-controles a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: rgba(255,255,255,.1);
+    color: #ffffff;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    transition: .3s ease;
+}
+
+.mp-visor-controles a:hover {
+    background: var(--mp-amarillo);
+    color: var(--mp-azul);
+}
+
+
+/* DOCUMENTO PDF */
+
+.mp-pdf {
+    display: block;
+
+    width: 100%;
+    height: 720px;
+
+    border: none;
+
+    background: #e8edf2;
+}
+
+
+/* PIE DEL VISOR */
+
+.mp-visor-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 13px;
+
+    background: #ffffff;
+
+    border-top: 1px solid var(--mp-borde);
+
+    color: var(--mp-texto);
+
+    font-size: 12px;
+}
+
+
+/* VISOR ALTERNATIVO */
+
+.mp-pdf-alternativo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    min-height: 350px;
+
+    padding: 30px;
+
+    text-align: center;
+}
+
+.mp-pdf-alternativo > i {
+    color: #c0392b;
+
+    font-size: 55px;
+}
+
+.mp-pdf-alternativo h3 {
+    color: var(--mp-azul);
+
+    font-size: 18px;
+}
+
+.mp-pdf-alternativo p {
+    color: var(--mp-texto);
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ENLACES COMPLEMENTARIOS
+========================================= */
+
+.mp-enlaces-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.mp-enlace {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--mp-borde);
+    border-radius: 10px;
+
+    transition: .3s ease;
+}
+
+.mp-enlace:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--mp-amarillo);
+
+    box-shadow: 0 5px 18px rgba(13,34,51,.08);
+}
+
+.mp-enlace-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+
+    background: #edf3f8;
+    color: var(--mp-azul-claro);
+
+    border-radius: 9px;
+
+    font-size: 22px;
+
+    transition: .3s ease;
+}
+
+.mp-enlace:hover .mp-enlace-icono {
+    background: var(--mp-azul);
+    color: var(--mp-amarillo);
+}
+
+.mp-enlace h3 {
+    margin: 0 0 6px;
+
+    color: var(--mp-azul);
+
+    font-size: 16px;
+}
+
+.mp-enlace p {
+    margin: 0;
+
+    color: var(--mp-texto);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.mp-enlace > i:last-child {
+    margin-left: auto;
+
+    color: var(--mp-azul-claro);
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.mp-btn:focus-visible,
+.mp-visor-controles a:focus-visible,
+.mp-enlace:focus-visible,
+.mp-paso a:focus-visible {
+    outline: 3px solid var(--mp-amarillo);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .mp-pasos-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .mp-pdf-layout {
+        grid-template-columns:
+            minmax(0, 1fr) minmax(0, 1.5fr);
+
+        gap: 18px;
+    }
+
+    .mp-pdf-informacion {
+        padding: 20px;
+    }
+
+    .mp-pdf {
+        height: 650px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 768px) {
+
+    .pagina-mesapartes .mp-portada {
+        min-height: 290px;
+    }
+
+    .mp-seccion {
+        padding: 25px 0;
+    }
+
+    .mp-servicios-grid,
+    .mp-pdf-layout,
+    .mp-enlaces-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mp-aviso {
+        padding: 17px;
+
+        gap: 12px;
+    }
+
+    .mp-aviso-icono {
+        width: 35px;
+        height: 35px;
+
+        font-size: 17px;
+    }
+
+    .mp-servicio {
+        padding: 22px;
+    }
+
+    .mp-pdf {
+        height: 550px;
+    }
+
+    .mp-visor-header {
+        padding: 12px;
+    }
+
+    .mp-visor-titulo {
+        font-size: 11px;
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 480px) {
+
+    .mp-pasos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mp-aviso {
+        flex-direction: column;
+    }
+
+    .mp-correo {
+        font-size: 12px;
+    }
+
+    .mp-pdf {
+        height: 480px;
+    }
+
+    .mp-visor-controles a {
+        width: 30px;
+        height: 30px;
+    }
+
+    .mp-visor-footer {
+        font-size: 11px;
+    }
+
+}
+
+
+/* REDUCIR ANIMACIONES */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mp-btn,
+    .mp-servicio,
+    .mp-servicio-icono,
+    .mp-paso,
+    .mp-paso-icono,
+    .mp-enlace,
+    .mp-enlace-icono {
+        transition: none;
+    }
+
+    .mp-btn:hover,
+    .mp-servicio:hover,
+    .mp-paso:hover,
+    .mp-enlace:hover {
+        transform: none;
+    }
+
+}

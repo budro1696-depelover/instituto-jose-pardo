@@ -1,0 +1,1327 @@
+
+/* =========================================
+   ADMISIÓN - JOSÉ PARDO
+========================================= */
+
+.pagina-admision {
+    --adm-azul: #0d2233;
+    --adm-azul-claro: #1b4669;
+    --adm-amarillo: #eecd2f;
+    --adm-texto: #526174;
+    --adm-borde: #e0e6ed;
+    --adm-fondo: #f5f7fa;
+
+    background: #ffffff;
+}
+
+.pagina-admision [hidden] {
+    display: none !important;
+}
+
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.pagina-admision .adm-portada {
+    min-height: 350px;
+}
+
+.adm-portada h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    margin-bottom: 10px;
+}
+
+.adm-portada h2 {
+    color: #ffffff;
+    font-size: clamp(18px, 2.5vw, 27px);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.adm-portada p {
+    max-width: 550px;
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.adm-btn-amarillo,
+.adm-btn-blanco {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    padding: 13px 20px;
+
+    border: 1px solid transparent;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.adm-btn-amarillo {
+    background: var(--adm-amarillo);
+    color: var(--adm-azul);
+}
+
+.adm-btn-amarillo:hover {
+    background: #ffffff;
+    color: var(--adm-azul);
+    transform: translateY(-3px);
+}
+
+.adm-btn-blanco {
+    background: transparent;
+    border-color: rgba(255,255,255,.4);
+    color: #ffffff;
+}
+
+.adm-btn-blanco:hover {
+    background: #ffffff;
+    color: var(--adm-azul);
+}
+
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.adm-seccion {
+    padding: 35px 0;
+}
+
+.adm-fondo-claro {
+    background: var(--adm-fondo);
+}
+
+#modalidades {
+    scroll-margin-top: 130px;
+}
+
+
+/* =========================================
+   PESTAÑAS DE MODALIDADES
+========================================= */
+
+.adm-tabs {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+    padding: 7px;
+    margin-bottom: 25px;
+
+    background: #edf1f5;
+
+    border: 1px solid var(--adm-borde);
+    border-radius: 10px;
+}
+
+.adm-tab {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 58px;
+    padding: 12px 15px;
+
+    background: transparent;
+
+    border: none;
+    border-radius: 7px;
+
+    color: var(--adm-azul-claro);
+
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.adm-tab i {
+    font-size: 19px;
+}
+
+.adm-tab:hover {
+    background: #ffffff;
+    color: var(--adm-azul);
+}
+
+.adm-tab.activo {
+    background: var(--adm-azul);
+    color: #ffffff;
+
+    box-shadow: 0 4px 12px rgba(13,34,51,.15);
+}
+
+.adm-tab.activo i {
+    color: var(--adm-amarillo);
+}
+
+.adm-tab.activo::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 35%;
+
+    width: 30%;
+    height: 3px;
+
+    background: var(--adm-amarillo);
+    border-radius: 3px;
+}
+
+
+/* =========================================
+   PANELES
+========================================= */
+
+.adm-panel {
+    display: none;
+}
+
+.adm-panel.activo {
+    display: block;
+
+    animation: admEntrada .4s ease;
+}
+
+@keyframes admEntrada {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   INTRODUCCIÓN
+========================================= */
+
+.adm-introduccion {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 18px;
+    padding: 22px;
+    margin-bottom: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--adm-borde);
+    border-left: 4px solid var(--adm-amarillo);
+    border-radius: 8px;
+}
+
+.adm-icono-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 60px;
+    height: 60px;
+
+    background: #edf3f8;
+    color: var(--adm-azul-claro);
+
+    border-radius: 10px;
+
+    font-size: 26px;
+}
+
+.adm-introduccion h2 {
+    margin: 0 0 8px;
+
+    color: var(--adm-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.adm-introduccion p {
+    margin: 0;
+
+    color: var(--adm-texto);
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+/* =========================================
+   TARJETA DE PAGO
+========================================= */
+
+.adm-pago {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 25px;
+    padding: 30px;
+
+    background: linear-gradient(
+        120deg,
+        #0d2233,
+        #1b4669
+    );
+
+    border-radius: 12px;
+    border-bottom: 4px solid var(--adm-amarillo);
+
+    overflow: hidden;
+}
+
+.adm-pago::before {
+    content: "";
+
+    position: absolute;
+
+    top: -120px;
+    right: -80px;
+
+    width: 300px;
+    height: 300px;
+
+    border: 40px solid rgba(255,255,255,.025);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.adm-pago-banco {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.adm-banco-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 75px;
+    height: 75px;
+
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 12px;
+
+    color: var(--adm-amarillo);
+
+    font-size: 32px;
+}
+
+.adm-banco-info {
+    min-width: 0;
+}
+
+.adm-pago-etiqueta {
+    color: var(--adm-amarillo);
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.adm-banco-info h3 {
+    margin: 7px 0 12px;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+}
+
+.adm-cuenta-label {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #c8d6e2;
+
+    font-size: 12px;
+}
+
+.adm-cuenta-fila {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.adm-cuenta-fila strong {
+    color: var(--adm-amarillo);
+
+    font-size: clamp(20px, 3vw, 30px);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#adm-copiar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: rgba(255,255,255,.12);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+#adm-copiar:hover {
+    background: var(--adm-amarillo);
+    color: var(--adm-azul);
+}
+
+#adm-copia-estado {
+    display: block;
+
+    color: var(--adm-amarillo);
+
+    font-size: 11px;
+}
+
+.adm-banco-info p {
+    margin: 9px 0 0;
+
+    color: #dce6ee;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* MONTO */
+
+.adm-pago-monto {
+    position: relative;
+
+    padding: 15px 10px 15px 30px;
+
+    border-left: 1px solid rgba(255,255,255,.2);
+
+    text-align: center;
+}
+
+.adm-pago-monto > span {
+    display: block;
+
+    color: #dce6ee;
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.adm-pago-monto strong {
+    display: block;
+
+    margin: 5px 0;
+
+    color: var(--adm-amarillo);
+
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 800;
+}
+
+.adm-pago-monto p {
+    max-width: 260px;
+    margin: 0 auto;
+
+    color: #dce6ee;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   ALERTAS INFORMATIVAS
+========================================= */
+
+.adm-alerta {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 15px;
+    padding: 15px 18px;
+
+    background: #fffcf0;
+
+    border: 1px solid #f0e6b4;
+    border-left: 4px solid var(--adm-amarillo);
+    border-radius: 6px;
+}
+
+.adm-alerta i {
+    margin-top: 3px;
+
+    color: #987b12;
+
+    font-size: 18px;
+}
+
+.adm-alerta p {
+    margin: 0;
+
+    color: #655a30;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   TÍTULO DE LOS PASOS
+========================================= */
+
+.adm-pasos-titulo {
+    margin: 35px 0 25px;
+
+    text-align: center;
+}
+
+.adm-pasos-titulo h2 {
+    margin: 8px 0;
+
+    color: var(--adm-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 700;
+}
+
+.adm-pasos-titulo p {
+    color: var(--adm-texto);
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   TARJETAS DE INSCRIPCIÓN
+========================================= */
+
+.adm-pasos-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.adm-paso {
+    position: relative;
+
+    padding: 23px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--adm-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(13,34,51,.035);
+
+    overflow: hidden;
+
+    transition: .3s ease;
+}
+
+.adm-paso::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: var(--adm-amarillo);
+
+    transition: width .35s ease;
+}
+
+.adm-paso:hover {
+    transform: translateY(-5px);
+
+    border-color: #c9d6e2;
+
+    box-shadow: 0 10px 25px rgba(13,34,51,.09);
+}
+
+.adm-paso:hover::after {
+    width: 100%;
+}
+
+.adm-paso-superior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 17px;
+}
+
+.adm-paso-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 56px;
+    height: 56px;
+
+    background: #edf3f8;
+    color: var(--adm-azul-claro);
+
+    border-radius: 10px;
+
+    font-size: 24px;
+
+    transition: .3s ease;
+}
+
+.adm-paso:hover .adm-paso-icono {
+    background: var(--adm-azul);
+    color: var(--adm-amarillo);
+}
+
+.adm-paso-numero {
+    color: #c6d0db;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 38px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    transition: .3s ease;
+}
+
+.adm-paso:hover .adm-paso-numero {
+    color: #c2a324;
+}
+
+.adm-paso h3 {
+    margin: 0 0 12px;
+
+    color: var(--adm-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.adm-paso p {
+    margin: 0 0 10px;
+
+    color: var(--adm-texto);
+
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.adm-paso strong {
+    color: var(--adm-azul);
+}
+
+
+/* =========================================
+   REQUISITOS
+========================================= */
+
+.adm-requisitos {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.adm-requisitos li {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 9px;
+
+    color: var(--adm-texto);
+
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.adm-requisitos li i {
+    flex-shrink: 0;
+
+    margin-top: 4px;
+
+    color: #1b4669;
+}
+
+
+/* PASO FINAL */
+
+.adm-paso-final {
+    background: linear-gradient(
+        135deg,
+        #f5faf7,
+        #ffffff
+    );
+
+    border-color: #d6e7dc;
+}
+
+.adm-paso-final .adm-paso-icono {
+    background: #e5f2e9;
+    color: #26734b;
+}
+
+.adm-final-mensaje {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    margin-top: 18px;
+    padding: 13px;
+
+    background: #e9f5ed;
+    color: #26734b;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   EXONERACIÓN
+========================================= */
+
+.adm-modalidades-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.adm-modalidad-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px 24px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--adm-borde);
+    border-radius: 12px;
+
+    text-align: center;
+
+    transition: .3s ease;
+}
+
+.adm-modalidad-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--adm-amarillo);
+
+    box-shadow: 0 10px 25px rgba(13,34,51,.08);
+}
+
+.adm-modalidad-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 70px;
+    height: 70px;
+
+    background: #edf3f8;
+    color: var(--adm-azul-claro);
+
+    border-radius: 12px;
+
+    font-size: 30px;
+
+    transition: .3s ease;
+}
+
+.adm-modalidad-card:hover .adm-modalidad-icono,
+.adm-extra-card:hover .adm-modalidad-icono {
+    background: var(--adm-azul);
+    color: var(--adm-amarillo);
+}
+
+.adm-modalidad-card h3 {
+    margin: 20px 0 10px;
+
+    color: var(--adm-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.adm-linea {
+    width: 35px;
+    height: 3px;
+
+    margin-bottom: 15px;
+
+    background: var(--adm-amarillo);
+
+    border-radius: 3px;
+}
+
+.adm-modalidad-card p {
+    margin: 0;
+
+    color: var(--adm-texto);
+
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+/* =========================================
+   INGRESO EXTRAORDINARIO
+========================================= */
+
+.adm-extra-layout {
+    display: grid;
+
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+
+    align-items: stretch;
+
+    gap: 22px;
+}
+
+.adm-extra-cards {
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.adm-extra-card {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+
+    gap: 20px;
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--adm-borde);
+    border-radius: 10px;
+
+    transition: .3s ease;
+}
+
+.adm-extra-card:hover {
+    border-color: var(--adm-amarillo);
+
+    box-shadow: 0 5px 20px rgba(13,34,51,.07);
+}
+
+.adm-extra-card h3 {
+    margin: 0 0 10px;
+
+    color: var(--adm-azul);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+}
+
+.adm-extra-card p {
+    margin: 0;
+
+    color: var(--adm-texto);
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   TARJETA MINEDU
+========================================= */
+
+.adm-minedu {
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid var(--adm-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(13,34,51,.05);
+}
+
+.adm-minedu img {
+    display: block;
+
+    width: 100%;
+    height: 200px;
+
+    padding: 10px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+}
+
+.adm-minedu-info {
+    padding: 20px;
+
+    background: var(--adm-azul);
+
+    text-align: center;
+
+    border-top: 3px solid var(--adm-amarillo);
+}
+
+.adm-minedu-info h3 {
+    margin: 0 0 8px;
+
+    color: #ffffff;
+
+    font-size: 17px;
+}
+
+.adm-minedu-info p {
+    margin-bottom: 15px;
+
+    color: #dce6ee;
+
+    font-size: 12px;
+}
+
+.adm-minedu-info a {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 9px;
+    padding: 11px 16px;
+
+    background: var(--adm-amarillo);
+    color: var(--adm-azul);
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.adm-minedu-info a:hover {
+    background: #ffffff;
+}
+
+
+/* =========================================
+   PROGRAMAS DE ESTUDIOS
+========================================= */
+
+.adm-carreras-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+.adm-carrera {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+    padding: 17px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--adm-borde);
+    border-radius: 8px;
+
+    color: var(--adm-azul);
+
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.adm-carrera > i:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    background: #edf3f8;
+    color: var(--adm-azul-claro);
+
+    border-radius: 7px;
+
+    font-size: 19px;
+
+    transition: .3s ease;
+}
+
+.adm-carrera span {
+    flex: 1;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.adm-carrera > i:last-child {
+    color: #8796a5;
+
+    font-size: 12px;
+}
+
+.adm-carrera:hover {
+    border-color: var(--adm-amarillo);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px rgba(13,34,51,.07);
+}
+
+.adm-carrera:hover > i:first-child {
+    background: var(--adm-azul);
+    color: var(--adm-amarillo);
+}
+
+
+/* =========================================
+   CONTACTO
+========================================= */
+
+.adm-contacto {
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+    padding: 28px;
+
+    background: linear-gradient(
+        135deg,
+        #0d2233,
+        #1b4669
+    );
+
+    border-radius: 12px;
+}
+
+.adm-contacto-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 65px;
+    height: 65px;
+
+    background: rgba(255,255,255,.1);
+    color: var(--adm-amarillo);
+
+    border-radius: 10px;
+
+    font-size: 30px;
+}
+
+.adm-contacto-texto {
+    flex: 1;
+}
+
+.adm-contacto-texto h2 {
+    margin: 0 0 8px;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 21px;
+}
+
+.adm-contacto-texto p {
+    margin: 0;
+
+    color: #dce6ee;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.adm-contacto-botones {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.adm-tab:focus-visible,
+.adm-btn-amarillo:focus-visible,
+.adm-btn-blanco:focus-visible,
+.adm-carrera:focus-visible,
+#adm-copiar:focus-visible,
+.adm-minedu-info a:focus-visible {
+    outline: 3px solid var(--adm-amarillo);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .adm-pasos-grid,
+    .adm-carreras-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .adm-contacto {
+        flex-wrap: wrap;
+    }
+
+    .adm-contacto-botones {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .adm-modalidad-card {
+        padding: 25px 18px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 768px) {
+
+    .pagina-admision .adm-portada {
+        min-height: 330px;
+    }
+
+    .adm-seccion {
+        padding: 25px 0;
+    }
+
+    .adm-tab {
+        flex-direction: column;
+
+        gap: 8px;
+        padding: 12px 5px;
+
+        font-size: 11px;
+    }
+
+    .adm-tab i {
+        font-size: 20px;
+    }
+
+    .adm-tabs {
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .adm-pago {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .adm-pago-monto {
+        padding: 20px 0 0;
+
+        border-left: none;
+        border-top: 1px solid rgba(255,255,255,.2);
+    }
+
+    .adm-banco-icono {
+        width: 55px;
+        height: 55px;
+
+        font-size: 24px;
+    }
+
+    .adm-pago-banco {
+        gap: 14px;
+    }
+
+    .adm-banco-info h3 {
+        font-size: 18px;
+    }
+
+    .adm-modalidades-grid,
+    .adm-extra-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .adm-introduccion {
+        gap: 13px;
+        padding: 17px;
+    }
+
+    .adm-icono-titulo {
+        width: 45px;
+        height: 45px;
+
+        font-size: 20px;
+    }
+
+    .adm-introduccion h2 {
+        font-size: 19px;
+    }
+
+    .adm-contacto {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 25px 20px;
+    }
+
+    .adm-contacto-texto h2 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* =========================================
+   CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 520px) {
+
+    .adm-pasos-grid,
+    .adm-carreras-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adm-paso {
+        padding: 20px;
+    }
+
+    .adm-paso-numero {
+        font-size: 32px;
+    }
+
+    .adm-extra-card {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 20px;
+    }
+
+    .adm-contacto-botones a {
+        flex: 1;
+    }
+
+    .adm-pago-banco {
+        align-items: flex-start;
+    }
+
+    .adm-cuenta-fila strong {
+        font-size: 20px;
+        letter-spacing: 0;
+    }
+
+}
+
+
+/* REDUCIR MOVIMIENTO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-admision *,
+    .pagina-admision *::before,
+    .pagina-admision *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+

@@ -1,0 +1,49 @@
+
+# ==========================================
+# INSTITUTO JOSE PARDO
+# CONFIGURACION WEB HTML
+# ==========================================
+
+# PAGINA PRINCIPAL
+DirectoryIndex index.html index.php
+
+# IMPEDIR LISTADO DE CARPETAS
+Options -Indexes
+
+# REDIRECCIONES
+<IfModule mod_rewrite.c>
+
+    RewriteEngine On
+
+    # Redireccion de antigua pagina de admision
+    RewriteRule ^admision-2026-2/?$ /admision.html [R=301,L]
+
+    # Evitar duplicidad de la pagina principal
+    RewriteCond %{THE_REQUEST} \s/+index\.html[\s?]
+    RewriteRule ^index\.html$ / [R=301,L]
+
+</IfModule>
+
+# SEGURIDAD
+<IfModule mod_headers.c>
+
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+</IfModule>
+
+# PROTEGER ARCHIVOS DE CONFIGURACION
+<FilesMatch "^(\.htaccess|\.htaccess\.bk|\.user\.ini|php\.ini|error_log)$">
+    Require all denied
+</FilesMatch>
+
+# ==========================================
+# CONFIGURACION PHP GENERADA POR CPANEL
+# ==========================================
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

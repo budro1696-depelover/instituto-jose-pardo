@@ -1,0 +1,3025 @@
+
+/* =========================================
+   ESTILOS GENERALES - NOSOTROS
+   INSTITUTO JOSÉ PARDO
+========================================= */
+
+.pagina-nosotros {
+
+    --ns-azul: #0d2233;
+    --ns-azul-claro: #1b4669;
+    --ns-amarillo: #eecd2f;
+    --ns-fondo: #f5f7fa;
+    --ns-texto: #526174;
+    --ns-borde: #e0e6ed;
+    --ns-blanco: #ffffff;
+
+    background: #ffffff;
+
+}
+
+.pagina-nosotros section[id] {
+    scroll-margin-top: 140px;
+}
+
+
+/* =========================================
+   01. PORTADA GENERAL
+========================================= */
+
+.ns-hero {
+    padding: 16px 0 10px;
+}
+
+.ns-migas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    color: var(--ns-texto);
+}
+
+.ns-migas a {
+    color: var(--ns-texto);
+    text-decoration: none;
+}
+
+.ns-migas a:hover {
+    color: var(--ns-azul-claro);
+}
+
+.ns-migas i {
+    font-size: 10px;
+}
+
+.ns-migas span {
+    color: var(--ns-azul);
+    font-weight: 600;
+}
+
+.ns-portada {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 410px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: var(--ns-azul);
+}
+
+.ns-portada > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.ns-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(13,34,51,.98) 0%,
+        rgba(13,34,51,.88) 35%,
+        rgba(13,34,51,.35) 100%
+    );
+}
+
+.ns-portada-contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 45px 55px;
+}
+
+.ns-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 13px;
+    background: rgba(238,205,47,.13);
+    border: 1px solid rgba(238,205,47,.3);
+    border-radius: 5px;
+    color: var(--ns-amarillo);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.ns-portada h1 {
+    margin: 15px 0;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(34px, 4vw, 58px);
+    line-height: 1.15;
+    font-weight: 800;
+    color: white;
+}
+
+.ns-portada h1 span {
+    color: var(--ns-amarillo);
+}
+
+.ns-portada p {
+    max-width: 590px;
+    margin-bottom: 24px;
+    color: #e0e7ee;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   02. DATOS INSTITUCIONALES
+========================================= */
+
+.ns-datos {
+    padding: 3px 0 18px;
+}
+
+.ns-datos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.ns-dato {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--ns-borde);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(13,34,51,.04);
+}
+
+.ns-dato > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #edf3f8;
+    color: var(--ns-azul-claro);
+    font-size: 21px;
+}
+
+.ns-dato h3 {
+    margin: 0;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--ns-azul-claro);
+}
+
+.ns-dato p {
+    margin: 3px 0 0;
+    font-size: 12px;
+    color: var(--ns-texto);
+}
+
+
+/* =========================================
+   03. NAVEGACIÓN INTERNA
+========================================= */
+
+.ns-nav-interna {
+    background: var(--ns-azul);
+    border-bottom: 3px solid var(--ns-amarillo);
+}
+
+.ns-nav-interna .contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.ns-nav-interna a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding: 15px 17px;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .25s ease;
+}
+
+.ns-nav-interna a:hover,
+.ns-nav-interna a.activo {
+    background: rgba(255,255,255,.08);
+    color: var(--ns-amarillo);
+}
+
+
+/* =========================================
+   04. SECCIONES Y TÍTULOS GENERALES
+========================================= */
+
+.ns-seccion {
+    padding: 36px 0;
+}
+
+.ns-fondo-claro {
+    background: var(--ns-fondo);
+}
+
+.ns-titulo {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+.ns-subtitulo {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: var(--ns-azul-claro);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ns-subtitulo::before {
+    content: "";
+    display: inline-block;
+    width: 22px;
+    height: 3px;
+    margin-right: 8px;
+    vertical-align: middle;
+    background: var(--ns-amarillo);
+}
+
+.ns-titulo h2,
+.ns-texto h2 {
+    margin: 0 0 13px;
+    color: var(--ns-azul);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.ns-titulo p {
+    color: var(--ns-texto);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ns-texto p {
+    margin: 0 0 14px;
+    color: var(--ns-texto);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.ns-texto h4 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    color: var(--ns-azul);
+}
+
+.ns-texto .btn {
+    margin-top: 6px;
+}
+
+
+/* =========================================
+   05. GRILLAS REUTILIZABLES
+========================================= */
+
+.ns-grid-doble {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 35px;
+}
+
+.ns-grid-tres {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.ns-grid-cuatro {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+
+/* =========================================
+   06. IMÁGENES INSTITUCIONALES
+========================================= */
+
+.ns-imagen {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e9eef3;
+}
+
+.ns-imagen img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.ns-imagen:hover img {
+    transform: scale(1.04);
+}
+
+.ns-imagen-pie {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 18px;
+    background: rgba(13,34,51,.9);
+    color: white;
+    font-size: 12px;
+}
+
+.ns-frase {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 18px;
+    padding: 17px;
+    background: #f5f7fa;
+    border-left: 4px solid var(--ns-amarillo);
+    border-radius: 0 8px 8px 0;
+}
+
+.ns-frase i {
+    font-size: 22px;
+    color: var(--ns-azul-claro);
+}
+
+.ns-frase p {
+    margin: 0;
+    color: var(--ns-azul);
+    font-weight: 600;
+}
+
+
+/* =========================================
+   07. LÍNEA DE TIEMPO
+========================================= */
+
+.ns-timeline {
+    position: relative;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding-left: 60px;
+}
+
+.ns-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 21px;
+    width: 3px;
+    background: #cdd9e3;
+}
+
+.ns-timeline-item {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.ns-timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.ns-timeline-punto {
+    position: absolute;
+    top: 22px;
+    left: -60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    background: var(--ns-azul-claro);
+    border: 4px solid var(--ns-fondo);
+    border-radius: 50%;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ns-timeline-card {
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--ns-borde);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(13,34,51,.04);
+}
+
+.ns-fecha {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 7px 12px;
+    background: #fff7d5;
+    border-radius: 5px;
+    color: #806600;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.ns-timeline-card h3 {
+    margin: 0 0 17px;
+    color: var(--ns-azul);
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.ns-historia-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+
+.ns-foto-historia {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--ns-borde);
+    border-radius: 9px;
+    background: var(--ns-fondo);
+}
+
+.ns-foto-historia img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.ns-foto-historia figcaption {
+    padding: 12px;
+    font-size: 12px;
+    text-align: center;
+    color: var(--ns-texto);
+}
+
+.ns-destacado {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 16px;
+    padding: 20px;
+    background: #edf3f8;
+    border-left: 4px solid var(--ns-azul-claro);
+    border-radius: 7px;
+}
+
+.ns-destacado > i {
+    margin-top: 4px;
+    font-size: 26px;
+    color: var(--ns-azul-claro);
+}
+
+.ns-destacado h4 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    color: var(--ns-azul);
+}
+
+.ns-destacado p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ns-texto);
+}
+
+
+/* =========================================
+   08. EVOLUCIÓN INSTITUCIONAL
+========================================= */
+
+.ns-evolucion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.ns-evolucion {
+    padding: 20px 15px;
+    text-align: center;
+    border: 1px solid var(--ns-borde);
+    border-top: 3px solid var(--ns-amarillo);
+    border-radius: 8px;
+    background: var(--ns-fondo);
+}
+
+.ns-evolucion strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 28px;
+    color: var(--ns-azul-claro);
+}
+
+.ns-evolucion p {
+    margin: 0;
+    color: var(--ns-texto);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   09. PERSONAJE DESTACADO
+========================================= */
+
+.ns-personaje {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    background: var(--ns-azul);
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.ns-personaje-imagen {
+    background: #182f43;
+}
+
+.ns-personaje-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.ns-personaje-contenido {
+    padding: 35px;
+}
+
+.ns-personaje h2 {
+    margin: 15px 0 5px;
+    color: white;
+    font-size: 32px;
+    font-family: "Poppins", sans-serif;
+}
+
+.ns-personaje h4 {
+    margin: 0 0 18px;
+    font-size: 16px;
+    color: var(--ns-amarillo);
+}
+
+.ns-personaje p {
+    margin-bottom: 13px;
+    color: #dbe4ec;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ns-personaje-insignia {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 12px 16px;
+    background: rgba(255,255,255,.08);
+    border-radius: 7px;
+    color: var(--ns-amarillo);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   10. TARJETAS GENERALES
+========================================= */
+
+.ns-card {
+    height: 100%;
+    padding: 24px;
+    background: white;
+    border: 1px solid var(--ns-borde);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(13,34,51,.04);
+    transition: .3s ease;
+}
+
+.ns-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(13,34,51,.09);
+}
+
+.ns-card-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    background: #edf3f8;
+    color: var(--ns-azul-claro);
+    font-size: 24px;
+}
+
+.ns-card h3 {
+    margin: 0 0 13px;
+    color: var(--ns-azul);
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.ns-card p {
+    color: var(--ns-texto);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ns-lista-personas {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.ns-lista-personas li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--ns-borde);
+}
+
+.ns-lista-personas li:last-child {
+    border-bottom: none;
+}
+
+.ns-lista-personas strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--ns-azul);
+    font-size: 14px;
+}
+
+.ns-lista-personas span {
+    display: block;
+    color: var(--ns-texto);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   11. PROGRAMAS DE ESTUDIOS
+========================================= */
+
+.ns-programas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.ns-programa {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 18px;
+    min-height: 75px;
+    background: white;
+    border: 1px solid var(--ns-borde);
+    border-radius: 9px;
+    color: var(--ns-azul);
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.ns-programa > i:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    background: #edf3f8;
+    color: var(--ns-azul-claro);
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.ns-programa span {
+    flex: 1;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.ns-programa > i:last-child {
+    font-size: 12px;
+    color: var(--ns-azul-claro);
+}
+
+.ns-programa:hover {
+    border-color: var(--ns-azul-claro);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   12. CIERRE INSTITUCIONAL
+========================================= */
+
+.ns-cta {
+    padding: 40px 25px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #0d2233,
+        #1b4669
+    );
+    border-radius: 14px;
+    color: white;
+}
+
+.ns-cta > i {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 38px;
+    color: var(--ns-amarillo);
+}
+
+.ns-cta h2 {
+    max-width: 800px;
+    margin: 16px auto;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.4;
+    color: white;
+}
+
+.ns-cta h2 span {
+    color: var(--ns-amarillo);
+}
+
+.ns-cta p {
+    max-width: 650px;
+    margin: 0 auto 20px;
+    color: #dce6ee;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   13. COMPONENTES PARA OTRAS PÁGINAS
+   DE NOSOTROS
+========================================= */
+
+/* TARJETAS DE DOCENTES */
+
+.ns-docente {
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--ns-borde);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.ns-docente img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.ns-docente-info {
+    padding: 20px;
+}
+
+.ns-docente-info h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    color: var(--ns-azul);
+}
+
+.ns-docente-info span {
+    color: var(--ns-texto);
+    font-size: 13px;
+}
+
+
+/* ORGANIGRAMA */
+
+.ns-organigrama {
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--ns-borde);
+    border-radius: 12px;
+    text-align: center;
+    overflow: auto;
+}
+
+.ns-organigrama img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* GALERÍA DE INFRAESTRUCTURA */
+
+.ns-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.ns-galeria img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* MAPA INSTITUCIONAL */
+
+.ns-mapa {
+    overflow: hidden;
+    border: 1px solid var(--ns-borde);
+    border-radius: 12px;
+}
+
+.ns-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: 0;
+}
+
+
+/* =========================================
+   14. ANIMACIONES
+========================================= */
+
+.ns-reveal.preparado {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        opacity .65s ease,
+        transform .65s ease;
+}
+
+.ns-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ns-reveal.preparado {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+}
+
+
+/* =========================================
+   15. RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .ns-datos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ns-grid-doble {
+        gap: 22px;
+    }
+
+    .ns-grid-cuatro {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ns-evolucion-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ns-historia-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-foto-historia img {
+        height: 300px;
+    }
+
+    .ns-programas-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ns-nav-interna .contenedor {
+        justify-content: flex-start;
+    }
+
+}
+
+
+/* =========================================
+   16. RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+
+    .ns-seccion {
+        padding: 26px 0;
+    }
+
+    .ns-portada {
+        min-height: 380px;
+    }
+
+    .ns-portada-contenido {
+        padding: 30px 24px;
+    }
+
+    .ns-portada p {
+        font-size: 14px;
+    }
+
+    .ns-grid-doble,
+    .ns-grid-tres {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .ns-imagen img {
+        height: 280px;
+    }
+
+    .ns-dato {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .ns-dato > i {
+        width: 37px;
+        height: 37px;
+        font-size: 16px;
+    }
+
+    .ns-dato h3 {
+        font-size: 22px;
+    }
+
+    .ns-timeline {
+        padding-left: 35px;
+    }
+
+    .ns-timeline::before {
+        left: 10px;
+        width: 2px;
+    }
+
+    .ns-timeline-punto {
+        left: -35px;
+        width: 24px;
+        height: 24px;
+        border-width: 2px;
+        font-size: 9px;
+    }
+
+    .ns-timeline-card {
+        padding: 17px;
+    }
+
+    .ns-timeline-card h3 {
+        font-size: 18px;
+    }
+
+    .ns-foto-historia img {
+        height: 220px;
+    }
+
+    .ns-personaje {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-personaje-imagen img {
+        height: 320px;
+        min-height: 0;
+        object-fit: contain;
+    }
+
+    .ns-personaje-contenido {
+        padding: 25px;
+    }
+
+    .ns-personaje h2 {
+        font-size: 26px;
+    }
+
+    .ns-programas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ns-galeria img {
+        height: 180px;
+    }
+
+    .ns-cta {
+        padding: 30px 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .ns-portada h1 {
+        font-size: 34px;
+    }
+
+    .ns-datos-grid {
+        gap: 8px;
+    }
+
+    .ns-dato {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ns-dato p {
+        font-size: 11px;
+    }
+
+    .ns-grid-cuatro {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-evolucion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-destacado {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .ns-galeria {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   17. MISIÓN, VISIÓN Y VALORES
+========================================= */
+
+/* PORTADA COMPACTA REUTILIZABLE */
+
+.ns-portada-compacta {
+    min-height: 350px;
+}
+
+
+/* =========================================
+   TARJETAS DE MISIÓN Y VISIÓN
+========================================= */
+
+.ns-identidad-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.ns-identidad-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    padding: 32px;
+    background: #ffffff;
+
+    border: 1px solid var(--ns-borde);
+    border-top: 4px solid var(--ns-azul-claro);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(13,34,51,.05);
+
+    overflow: hidden;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.ns-identidad-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(13,34,51,.09);
+}
+
+.ns-identidad-numero {
+    position: absolute;
+    top: 12px;
+    right: 22px;
+
+    color: #edf2f6;
+    font-size: 85px;
+    font-weight: 800;
+    line-height: 1;
+
+    pointer-events: none;
+}
+
+.ns-identidad-icono {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 68px;
+    height: 68px;
+
+    margin-bottom: 22px;
+
+    background: #edf3f8;
+    color: var(--ns-azul-claro);
+
+    border-radius: 13px;
+
+    font-size: 30px;
+}
+
+.ns-identidad-etiqueta {
+    position: relative;
+
+    margin-bottom: 8px;
+
+    color: var(--ns-azul-claro);
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.ns-identidad-card h2 {
+    position: relative;
+
+    margin: 0 0 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    color: var(--ns-azul);
+}
+
+.ns-linea-amarilla {
+    width: 45px;
+    height: 4px;
+
+    margin-bottom: 20px;
+
+    background: var(--ns-amarillo);
+    border-radius: 3px;
+}
+
+.ns-identidad-card p {
+    flex: 1;
+
+    margin: 0 0 22px;
+
+    color: var(--ns-texto);
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.ns-identidad-pie {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid var(--ns-borde);
+
+    color: var(--ns-azul-claro);
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ns-identidad-pie i {
+    color: var(--ns-azul-claro);
+    font-size: 16px;
+}
+
+
+/* =========================================
+   VALORES INSTITUCIONALES
+========================================= */
+
+.ns-valores-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.ns-valor {
+    position: relative;
+
+    padding: 26px 20px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--ns-borde);
+    border-radius: 12px;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.ns-valor::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: var(--ns-amarillo);
+
+    transform: scaleX(0);
+    transition: transform .3s ease;
+}
+
+.ns-valor:hover {
+    transform: translateY(-5px);
+    border-color: #b5c7d6;
+
+    box-shadow: 0 10px 25px rgba(13,34,51,.08);
+}
+
+.ns-valor:hover::after {
+    transform: scaleX(1);
+}
+
+.ns-valor-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    margin: 0 auto 17px;
+
+    background: #edf3f8;
+    color: var(--ns-azul-claro);
+
+    border-radius: 12px;
+
+    font-size: 26px;
+
+    transition: .3s ease;
+}
+
+.ns-valor:hover .ns-valor-icono {
+    background: var(--ns-azul-claro);
+    color: #ffffff;
+}
+
+.ns-valor h3 {
+    margin: 0 0 10px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+    color: var(--ns-azul);
+}
+
+.ns-valor p {
+    margin: 0;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    color: var(--ns-texto);
+}
+
+
+/* =========================================
+   COMPROMISOS INSTITUCIONALES
+========================================= */
+
+.ns-compromisos {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.ns-compromisos > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 16px;
+
+    background: var(--ns-fondo);
+
+    border: 1px solid var(--ns-borde);
+    border-radius: 7px;
+
+    color: var(--ns-azul);
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.ns-compromisos i {
+    flex-shrink: 0;
+
+    font-size: 16px;
+    color: var(--ns-azul-claro);
+}
+
+
+/* =========================================
+   ENLACE ACTUAL DEL SUBMENÚ
+========================================= */
+
+.header .submenu a[aria-current="page"] {
+    background: #edf3f8;
+
+    color: #1b4669;
+
+    font-weight: 700;
+
+    border-left: 3px solid #eecd2f;
+}
+
+
+/* =========================================
+   ANCLAS DE MISIÓN Y VISIÓN
+========================================= */
+
+.ns-identidad-card[id] {
+    scroll-margin-top: 100px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .ns-valores-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ns-identidad-card {
+        padding: 25px;
+    }
+
+    .ns-identidad-card h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+
+    .ns-portada-compacta {
+        min-height: 340px;
+    }
+
+    .ns-identidad-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .ns-identidad-card {
+        padding: 24px;
+    }
+
+    .ns-identidad-card p {
+        font-size: 14px;
+    }
+
+    .ns-identidad-numero {
+        font-size: 65px;
+    }
+
+    .ns-identidad-icono {
+        width: 58px;
+        height: 58px;
+        font-size: 25px;
+    }
+
+    .ns-valor {
+        padding: 20px 15px;
+    }
+
+    .ns-valor h3 {
+        font-size: 15px;
+    }
+
+    .ns-valor p {
+        font-size: 12px;
+    }
+
+    .ns-compromisos > div {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .ns-valores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-identidad-pie {
+        font-size: 12px;
+    }
+
+}
+/* =========================================
+   FOTOGRAFÍAS DE MISIÓN, VISIÓN Y VALORES
+========================================= */
+
+
+/* =========================================
+   MISIÓN Y VISIÓN
+========================================= */
+
+.ns-identidad-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.ns-identidad-grid .ns-identidad-card {
+    padding: 0;
+    border-top: none;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CONTENEDOR DE FOTOGRAFÍA */
+
+.ns-identidad-foto {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    background: #1b4669;
+    border-bottom: 4px solid #eecd2f;
+}
+
+.ns-identidad-foto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform .6s ease;
+}
+
+.ns-identidad-card:hover .ns-identidad-foto img {
+    transform: scale(1.06);
+}
+
+
+/* SOMBRA SOBRE LA FOTOGRAFÍA */
+
+.ns-identidad-foto::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(13, 34, 51, .65),
+        transparent 65%
+    );
+
+    pointer-events: none;
+}
+
+
+/* ETIQUETA SOBRE LA FOTO */
+
+.ns-foto-etiqueta {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    z-index: 2;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 14px;
+
+    background: #0d2233;
+    color: #ffffff;
+
+    border-left: 3px solid #eecd2f;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ns-foto-etiqueta i {
+    color: #eecd2f;
+}
+
+
+/* CUERPO DE LA TARJETA */
+
+.ns-identidad-cuerpo {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 30px;
+}
+
+.ns-identidad-cuerpo .ns-identidad-numero {
+    top: 20px;
+    right: 24px;
+}
+
+.ns-identidad-cuerpo p {
+    flex: 1;
+    text-align: justify;
+}
+
+
+/* =========================================
+   VALORES INSTITUCIONALES
+========================================= */
+
+.ns-valores-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, .9fr)
+        minmax(0, 1.1fr);
+
+    gap: 24px;
+    align-items: stretch;
+}
+
+
+/* FOTOGRAFÍA PRINCIPAL DE VALORES */
+
+.ns-valores-foto {
+    position: relative;
+
+    min-height: 440px;
+
+    overflow: hidden;
+    border-radius: 14px;
+
+    background: #0d2233;
+
+    box-shadow: 0 8px 25px rgba(13,34,51,.10);
+}
+
+.ns-valores-foto img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform .6s ease;
+}
+
+.ns-valores-foto:hover img {
+    transform: scale(1.05);
+}
+
+
+/* DEGRADADO OSCURO */
+
+.ns-valores-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(13,34,51,.98) 0%,
+        rgba(13,34,51,.65) 30%,
+        rgba(13,34,51,.08) 75%
+    );
+}
+
+
+/* TEXTO SOBRE LA FOTOGRAFÍA */
+
+.ns-valores-foto-texto {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 30px;
+    z-index: 2;
+
+    color: #ffffff;
+}
+
+.ns-valores-foto-texto > span {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #eecd2f;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.ns-valores-foto-texto h3 {
+    max-width: 380px;
+
+    margin: 0 0 15px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    color: #ffffff;
+}
+
+.ns-valores-foto-texto p {
+    margin: 0;
+
+    color: #e2e8f0;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.ns-valores-foto-texto .ns-linea-amarilla {
+    margin-bottom: 12px;
+}
+
+
+/* CUATRO TARJETAS DE VALORES */
+
+.ns-valores-layout .ns-valores-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+.ns-valores-layout .ns-valor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px 20px;
+
+    border-radius: 12px;
+}
+
+.ns-valores-layout .ns-valor h3 {
+    font-size: 17px;
+}
+
+.ns-valores-layout .ns-valor p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .ns-identidad-foto {
+        height: 220px;
+    }
+
+    .ns-identidad-cuerpo {
+        padding: 24px;
+    }
+
+    .ns-valores-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-valores-foto {
+        min-height: 350px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+
+    .ns-identidad-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-identidad-foto {
+        height: 230px;
+    }
+
+    .ns-identidad-cuerpo {
+        padding: 22px;
+    }
+
+    .ns-valores-foto {
+        min-height: 320px;
+    }
+
+    .ns-valores-foto-texto {
+        padding: 22px;
+    }
+
+    .ns-valores-foto-texto h3 {
+        font-size: 23px;
+    }
+
+    .ns-valores-layout .ns-valor {
+        padding: 20px 14px;
+    }
+
+    .ns-valores-layout .ns-valor h3 {
+        font-size: 15px;
+    }
+
+    .ns-valores-layout .ns-valor p {
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .ns-identidad-foto {
+        height: 200px;
+    }
+
+    .ns-valores-layout .ns-valores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ns-valores-foto {
+        min-height: 300px;
+    }
+
+}
+
+
+/* =========================================
+   PLANA JERÁRQUICA - DISEÑO INSTITUCIONAL
+========================================= */
+
+/* SECCIONES */
+
+#direccion,
+#jefaturas,
+#coordinadores {
+    padding: 30px 0;
+    scroll-margin-top: 120px;
+}
+
+#direccion .ns-titulo,
+#jefaturas .ns-titulo,
+#coordinadores .ns-titulo {
+    margin-bottom: 25px;
+}
+
+#jefaturas {
+    background: #f5f7fa;
+}
+
+
+/* =========================================
+   DIRECTORA CENTRADA
+========================================= */
+
+.pj-direccion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    margin: 0 auto;
+}
+
+.pj-card-director {
+    width: 100%;
+    max-width: 275px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   DISTRIBUCIÓN DE DOCENTES
+========================================= */
+
+.pj-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 24px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pj-grid > .pj-card {
+    flex: 0 1 calc((100% - 72px) / 4);
+    max-width: 255px;
+}
+
+
+/* =========================================
+   TARJETA PRINCIPAL
+========================================= */
+
+.pj-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e6ed;
+    border-radius: 12px;
+
+    overflow: hidden;
+    box-sizing: border-box;
+
+    box-shadow: 0 4px 15px rgba(13,34,51,.06);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+
+/* EFECTO HOVER DE LA TARJETA */
+
+.pj-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #eecd2f;
+
+    box-shadow: 0 12px 28px rgba(13,34,51,.15);
+}
+
+
+/* =========================================
+   FOTOGRAFÍAS
+========================================= */
+
+.pj-foto {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    width: 100%;
+    height: 300px;
+
+    padding: 0;
+    margin: 0;
+
+    background: #ffffff;
+
+    border: none;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.pj-foto img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    border-radius: 0;
+
+    transform: none;
+    transition: none;
+}
+
+
+/* FOTOGRAFÍA DE LA DIRECTORA */
+
+.pj-card-director .pj-foto {
+    height: 330px;
+}
+
+
+/* SIN ZOOM AL PASAR EL CURSOR */
+
+.pj-card:hover .pj-foto img {
+    transform: none;
+}
+
+
+/* ELIMINAR SOMBRAS SOBRE LA FOTO */
+
+.pj-foto::before,
+.pj-foto::after {
+    display: none;
+}
+
+
+/* =========================================
+   INFORMACIÓN DEL DOCENTE
+========================================= */
+
+.pj-contenido,
+.pj-card-director .pj-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 1;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+    gap: 0;
+
+    background: #ffffff;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+/* NOMBRE COMPLETO */
+
+.pj-contenido h3,
+.pj-card-director .pj-contenido h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 65px;
+
+    margin: 0;
+    padding: 12px 10px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    color: #0d2233;
+
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.pj-card-director .pj-contenido h3 {
+    font-size: 17px;
+}
+
+
+/* =========================================
+   ÁREA INSTITUCIONAL - FONDO AZUL
+========================================= */
+
+.pj-cargo,
+.pj-card-director .pj-cargo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 48px;
+
+    margin: auto 0 0;
+    padding: 10px 12px;
+
+    background: #0d2233;
+
+    border: none;
+    border-top: 3px solid #eecd2f;
+    border-radius: 0;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    text-align: center;
+    box-sizing: border-box;
+
+    transition:
+        background .3s ease,
+        color .3s ease;
+}
+
+
+/* HOVER DEL ÁREA */
+
+.pj-card:hover .pj-cargo {
+    background: #eecd2f;
+    color: #0d2233;
+}
+
+
+/* OCULTAR ELEMENTOS DEL DISEÑO ANTERIOR */
+
+.pj-icono,
+.pj-linea,
+.pj-foto-etiqueta,
+.pj-contenido p {
+    display: none;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .pj-grid {
+        gap: 20px;
+    }
+
+    .pj-grid > .pj-card {
+        flex: 0 1 calc((100% - 40px) / 3);
+    }
+
+    .pj-foto {
+        height: 280px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .pj-grid {
+        gap: 14px;
+    }
+
+    .pj-grid > .pj-card {
+        flex: 0 1 calc((100% - 14px) / 2);
+    }
+
+    .pj-foto {
+        height: 230px;
+    }
+
+    .pj-card-director {
+        max-width: 260px;
+    }
+
+    .pj-card-director .pj-foto {
+        height: 300px;
+    }
+
+    .pj-contenido h3 {
+        font-size: 13px;
+        min-height: 65px;
+        padding: 10px 8px;
+    }
+
+    .pj-cargo {
+        font-size: 11px;
+        min-height: 48px;
+        padding: 8px 5px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .pj-foto {
+        height: 200px;
+    }
+
+}
+
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pj-card,
+    .pj-cargo {
+        transition: none;
+    }
+
+    .pj-card:hover {
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   ORGANIZACIÓN INSTITUCIONAL
+========================================= */
+
+/* PORTADA */
+
+.pagina-organizacion .ns-portada {
+    min-height: 290px;
+}
+
+.pagina-organizacion .ns-portada h1 {
+    font-size: clamp(30px, 4vw, 46px);
+}
+
+.pagina-organizacion .ns-portada p {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   DISTRIBUCIÓN PRINCIPAL
+========================================= */
+
+.org-seccion {
+    padding: 35px 0 45px;
+    background: #ffffff;
+}
+
+.org-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1.1fr);
+
+    align-items: start;
+
+    gap: 35px;
+}
+
+
+/* =========================================
+   INFORMACIÓN INSTITUCIONAL
+========================================= */
+
+.org-informacion {
+    padding: 10px 0;
+}
+
+.org-informacion h2 {
+    margin: 10px 0 15px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 700;
+    line-height: 1.3;
+
+    color: #0d2233;
+}
+
+.org-informacion > p {
+    margin-bottom: 15px;
+
+    color: #526174;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    text-align: justify;
+}
+
+.org-linea {
+    width: 45px;
+    height: 4px;
+
+    margin-bottom: 20px;
+
+    background: #eecd2f;
+
+    border-radius: 4px;
+}
+
+
+/* =========================================
+   ÁREAS Y UNIDADES
+========================================= */
+
+.org-unidades-titulo {
+    margin: 25px 0 15px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+
+    color: #0d2233;
+}
+
+.org-unidades {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.org-unidad {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e6ed;
+    border-radius: 9px;
+
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.org-unidad:hover {
+    transform: translateX(5px);
+
+    border-color: #eecd2f;
+
+    box-shadow: 0 5px 15px rgba(13,34,51,.07);
+}
+
+
+/* ICONOS */
+
+.org-unidad-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 46px;
+    height: 46px;
+
+    background: #edf3f8;
+    color: #1b4669;
+
+    border-radius: 8px;
+
+    font-size: 19px;
+
+    transition: .3s ease;
+}
+
+.org-unidad:hover .org-unidad-icono {
+    background: #0d2233;
+    color: #eecd2f;
+}
+
+
+/* TEXTOS */
+
+.org-unidad-info h3 {
+    margin: 0 0 4px;
+
+    color: #0d2233;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.org-unidad-info p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   NOTA INSTITUCIONAL
+========================================= */
+
+.org-nota {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 20px;
+    padding: 16px;
+
+    background: #f5f7fa;
+
+    border-left: 4px solid #eecd2f;
+    border-radius: 0 8px 8px 0;
+}
+
+.org-nota i {
+    margin-top: 3px;
+
+    color: #1b4669;
+
+    font-size: 18px;
+}
+
+.org-nota p {
+    margin: 0;
+
+    color: #526174;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   TARJETA DEL ORGANIGRAMA
+========================================= */
+
+.org-documento {
+    overflow: hidden;
+
+    min-width: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #dce4eb;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 25px rgba(13,34,51,.08);
+}
+
+
+/* CABECERA */
+
+.org-documento-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding: 17px 20px;
+
+    background: #0d2233;
+
+    border-bottom: 3px solid #eecd2f;
+}
+
+.org-documento-titulo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #ffffff;
+}
+
+.org-documento-titulo i {
+    color: #eecd2f;
+
+    font-size: 19px;
+}
+
+.org-documento-titulo h2 {
+    margin: 0;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #ffffff;
+}
+
+.org-documento-header > span {
+    padding: 5px 8px;
+
+    background: rgba(255,255,255,.1);
+
+    border-radius: 4px;
+
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   IMAGEN DEL ORGANIGRAMA
+========================================= */
+
+.org-imagen {
+    position: relative;
+
+    padding: 12px;
+
+    background: #ffffff;
+}
+
+.org-imagen-boton {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    cursor: zoom-in;
+}
+
+.org-imagen img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0 auto;
+
+    object-fit: contain;
+}
+
+
+/* ICONO AMPLIAR */
+
+.org-ampliar-icono {
+    position: absolute;
+
+    top: 10px;
+    right: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: #0d2233;
+    color: #ffffff;
+
+    border-radius: 7px;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,.15);
+
+    transition: .3s ease;
+
+    pointer-events: none;
+}
+
+.org-imagen-boton:hover .org-ampliar-icono {
+    background: #eecd2f;
+    color: #0d2233;
+}
+
+
+/* =========================================
+   BOTONES DEL ORGANIGRAMA
+========================================= */
+
+.org-documento-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    background: #f5f7fa;
+
+    border-top: 1px solid #e0e6ed;
+}
+
+.org-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 1 1 140px;
+
+    gap: 8px;
+
+    min-height: 42px;
+
+    padding: 10px 14px;
+
+    border: 1px solid transparent;
+    border-radius: 6px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.org-btn-principal {
+    background: #0d2233;
+    color: #ffffff;
+}
+
+.org-btn-principal:hover {
+    background: #eecd2f;
+    color: #0d2233;
+}
+
+.org-btn-secundario {
+    background: #ffffff;
+    color: #1b4669;
+
+    border-color: #dce4eb;
+}
+
+.org-btn-secundario:hover {
+    background: #1b4669;
+    color: #ffffff;
+
+    border-color: #1b4669;
+}
+
+
+/* =========================================
+   ENLACE A PLANA JERÁRQUICA
+========================================= */
+
+.org-enlace {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-top: 30px;
+    padding: 25px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #0d2233,
+        #1b4669
+    );
+
+    border-radius: 12px;
+}
+
+.org-enlace h3 {
+    margin: 0 0 6px;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+}
+
+.org-enlace p {
+    margin: 0;
+
+    color: #dce6ee;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.org-enlace a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    gap: 10px;
+
+    padding: 13px 20px;
+
+    background: #eecd2f;
+    color: #0d2233;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.org-enlace a:hover {
+    background: #ffffff;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   VISOR AMPLIADO
+========================================= */
+
+.org-modal {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+
+    max-width: none;
+    max-height: none;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+
+    background: #101c28;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+.org-modal:not([open]) {
+    display: none;
+}
+
+.org-modal[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.org-modal::backdrop {
+    background: rgba(5,15,25,.95);
+}
+
+
+/* CABECERA DEL VISOR */
+
+.org-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding: 14px 22px;
+
+    background: #0d2233;
+
+    border-bottom: 2px solid #eecd2f;
+}
+
+.org-modal-header h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.org-modal-header h2 i {
+    margin-right: 7px;
+
+    color: #eecd2f;
+}
+
+
+/* CONTROLES DEL VISOR */
+
+.org-modal-controles {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+.org-modal-controles button,
+.org-modal-controles a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+
+    background: rgba(255,255,255,.1);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 15px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.org-modal-controles button:hover,
+.org-modal-controles a:hover {
+    background: #eecd2f;
+    color: #0d2233;
+}
+
+.org-modal-controles button:disabled {
+    opacity: .4;
+
+    cursor: not-allowed;
+}
+
+#org-porcentaje {
+    min-width: 48px;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    text-align: center;
+}
+
+
+/* IMAGEN AMPLIADA */
+
+.org-modal-contenido {
+    flex: 1;
+
+    min-height: 0;
+
+    padding: 25px;
+
+    overflow: auto;
+}
+
+.org-modal-contenido img {
+    display: block;
+
+    width: 650px;
+    max-width: none;
+    height: auto;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border-radius: 4px;
+}
+
+
+/* ACCESIBILIDAD */
+
+.org-btn:focus-visible,
+.org-imagen-boton:focus-visible,
+.org-modal-controles button:focus-visible,
+.org-modal-controles a:focus-visible,
+.org-enlace a:focus-visible {
+    outline: 3px solid #eecd2f;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .org-layout {
+        gap: 25px;
+    }
+
+    .org-unidad {
+        padding: 12px;
+    }
+
+    .org-documento-header {
+        padding: 14px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 768px) {
+
+    .pagina-organizacion .ns-portada {
+        min-height: 280px;
+    }
+
+    .org-layout {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .org-seccion {
+        padding: 25px 0;
+    }
+
+    .org-informacion {
+        padding: 0;
+    }
+
+    .org-informacion > p {
+        text-align: left;
+    }
+
+    .org-documento {
+        width: 100%;
+        max-width: 600px;
+
+        margin: 0 auto;
+    }
+
+    .org-enlace {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 22px;
+    }
+
+    .org-enlace a {
+        width: 100%;
+    }
+
+    .org-modal-header {
+        padding: 12px;
+    }
+
+    .org-modal-header h2 {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .org-modal-controles {
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        width: 100%;
+    }
+
+    .org-modal-contenido {
+        padding: 10px;
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 400px) {
+
+    .org-documento-header > span {
+        display: none;
+    }
+
+    .org-documento-titulo h2 {
+        font-size: 13px;
+    }
+
+    .org-unidad-info h3 {
+        font-size: 13px;
+    }
+
+}
+
+
+/* REDUCIR ANIMACIONES */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .org-unidad,
+    .org-unidad-icono,
+    .org-btn,
+    .org-enlace a {
+        transition: none;
+    }
+
+    .org-unidad:hover,
+    .org-enlace a:hover {
+        transform: none;
+    }
+
+}
