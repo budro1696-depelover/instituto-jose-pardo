@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -6,1469 +5,1699 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="robots" content="noindex, follow">
+    <title>DSI| Instituto José Pardo</title>
 
-    <title>Página en construcción | Instituto José Pardo</title>
+    <meta name="description" content="Programa de estudios de Metalurgia del Instituto José Pardo.">
 
     <!-- FUENTES -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ESTILOS GENERALES DEL INDEX -->
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- ESTILOS DE LA CARRERA -->
+
+    <link rel="stylesheet" href="css/carreras3.css?v=2">
 
     <!-- ICONOS -->
 
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-
-    <!-- =========================================
-         CSS INTEGRADO
-    ========================================= -->
-
-    <style>
-
-        /* VARIABLES INSTITUCIONALES */
-
-        :root {
-            --azul: #0d2233;
-            --azul-claro: #1b4669;
-            --amarillo: #eecd2f;
-            --blanco: #ffffff;
-            --fondo: #f5f7fa;
-            --texto: #526174;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            display: flex;
-            flex-direction: column;
-
-            min-height: 100vh;
-
-            font-family: "Inter", sans-serif;
-
-            background: var(--fondo);
-            color: var(--azul);
-        }
-
-        a {
-            text-decoration: none;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        button {
-            font-family: inherit;
-        }
-
-        .contenedor {
-            width: 92%;
-            max-width: 1250px;
-            margin: 0 auto;
-        }
-
-
-        /* =========================================
-           HEADER INSTITUCIONAL
-        ========================================= */
-
-        .header {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-
-            width: 100%;
-
-            background: var(--azul);
-
-            border-bottom: 3px solid var(--amarillo);
-
-            box-shadow: 0 3px 15px rgba(0,0,0,.10);
-        }
-
-        .header-contenido {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-
-            gap: 20px;
-
-            max-width: 1600px;
-            min-height: 78px;
-
-            margin: 0 auto;
-            padding: 10px 25px;
-        }
-
-
-        /* LOGO */
-
-        .header-logo {
-            display: flex;
-            align-items: center;
-
-            gap: 10px;
-
-            flex-shrink: 0;
-
-            color: var(--blanco);
-        }
-
-        .header-logo img {
-            width: 55px;
-            height: 55px;
-
-            object-fit: contain;
-        }
-
-        .nombre-instituto {
-            font-family: "Poppins", sans-serif;
-            font-size: 21px;
-            font-weight: 700;
-            line-height: 1.3;
-        }
-
-        .nombre-instituto span {
-            display: block;
-
-            color: #e0e7ee;
-
-            font-family: "Inter", sans-serif;
-            font-size: 9px;
-            font-weight: 400;
-        }
-
-
-        /* =========================================
-           MENÚ DE NAVEGACIÓN
-        ========================================= */
-
-        .nav {
-            flex: 1;
-        }
-
-        .nav-lista {
-            display: flex;
-            justify-content: flex-end;
-            align-items: center;
-
-            gap: 16px;
-        }
-
-        .nav-lista > li {
-            position: relative;
-            flex-shrink: 0;
-        }
-
-        .nav-lista > li > a {
-            display: flex;
-            align-items: center;
-
-            gap: 5px;
-
-            padding: 12px 0;
-
-            color: var(--blanco);
-
-            font-size: 12px;
-            font-weight: 600;
-
-            white-space: nowrap;
-
-            transition: color .25s ease;
-        }
-
-        .nav-lista > li > a:hover,
-        .nav-item-submenu.abierto > a {
-            color: var(--amarillo);
-        }
-
-        .flecha-menu {
-            display: inline-block;
-            font-size: 10px;
-            transition: transform .25s ease;
-        }
-
-        .nav-item-submenu.abierto .flecha-menu {
-            transform: rotate(180deg);
-        }
-
-
-        /* SUBMENÚS */
-
-        .submenu {
-            display: none;
-
-            position: absolute;
-
-            top: 100%;
-            left: 0;
-
-            min-width: 245px;
-
-            padding: 6px 0;
-
-            background: var(--blanco);
-
-            border-top: 3px solid var(--amarillo);
-            border-radius: 0 0 8px 8px;
-
-            box-shadow: 0 8px 25px rgba(0,0,0,.15);
-        }
-
-        .nav-item-submenu.abierto > .submenu {
-            display: block;
-        }
-
-        .submenu li a {
-            display: block;
-
-            padding: 12px 16px;
-
-            color: var(--azul);
-
-            font-size: 13px;
-            font-weight: 500;
-
-            transition: .25s ease;
-        }
-
-        .submenu li a:hover {
-            background: #edf3f8;
-
-            color: var(--azul-claro);
-
-            padding-left: 21px;
-        }
-
-        .nav-lista > li:nth-last-child(-n+2) .submenu {
-            left: auto;
-            right: 0;
-        }
-
-
-        /* MENÚ HAMBURGUESA */
-
-        .menu-hamburguesa {
-            display: none;
-
-            flex-direction: column;
-            justify-content: center;
-
-            gap: 5px;
-
-            width: 42px;
-            height: 42px;
-
-            padding: 8px;
-
-            background: transparent;
-
-            border: 1px solid rgba(255,255,255,.25);
-            border-radius: 6px;
-
-            cursor: pointer;
-        }
-
-        .menu-hamburguesa span {
-            display: block;
-
-            width: 100%;
-            height: 2px;
-
-            background: var(--blanco);
-
-            border-radius: 2px;
-        }
-
-
-        /* =========================================
-           CONTENIDO PRINCIPAL
-        ========================================= */
-
-        .pc-main {
-            display: flex;
-            align-items: center;
-
-            flex: 1;
-
-            width: 100%;
-        }
-
-        .pc-seccion {
-            width: 100%;
-            padding: 35px 0;
-        }
-
-        .pc-card {
-            position: relative;
-
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-
-            max-width: 950px;
-
-            margin: 0 auto;
-            padding: 35px 30px;
-
-            background: var(--blanco);
-
-            border: 1px solid #e0e6ed;
-            border-radius: 18px;
-
-            box-shadow: 0 8px 35px rgba(13,34,51,.06);
-
-            text-align: center;
-
-            overflow: hidden;
-            isolation: isolate;
-
-            animation: aparecer .6s ease both;
-        }
-
-
-        /* DECORACIONES DEL FONDO */
-
-        .pc-card::before {
-            content: "";
-
-            position: absolute;
-
-            top: -160px;
-            right: -100px;
-
-            width: 300px;
-            height: 300px;
-
-            background: #edf3f8;
-
-            border-radius: 50%;
-
-            z-index: -1;
-        }
-
-        .pc-card::after {
-            content: "";
-
-            position: absolute;
-
-            bottom: -160px;
-            left: -100px;
-
-            width: 280px;
-            height: 280px;
-
-            background: #fff8dc;
-
-            border-radius: 50%;
-
-            z-index: -1;
-        }
-
-
-        /* =========================================
-           ILUSTRACIÓN
-        ========================================= */
-
-        .pc-ilustracion {
-            position: relative;
-
-            width: 300px;
-            max-width: 100%;
-            height: 200px;
-
-            margin-bottom: 15px;
-        }
-
-
-        /* CÍRCULO DECORATIVO */
-
-        .pc-fondo-ilustracion {
-            position: absolute;
-
-            top: 0;
-            left: 50%;
-
-            width: 190px;
-            height: 190px;
-
-            background: #edf3f8;
-
-            border-radius: 50%;
-
-            transform: translateX(-50%);
-        }
-
-
-        /* MONITOR */
-
-        .pc-monitor {
-            position: absolute;
-
-            top: 25px;
-            left: 50%;
-
-            width: 205px;
-            height: 135px;
-
-            padding: 7px;
-
-            background: var(--azul);
-
-            border-radius: 10px;
-
-            transform: translateX(-50%);
-
-            box-shadow: 0 8px 20px rgba(13,34,51,.15);
-        }
-
-        .pc-monitor-superior {
-            display: flex;
-            align-items: center;
-
-            gap: 5px;
-
-            height: 16px;
-
-            padding-left: 5px;
-        }
-
-        .pc-monitor-superior span {
-            width: 6px;
-            height: 6px;
-
-            background: var(--blanco);
-
-            border-radius: 50%;
-        }
-
-        .pc-monitor-superior span:first-child {
-            background: var(--amarillo);
-        }
-
-        .pc-monitor-pantalla {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            height: calc(100% - 16px);
-
-            background: var(--blanco);
-
-            border-radius: 4px;
-        }
-
-        .pc-monitor-pantalla i {
-            font-size: 48px;
-            color: var(--azul-claro);
-        }
-
-
-        /* BASE DEL MONITOR */
-
-        .pc-monitor-base {
-            position: absolute;
-
-            top: 160px;
-            left: 50%;
-
-            width: 32px;
-            height: 23px;
-
-            background: var(--azul-claro);
-
-            transform: translateX(-50%);
-        }
-
-        .pc-monitor-base::after {
-            content: "";
-
-            position: absolute;
-
-            bottom: 0;
-            left: 50%;
-
-            width: 80px;
-            height: 7px;
-
-            background: var(--azul);
-
-            border-radius: 4px;
-
-            transform: translateX(-50%);
-        }
-
-
-        /* ENGRANAJES */
-
-        .pc-engranaje {
-            position: absolute;
-            color: #b9ccdb;
-        }
-
-        .pc-engranaje-uno {
-            top: 0;
-            right: 10px;
-
-            font-size: 50px;
-
-            animation: girar 14s linear infinite;
-        }
-
-        .pc-engranaje-dos {
-            top: 55px;
-            left: 5px;
-
-            color: var(--amarillo);
-
-            font-size: 35px;
-
-            animation: girar 10s linear infinite reverse;
-        }
-
-
-        /* HERRAMIENTA */
-
-        .pc-herramienta {
-            position: absolute;
-
-            right: 8px;
-            bottom: 20px;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            width: 68px;
-            height: 68px;
-
-            background: var(--amarillo);
-            color: var(--azul);
-
-            border: 5px solid var(--blanco);
-            border-radius: 50%;
-
-            font-size: 26px;
-
-            box-shadow: 0 4px 15px rgba(13,34,51,.12);
-
-            animation: flotar 3s ease-in-out infinite;
-        }
-
-
-        /* BARRERA DE CONSTRUCCIÓN */
-
-        .pc-barrera {
-            position: absolute;
-
-            left: 5px;
-            bottom: 25px;
-
-            width: 110px;
-            height: 23px;
-
-            border: 3px solid var(--azul);
-            border-radius: 4px;
-
-            background: repeating-linear-gradient(
-                -45deg,
-                #eecd2f 0,
-                #eecd2f 12px,
-                #0d2233 12px,
-                #0d2233 24px
-            );
-        }
-
-        .pc-barrera::before,
-        .pc-barrera::after {
-            content: "";
-
-            position: absolute;
-
-            top: 20px;
-
-            width: 6px;
-            height: 22px;
-
-            background: var(--azul);
-        }
-
-        .pc-barrera::before {
-            left: 10px;
-        }
-
-        .pc-barrera::after {
-            right: 10px;
-        }
-
-
-        /* =========================================
-           ESTADO DE LA PÁGINA
-        ========================================= */
-
-        .pc-estado {
-            display: inline-flex;
-            align-items: center;
-
-            gap: 8px;
-
-            padding: 8px 16px;
-
-            background: #fff7d6;
-
-            border: 1px solid #f4e3a0;
-            border-radius: 30px;
-
-            color: #806600;
-
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 1.2px;
-        }
-
-        .pc-punto {
-            width: 8px;
-            height: 8px;
-
-            background: #d6ac00;
-
-            border-radius: 50%;
-
-            animation: pulso 2s infinite;
-        }
-
-
-        /* =========================================
-           TÍTULO Y DESCRIPCIÓN
-        ========================================= */
-
-        .pc-card h1 {
-            margin: 16px 0 12px;
-
-            font-family: "Poppins", sans-serif;
-            font-size: clamp(27px, 4vw, 42px);
-            font-weight: 800;
-            line-height: 1.3;
-
-            color: var(--azul);
-        }
-
-        .pc-card h1 span {
-            color: var(--azul-claro);
-        }
-
-        .pc-linea {
-            width: 45px;
-            height: 4px;
-
-            margin-bottom: 20px;
-
-            background: var(--amarillo);
-
-            border-radius: 4px;
-        }
-
-        .pc-descripcion {
-            max-width: 580px;
-
-            margin-bottom: 12px;
-
-            color: var(--texto);
-
-            font-size: 15px;
-            line-height: 1.8;
-        }
-
-        .pc-mensaje {
-            color: var(--azul-claro);
-
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-
-        /* =========================================
-           BOTONES
-        ========================================= */
-
-        .pc-botones {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-
-            gap: 12px;
-
-            margin-top: 25px;
-        }
-
-        .pc-btn {
-            display: inline-flex;
-            justify-content: center;
-            align-items: center;
-
-            gap: 9px;
-
-            min-height: 45px;
-
-            padding: 12px 22px;
-
-            border: 1px solid transparent;
-            border-radius: 7px;
-
-            font-size: 13px;
-            font-weight: 600;
-
-            cursor: pointer;
-
-            transition: .3s ease;
-        }
-
-        .pc-btn-principal {
-            background: var(--azul);
-            color: var(--blanco);
-        }
-
-        .pc-btn-principal:hover {
-            background: var(--amarillo);
-            color: var(--azul);
-
-            transform: translateY(-3px);
-
-            box-shadow: 0 5px 15px rgba(13,34,51,.12);
-        }
-
-        .pc-btn-secundario {
-            background: var(--blanco);
-            color: var(--azul-claro);
-
-            border-color: #cdd8e2;
-        }
-
-        .pc-btn-secundario:hover {
-            background: var(--azul-claro);
-            color: var(--blanco);
-
-            border-color: var(--azul-claro);
-
-            transform: translateY(-3px);
-        }
-
-        a:focus-visible,
-        button:focus-visible {
-            outline: 3px solid var(--amarillo);
-            outline-offset: 3px;
-        }
-
-
-        /* NOTA INFERIOR */
-
-        .pc-nota {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            gap: 8px;
-
-            width: 100%;
-            max-width: 500px;
-
-            margin-top: 25px;
-            padding-top: 18px;
-
-            border-top: 1px solid #e5eaf0;
-
-            color: #64748b;
-
-            font-size: 12px;
-        }
-
-        .pc-nota i {
-            color: var(--azul-claro);
-        }
-
-
-        /* =========================================
-           FOOTER
-        ========================================= */
-
-        .footer {
-            padding: 22px 0 0;
-
-            background: var(--azul);
-            color: var(--blanco);
-
-            border-top: 3px solid var(--amarillo);
-        }
-
-        .footer-contenido {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-
-            gap: 12px;
-
-            padding-bottom: 18px;
-        }
-
-        .footer-contenido img {
-            width: 45px;
-            height: 45px;
-
-            object-fit: contain;
-        }
-
-        .footer-contenido strong {
-            display: block;
-
-            margin-bottom: 4px;
-
-            font-size: 16px;
-        }
-
-        .footer-contenido p {
-            color: #b8c9d7;
-
-            font-size: 12px;
-        }
-
-        .footer-final {
-            padding: 15px 0;
-
-            border-top: 1px solid rgba(255,255,255,.12);
-
-            color: #b8c9d7;
-
-            font-size: 12px;
-
-            text-align: center;
-        }
-
-
-        /* =========================================
-           ANIMACIONES
-        ========================================= */
-
-        @keyframes girar {
-            from {
-                transform: rotate(0deg);
-            }
-
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-        @keyframes flotar {
-            0%, 100% {
-                transform: translateY(0);
-            }
-
-            50% {
-                transform: translateY(-7px);
-            }
-        }
-
-        @keyframes pulso {
-            0%, 100% {
-                box-shadow: 0 0 0 0 rgba(214,172,0,.35);
-            }
-
-            50% {
-                box-shadow: 0 0 0 6px rgba(214,172,0,0);
-            }
-        }
-
-        @keyframes aparecer {
-            from {
-                opacity: 0;
-                transform: translateY(15px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-
-        /* =========================================
-           MENÚ RESPONSIVE
-        ========================================= */
-
-        @media (max-width: 1200px) {
-
-            .menu-hamburguesa {
-                display: flex;
-            }
-
-            .nav {
-                display: none;
-
-                position: absolute;
-
-                top: 100%;
-                left: 0;
-
-                width: 100%;
-
-                max-height: 80vh;
-
-                padding: 10px 20px;
-
-                background: var(--azul);
-
-                overflow-y: auto;
-            }
-
-            .nav.abierto {
-                display: block;
-            }
-
-            .nav-lista {
-                flex-direction: column;
-                align-items: stretch;
-
-                gap: 0;
-            }
-
-            .nav-lista > li {
-                border-bottom: 1px solid rgba(255,255,255,.10);
-            }
-
-            .nav-lista > li > a {
-                justify-content: space-between;
-
-                padding: 14px 5px;
-
-                font-size: 13px;
-            }
-
-            .submenu {
-                position: static;
-
-                width: 100%;
-
-                margin-bottom: 10px;
-
-                border-radius: 5px;
-
-                box-shadow: none;
-            }
-
-        }
-
-
-        /* =========================================
-           RESPONSIVE - CELULARES
-        ========================================= */
-
-        @media (max-width: 600px) {
-
-            .header-contenido {
-                min-height: 70px;
-
-                padding: 10px 15px;
-            }
-
-            .header-logo img {
-                width: 45px;
-                height: 45px;
-            }
-
-            .nombre-instituto {
-                font-size: 18px;
-            }
-
-            .nombre-instituto span {
-                font-size: 8px;
-            }
-
-            .pc-seccion {
-                padding: 20px 0;
-            }
-
-            .pc-card {
-                padding: 25px 18px;
-
-                border-radius: 12px;
-            }
-
-            .pc-ilustracion {
-                transform: scale(.85);
-
-                margin-bottom: 0;
-            }
-
-            .pc-card h1 {
-                font-size: 27px;
-            }
-
-            .pc-descripcion {
-                font-size: 14px;
-            }
-
-            .pc-botones {
-                width: 100%;
-            }
-
-            .pc-btn {
-                flex: 1 1 100%;
-            }
-
-            .footer-contenido p {
-                font-size: 11px;
-            }
-
-        }
-
-
-        /* ACCESIBILIDAD */
-
-        @media (prefers-reduced-motion: reduce) {
-
-            html {
-                scroll-behavior: auto;
-            }
-
-            .pc-card,
-            .pc-engranaje,
-            .pc-herramienta,
-            .pc-punto {
-                animation: none;
-            }
-
-            .pc-btn {
-                transition: none;
-            }
-
-            .pc-btn:hover {
-                transform: none;
-            }
-
-        }
-
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 </head>
 
-<body>
+<body class="pagina-mecatronica">
 
-
-<!-- =========================================
-     HEADER INSTITUCIONAL
+    <!-- =========================================
+     01. ENCABEZADO
 ========================================= -->
 
-<header class="header">
+    <header class="header">
 
-    <div class="header-contenido">
+        <div class="header-contenido">
 
-        <!-- LOGO -->
+            <!-- LOGO INSTITUCIONAL -->
 
-        <a href="index.html" class="header-logo">
+            <a href="index.html" class="header-logo">
 
-            <img src="img/logo-solo.png" alt="Logo José Pardo">
+                <img src="img/logo-solo.png" alt="Logo José Pardo">
 
-            <div class="nombre-instituto">
+                <div class="nombre-instituto">
+                    José Pardo
+                    <span>Instituto Superior Tecnológico Público</span>
+                </div>
 
-                José Pardo
+            </a>
 
-                <span>Instituto Superior Tecnológico Público</span>
+            <!-- MENÚ DE NAVEGACIÓN -->
 
-            </div>
+            <nav class="nav" id="navegacion">
 
-        </a>
+                <ul class="nav-lista">
+
+                    <!-- 01. INICIO -->
+
+                    <li>
+                        <a href="index.html">Inicio</a>
+                    </li>
+
+                    <!-- 02. NOSOTROS -->
+
+                    <li class="nav-item-submenu">
+
+                        <a href="#" class="enlace-submenu">
+                            Nosotros ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li><a href="index.html#nosotros">Presentación</a></li>
+
+                            <li><a href="mision.html">Misión, Visión y Valores</a></li>
+
+                            <li><a href="conocenos.html">Reseña histórica</a></li>
+
+                            <li><a href="organizacion.html">Organización Institucional</a></li>
+
+                            <li><a href="plana.html">Plana Jerárquica</a></li>
+
+                            <li><a href="docentes.html">Plana Docente</a></li>
+
+                            <li><a href="local.html">Local Institucional</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <!-- 03. PROGRAMAS DE ESTUDIOS -->
+
+                    <li>
+                        <a href="index.html#carreras">
+                            Programas de Estudios
+                        </a>
+                    </li>
+
+                    <!-- 04. ADMISIÓN Y MATRÍCULA -->
+
+                    <li class="nav-item-submenu">
+
+                        <a href="#" class="enlace-submenu">
+                            Admisión y Matrícula ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li><a href="admision.html">Proceso de Admisión</a></li>
+
+                            <li><a href="matricula.html">Matricula</a></li>
+
+                            <li><a href="becas.html">Becas y Creditos</a></li>
 
 
-        <!-- MENÚ DE NAVEGACIÓN -->
+                        </ul>
 
-        <nav class="nav" id="navegacion">
+                    </li>
 
-            <ul class="nav-lista">
+                    <!-- 05. TRANSPARENCIA -->
 
-                <!-- INICIO -->
+                    <li class="nav-item-submenu">
 
-                <li>
+                        <a href="#" class="enlace-submenu">
+                            Transparencia ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li><a href="convocatorias.html">Convocatorias</a></li>
+
+                            <li><a href="reglamento.html">Reglamento Interno Institucional</a></li>
+
+                            <li><a href="reclamaciones.html">Convenios Institucionales</a></li>
+
+                            <li><a href="licenciamiento.html">Licenciamiento</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <!-- 06. TRÁMITES -->
+
+                    <li class="nav-item-submenu">
+
+                        <a href="#" class="enlace-submenu">
+                            Trámites ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li><a href="mesapartes.html">Mesa de Partes</a></li>
+
+                            <li><a href="tramites.html">Procesos Académicos</a></li>
+
+                            <li><a href="tupa.html">TUPA</a></li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- 08. SERVICIOS -->
+
+                    <li class="nav-item-submenu">
+
+                        <a href="#" class="enlace-submenu">
+                            Servicios ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li><a href="pps.html">Programa de Produccion y Servicios</a></li>
+
+                            <li><a href="biblioteca.html">Biblioteca Virtual</a></li>
+
+                            <li><a href="bolsatrabajo.html">Bolsa de Trabajo</a></li>
+
+                            <li><a href="repositorio.html">Repositorio Institucional</a></li>
+
+                        </ul>
+
+                    </li>
+
+                    <!-- 09. OTRAS PÁGINAS -->
+
+                    <li class="nav-item-submenu">
+
+                        <a href="#" class="enlace-submenu">
+                            Otras Páginas ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li><a href="links.html">Link Institucionales</a></li>
+
+                            <li><a href="comunicados.html">Comunicados</a></li>
+
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+
+
+            </nav>
+
+            <!-- MENÚ RESPONSIVE -->
+
+            <button class="menu-hamburguesa" type="button" aria-label="Abrir menú">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- =========================================
+     02. PORTADA
+========================================= -->
+
+        <section class="ma-hero">
+
+            <div class="contenedor">
+
+                <div class="ma-migas">
+
                     <a href="index.html">Inicio</a>
-                </li>
 
+                    <i class="fa-solid fa-angle-right"></i>
 
-                <!-- NOSOTROS -->
+                    <a href="index.html#carreras">Carreras</a>
 
-                <li class="nav-item-submenu">
+                    <i class="fa-solid fa-angle-right"></i>
 
-                    <a href="#" class="enlace-submenu">
+                    <span>Desarrollo de Sistemas de Información</span>
 
-                        Nosotros
+                </div>
 
-                        <span class="flecha-menu">▾</span>
 
-                    </a>
+                <div class="ma-hero-portada">
 
-                    <ul class="submenu">
+                    <!-- IMÁGENES DEL CARRUSEL -->
 
-                        <li><a href="index.html#nosotros">Presentación</a></li>
+                    <div class="ma-hero-carrusel">
 
-                        <li><a href="mision.html">Misión, Visión y Valores</a></li>
+                        <!-- Imagen 1 -->
 
-                        <li><a href="conocenos.html">Reseña histórica</a></li>
+                        <div class="ma-hero-slide activo">
 
-                        <li><a href="organizacion.html">Organización Institucional</a></li>
-
-                        <li><a href="plana.html">Plana Jerárquica</a></li>
-
-                        <li><a href="docentes.html">Plana Docente</a></li>
-
-                        <li><a href="local.html">Local Institucional</a></li>
-
-                    </ul>
-
-                </li>
-
-
-                <!-- PROGRAMAS DE ESTUDIOS -->
-
-                <li>
-
-                    <a href="index.html#carreras">
-                        Programas de Estudios
-                    </a>
-
-                </li>
-
-
-                <!-- ADMISIÓN Y MATRÍCULA -->
-
-                <li class="nav-item-submenu">
-
-                    <a href="#" class="enlace-submenu">
-
-                        Admisión y Matrícula
-
-                        <span class="flecha-menu">▾</span>
-
-                    </a>
-
-                    <ul class="submenu">
-
-                        <li><a href="admision.html">Proceso de Admisión</a></li>
-
-                        <li><a href="matricula.html">Matrícula</a></li>
-
-                        <li><a href="becas.html">Becas y Créditos</a></li>
-
-                    </ul>
-
-                </li>
-
-
-                <!-- TRANSPARENCIA -->
-
-                <li class="nav-item-submenu">
-
-                    <a href="#" class="enlace-submenu">
-
-                        Transparencia
-
-                        <span class="flecha-menu">▾</span>
-
-                    </a>
-
-                    <ul class="submenu">
-
-                        <li><a href="convocatorias.html">Convocatorias</a></li>
-
-                        <li><a href="reglamento.html">Reglamento Interno Institucional</a></li>
-
-                        <li><a href="reclamaciones.html">Convenios Institucionales</a></li>
-
-                        <li><a href="licenciamiento.html">Licenciamiento</a></li>
-
-                    </ul>
-
-                </li>
-
-
-                <!-- TRÁMITES -->
-
-                <li class="nav-item-submenu">
-
-                    <a href="#" class="enlace-submenu">
-
-                        Trámites
-
-                        <span class="flecha-menu">▾</span>
-
-                    </a>
-
-                    <ul class="submenu">
-
-                        <li><a href="mesapartes.html">Mesa de Partes</a></li>
-
-                        <li><a href="tramites.html">Procesos Académicos</a></li>
-
-                        <li><a href="tupa.html">TUPA</a></li>
-
-                    </ul>
-
-                </li>
-
-
-                <!-- SERVICIOS -->
-
-                <li class="nav-item-submenu">
-
-                    <a href="#" class="enlace-submenu">
-
-                        Servicios
-
-                        <span class="flecha-menu">▾</span>
-
-                    </a>
-
-                    <ul class="submenu">
-
-                        <li><a href="pps.html">Programa de Producción y Servicios</a></li>
-
-                        <li><a href="biblioteca.html">Biblioteca Virtual</a></li>
-
-                        <li><a href="bolsatrabajo.html">Bolsa de Trabajo</a></li>
-
-                        <li><a href="repositorio.html">Repositorio Institucional</a></li>
-
-                    </ul>
-
-                </li>
-
-
-                <!-- OTRAS PÁGINAS -->
-
-                <li class="nav-item-submenu">
-
-                    <a href="#" class="enlace-submenu">
-
-                        Otras Páginas
-
-                        <span class="flecha-menu">▾</span>
-
-                    </a>
-
-                    <ul class="submenu">
-
-                        <li><a href="links.html">Links Institucionales</a></li>
-
-                        <li><a href="comunicados.html">Comunicados</a></li>
-
-                    </ul>
-
-                </li>
-
-            </ul>
-
-        </nav>
-
-
-        <!-- MENÚ RESPONSIVE -->
-
-        <button class="menu-hamburguesa"
-                type="button"
-                aria-label="Abrir menú"
-                aria-controls="navegacion"
-                aria-expanded="false">
-
-            <span></span>
-            <span></span>
-            <span></span>
-
-        </button>
-
-    </div>
-
-</header>
-
-
-<!-- =========================================
-     PÁGINA EN CONSTRUCCIÓN
-========================================= -->
-
-<main class="pc-main">
-
-    <section class="pc-seccion">
-
-        <div class="contenedor">
-
-            <div class="pc-card">
-
-
-                <!-- ILUSTRACIÓN ANIMADA -->
-
-                <div class="pc-ilustracion" aria-hidden="true">
-
-                    <div class="pc-fondo-ilustracion"></div>
-
-                    <div class="pc-engranaje pc-engranaje-uno">
-
-                        <i class="fa-solid fa-gear"></i>
-
-                    </div>
-
-                    <div class="pc-engranaje pc-engranaje-dos">
-
-                        <i class="fa-solid fa-gear"></i>
-
-                    </div>
-
-                    <div class="pc-monitor">
-
-                        <div class="pc-monitor-superior">
-
-                            <span></span>
-                            <span></span>
-                            <span></span>
+                            <img src="img/dsi/BANNER-DSI-1.jpg.jpeg" alt="Mecatrónica Automotriz">
 
                         </div>
 
-                        <div class="pc-monitor-pantalla">
+                        <!-- Imagen 2 -->
 
-                            <i class="fa-solid fa-code"></i>
+                        <div class="ma-hero-slide">
+
+                            <img src="img/dsi/BANNER-DSI-2.jpg.jpeg" alt="Taller de Mecatrónica">
+
+                        </div>
+
+
+                    </div>
+
+                    <!-- CAPA OSCURA -->
+
+                    <div class="ma-hero-overlay"></div>
+
+                    <!-- CONTENIDO FIJO -->
+
+                    <div class="ma-hero-contenido">
+
+                        <span class="ma-hero-etiqueta">
+
+                            <i class="fa-solid fa-gear"></i>
+
+                            PROGRAMA DE ESTUDIOS
+
+                        </span>
+
+                        <h1>
+                            Desarrollo de Sistemas de Información
+                        </h1>
+
+                        <p>
+                            Desarrolla soluciones tecnológicas, domina los lenguajes de programación y 
+                            transforma ideas en sistemas digitales mediante el análisis, diseño y desarrollo 
+                            de aplicaciones. Convierte tu vocación en una carrera que impulsa el futuro tecnológico.
+                        </p>
+
+                        <div class="ma-hero-botones">
+
+                            <a href="#solicitar-info" class="btn btn-primario">
+
+                                Solicitar información
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                            <a href="#plan-estudios" class="btn ma-btn-secundario">
+
+                                <i class="fa-solid fa-book-open"></i>
+
+                                Plan de estudios
+
+                            </a>
 
                         </div>
 
                     </div>
 
-                    <div class="pc-monitor-base"></div>
+                    <!-- FLECHA ANTERIOR -->
 
-                    <div class="pc-herramienta">
+                    <button class="ma-hero-flecha ma-hero-anterior" type="button" aria-label="Imagen anterior">
 
-                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <i class="fa-solid fa-chevron-left"></i>
 
-                    </div>
+                    </button>
 
-                    <div class="pc-barrera"></div>
+                    <!-- FLECHA SIGUIENTE -->
 
-                </div>
+                    <button class="ma-hero-flecha ma-hero-siguiente" type="button" aria-label="Imagen siguiente">
 
+                        <i class="fa-solid fa-chevron-right"></i>
 
-                <!-- ESTADO -->
+                    </button>
 
-                <div class="pc-estado">
+                    <!-- INDICADORES AUTOMÁTICOS -->
 
-                    <span class="pc-punto"></span>
+                    <div class="ma-hero-indicadores"></div>
 
-                    MUY PRONTO
+                    <!-- PAUSAR CARRUSEL -->
 
-                </div>
+                    <button class="ma-hero-pausa" type="button" aria-label="Pausar carrusel">
 
-
-                <!-- TÍTULO -->
-
-                <h1>
-
-                    Página en <span>construcción</span>
-
-                </h1>
-
-                <div class="pc-linea"></div>
-
-
-                <!-- DESCRIPCIÓN -->
-
-                <p class="pc-descripcion">
-
-                    Estamos trabajando para ofrecerte una mejor
-                    experiencia y brindarte información institucional
-                    actualizada, accesible y de calidad.
-
-                </p>
-
-                <p class="pc-mensaje">
-
-                    ¡Pronto estaremos disponibles!
-
-                </p>
-
-
-                <!-- BOTONES -->
-
-                <div class="pc-botones">
-
-                    <a href="index.html"
-                       class="pc-btn pc-btn-principal">
-
-                        <i class="fa-solid fa-house"></i>
-
-                        Volver al inicio
-
-                    </a>
-
-                    <button type="button"
-                            class="pc-btn pc-btn-secundario"
-                            id="pc-regresar">
-
-                        <i class="fa-solid fa-arrow-left"></i>
-
-                        Regresar
+                        <i class="fa-solid fa-pause"></i>
 
                     </button>
 
                 </div>
 
 
-                <!-- NOTA -->
+            </div>
 
-                <div class="pc-nota">
+        </section>
 
-                    <i class="fa-solid fa-circle-info"></i>
+        <!-- =========================================
+     03. INFORMACIÓN GENERAL
+========================================= -->
 
-                    Gracias por tu comprensión.
+        <section class="ma-info">
+
+            <div class="contenedor ma-info-grid">
+
+                <article class="ma-info-card">
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <div>
+                        <span>Duración</span>
+                        <h3>3 años</h3>
+                    </div>
+
+                </article>
+
+                <article class="ma-info-card">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    <div>
+                        <span>Título</span>
+                        <h3>Profesional Técnico</h3>
+                    </div>
+
+                </article>
+
+                <article class="ma-info-card">
+
+                    <i class="fa-solid fa-chalkboard-user"></i>
+
+                    <div>
+                        <span>Modalidad</span>
+                        <h3>Presencial</h3>
+                    </div>
+
+                </article>
+
+                <article class="ma-info-card">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                    <div>
+                        <span>Turnos</span>
+                        <h3>Mañana y Noche</h3>
+                    </div>
+
+                </article>
+
+                <article class="ma-info-card">
+
+                    <i class="fa-solid fa-fire"></i>
+
+                    <div>
+                        <span>Campo laboral</span>
+                        <h3>Desarrollo de software, aplicaciones y sistemas informáticos</h3>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================
+     04. NAVEGACIÓN INTERNA
+========================================= -->
+
+        <nav class="ma-nav-interna" aria-label="Secciones de la carrera">
+
+            <div class="contenedor">
+
+                <a href="#perfil">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    Perfil profesional
+                </a>
+
+                <a href="#campo-laboral">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Campo laboral
+                </a>
+
+                <a href="#modulos">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Módulos
+                </a>
+
+                <a href="#plan-estudios">
+                    <i class="fa-solid fa-book"></i>
+                    Malla curricular
+                </a>
+
+                <a href="#silabus">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    Sílabos
+                </a>
+
+                <a href="#galeria">
+                    <i class="fa-solid fa-images"></i>
+                    Galería
+                </a>
+
+            </div>
+
+        </nav>
+
+        <!-- =========================================
+     05. PERFIL PROFESIONAL
+========================================= -->
+
+        <section class="ma-seccion" id="perfil">
+
+            <div class="contenedor ma-perfil-grid">
+
+                <div class="ma-perfil-imagen ma-reveal">
+
+                    <img src="img/dsi/DSI10.jpg.jpeg" alt="Formación en Mecatrónica Automotriz" loading="lazy">
+
+                </div>
+
+                <div class="ma-perfil-texto ma-reveal">
+
+                    <span class="ma-subtitulo">
+                        PERFIL PROFESIONAL
+                    </span>
+
+                    <h2>
+                        Desarrolla tu futuro con tecnología e innovación.
+                    </h2>
+
+                    <p>
+                        El profesional técnico en Desarrollo de Sistemas de Información está capacitado para analizar,
+                        diseñar, desarrollar, implementar y mantener sistemas informáticos y aplicaciones de software,
+                        aplicando lenguajes de programación, bases de datos, desarrollo web, metodologías de desarrollo
+                        y herramientas tecnológicas, de acuerdo con las necesidades de las organizaciones y las buenas
+                        prácticas de calidad y seguridad informática.
+                    </p>
+
+    
+
+                    <div class="ma-habilidades">
+
+    <div>
+        <i class="fa-solid fa-circle-check"></i>
+        Análisis y diseño de sistemas informáticos
+    </div>
+
+    <div>
+        <i class="fa-solid fa-circle-check"></i>
+        Programación y desarrollo de software
+    </div>
+
+    <div>
+        <i class="fa-solid fa-circle-check"></i>
+        Desarrollo de aplicaciones web y móviles
+    </div>
+
+    <div>
+        <i class="fa-solid fa-circle-check"></i>
+        Diseño y gestión de bases de datos
+    </div>
+
+    <div>
+        <i class="fa-solid fa-circle-check"></i>
+        Implementación y mantenimiento de sistemas
+    </div>
+
+    <div>
+        <i class="fa-solid fa-circle-check"></i>
+        Seguridad informática y calidad de software
+    </div>
+
+</div>
 
                 </div>
 
             </div>
 
-        </div>
-
-    </section>
-
-</main>
+        </section>
 
 
-<!-- =========================================
-     FOOTER INSTITUCIONAL
+
+        <!-- =========================================
+     07. MÓDULOS FORMATIVOS
 ========================================= -->
 
-<footer class="footer">
+        <section class="ma-seccion" id="modulos">
 
-    <div class="contenedor">
+            <div class="contenedor">
 
-        <div class="footer-contenido">
+                <div class="ma-titulo ma-reveal">
 
-            <img src="img/logo-solo.png"
-                 alt="Instituto José Pardo">
+                    <span class="ma-subtitulo">
+                        FORMACIÓN ESPECIALIZADA
+                    </span>
+
+                    <h2>MODULOS FORMATIVOS</h2>
+
+                    <p>
+                        Desarrolla progresivamente tus competencias profesionales.
+                    </p>
+
+                </div>
+
+                <div class="ma-modulos-grid">
+
+    <article class="ma-modulo ma-reveal">
+
+    <span class="ma-modulo-numero">01</span>
+
+    <i class="fa-solid fa-code"></i>
+
+    <h3>Aplicación De Tecnologías Para El Desarrollo De Software</h3>
+
+    <p>
+        Desarrollo de aplicaciones y soluciones informáticas mediante el uso de lenguajes
+        de programación, herramientas de desarrollo, tecnologías web y entornos de
+        programación para crear sistemas que respondan a las necesidades de los usuarios.
+    </p>
+
+</article>
+
+   <article class="ma-modulo ma-reveal">
+
+    <span class="ma-modulo-numero">02</span>
+
+    <i class="fa-solid fa-laptop-code"></i>
+
+    <h3>Construcción De Aplicaciones En Tecnologías De Información</h3>
+
+    <p>
+        Diseño y construcción de aplicaciones informáticas utilizando lenguajes de
+        programación, bases de datos y herramientas tecnológicas, integrando interfaces
+        de usuario, funcionalidades y procesos que permitan desarrollar soluciones
+        eficientes para diferentes necesidades empresariales.
+    </p>
+
+</article>
+
+   <article class="ma-modulo ma-reveal">
+
+    <span class="ma-modulo-numero">03</span>
+
+    <i class="fa-solid fa-laptop-code"></i>
+
+    <h3>Desarrollo de aplicaciones web y móviles</h3>
+
+    <p>
+        Diseño y desarrollo de sitios web y aplicaciones móviles, implementando
+        interfaces dinámicas, funcionalidades interactivas y conexión con bases
+        de datos, utilizando tecnologías modernas para crear soluciones digitales
+        accesibles, funcionales y adaptadas a las necesidades de los usuarios.
+    </p>
+
+</article>
+
+</div>
+
+            </div>
+
+        </section>
+        <!-- =========================================
+     06. CAMPO LABORAL
+========================================= -->
+
+        <section class="ma-seccion ma-fondo-claro" id="campo-laboral">
+
+            <div class="contenedor">
+
+                <div class="ma-titulo ma-reveal">
+
+                    <span class="ma-subtitulo">
+                        OPORTUNIDADES PROFESIONALES
+                    </span>
+
+                    <h2>¿Dónde podrás trabajar?</h2>
+
+                    <p>
+                        Desarrolla tus competencias en diferentes áreas del sector tecnológico,
+                        participando en proyectos de desarrollo de software, sistemas informáticos,
+                        aplicaciones web y móviles, y soluciones digitales para empresas e instituciones.
+                    </p>
+
+                </div>
+
+                <div class="ma-laboral-grid">
+
+    <article class="ma-laboral-card ma-reveal">
+
+    <i class="fa-solid fa-laptop-code"></i>
+
+    <h3>Empresas de desarrollo de software</h3>
+
+    <p>
+        Diseño, programación e implementación
+        de sistemas y soluciones informáticas.
+    </p>
+
+</article>
+
+<article class="ma-laboral-card ma-reveal">
+
+    <i class="fa-solid fa-globe"></i>
+
+    <h3>Empresas de desarrollo web</h3>
+
+    <p>
+        Creación y mantenimiento de páginas web,
+        plataformas digitales y sistemas en línea.
+    </p>
+
+</article>
+
+<article class="ma-laboral-card ma-reveal">
+
+    <i class="fa-solid fa-mobile-screen-button"></i>
+
+    <h3>Desarrollo de aplicaciones móviles</h3>
+
+    <p>
+        Diseño y programación de aplicaciones
+        para dispositivos móviles.
+    </p>
+
+</article>
+
+<article class="ma-laboral-card ma-reveal">
+
+    <i class="fa-solid fa-database"></i>
+
+    <h3>Gestión de bases de datos</h3>
+
+    <p>
+        Administración, organización y mantenimiento
+        de bases de datos y sistemas de información.
+    </p>
+
+</article>
+
+<article class="ma-laboral-card ma-reveal">
+
+    <i class="fa-solid fa-server"></i>
+
+    <h3>Áreas de tecnología e informática</h3>
+
+    <p>
+        Implementación, soporte técnico y mantenimiento
+        de sistemas y plataformas informáticas.
+    </p>
+
+</article>
+
+<article class="ma-laboral-card ma-reveal">
+
+    <i class="fa-solid fa-briefcase"></i>
+
+    <h3>Emprendimiento tecnológico</h3>
+
+    <p>
+        Creación de empresas de desarrollo de software,
+        consultoría informática y servicios digitales.
+    </p>
+
+</article>
+
+</div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- =========================================
+     08. SELECTOR GENERAL Y PLAN DE ESTUDIOS
+
+     IMPORTANTE:
+     Este selector controla los cursos
+     y también la biblioteca de sílabos.
+========================================= -->
+
+        <section class="ma-seccion ma-fondo-claro" id="plan-estudios">
+
+            <div class="contenedor">
+
+                <div class="ma-titulo">
+
+                    <span class="ma-subtitulo">
+                        FORMACIÓN ACADÉMICA
+                    </span>
+
+                    <h2>Plan de estudios y sílabos</h2>
+
+                    <p>
+                        Selecciona tu malla curricular para consultar
+                        los cursos y documentos correspondientes.
+                    </p>
+
+                </div>
+
+                <!-- ÚNICO COMBOBOX DE MALLA -->
+
+                <div class="ma-selector-principal">
+
+                    <div class="ma-selector-icono">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+                    <div class="ma-selector-texto">
+
+                        <h3>Selecciona tu malla curricular</h3>
+
+                        <p>
+                            Los cursos y sílabos se actualizarán automáticamente.
+                        </p>
+
+                    </div>
+
+                    <div class="ma-campo">
+
+                        <label for="selectorMalla">
+                            Plan curricular
+                        </label>
+
+                        <select id="selectorMalla" class="ma-select">
+
+                            <option value="moderna">
+                                Malla curricular moderna
+                            </option>
+
+                           
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <!-- RESUMEN -->
+
+                <div class="ma-resumen-malla">
+
+                    <span id="nombreMalla">
+                        Malla curricular moderna
+                    </span>
+
+                    <span>6 semestres</span>
+
+                    <span id="totalCursos">
+                        28 cursos registrados
+                    </span>
+
+                </div>
+
+                <!-- =====================================
+             MALLA CURRICULAR MODERNA
+
+             data-pdf indica la ruta del sílabo.
+             Si está vacío, aparecerá pendiente.
+        ====================================== -->
+
+                <div class="ma-semestres-grid" data-malla-plan="moderna">
+
+                    <!-- SEMESTRE 1 -->
+
+                    <article class="ma-semestre" data-semestre="1">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">01</span>
+
+                            <h3>Primer semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <li data-pdf="">
+                                Fundamentos de programación
+                            </li>
+
+                            <li data-pdf="">
+                                Modelamiento de base de datos
+                            </li>
+
+                            <li data-pdf="">
+                                Diseño gráfico digital
+                            </li>
+
+                            <li data-pdf="">
+                                Diseño de sitios web
+                            </li>
+
+                            <li data-pdf="">
+                                Matemática aplicada a la programación
+                            </li>
+
+                            <li data-pdf="">
+                                Comunicación Oral
+                            </li>
+
+                            <li data-pdf="">
+                                Aplicaciones de internet
+                            </li>
+                            <li data-pdf="">
+                                Actividad física y deportiva
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- SEMESTRE 2 -->
+
+                    <article class="ma-semestre" data-semestre="2">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">02</span>
+
+                            <h3>Segundo semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <li data-pdf="">
+                                Lenguaje de programación
+                            </li>
+
+                            <li data-pdf="">
+                                Programación orientada a objetos
+                            </li>
+
+                            <li data-pdf="">
+                                Desarrollo de base de datos
+                            </li>
+
+                            <li data-pdf="">
+                                Diseño de sitios web dinámicos
+                            </li>
+
+                            <li data-pdf="">
+                                Estadística aplicada a la programación
+                            </li>
+
+                            <li data-pdf="">
+                                Ofimática
+                            </li>
+                            <li data-pdf="">
+                                Comprensión y redacción de textos
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- SEMESTRE 3 -->
+
+                    <article class="ma-semestre" data-semestre="3">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">03</span>
+
+                            <h3>Tercer semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <li data-pdf="">
+                                Análisis de sistemas de información
+                            </li>
+
+                            <li data-pdf="">
+                                Programación con base de datos
+                            </li>
+
+                            <li data-pdf="">
+                                Aplicaciones empresariales
+                            </li>
+
+                            <li data-pdf="">
+                                Administración de base de datos
+                            </li>
+
+                            <li data-pdf="">
+                                Programación web
+                            </li>
+
+                            <li data-pdf="">
+                                Comunicación Oral de Inglés
+                            </li>
+
+                            <li data-pdf="">
+                                Comportamiento Ético
+                            </li>
+
+                        </ul>
+
+                    </article>
+                    <!-- SEMESTRE 4 -->
+
+                    <article class="ma-semestre" data-semestre="4">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">04</span>
+
+                            <h3>Cuarto semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <li data-pdf="">
+                                Diseño de sistemas de información
+                            </li>
+
+                            <li data-pdf="">
+                                Gestión de servicios TI
+                            </li>
+
+                            <li data-pdf="">
+                                Redes y comunicaciones
+                            </li>
+
+                            <li data-pdf="">
+                                Sistemas operativos
+                            </li>
+
+                            <li data-pdf="">
+                                Comprensión y Redacción en Inglés
+                            </li>
+
+                            <li data-pdf="">
+                                Estrategias para la Resolución de Conflictos
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- SEMESTRE 5 -->
+
+                    <article class="ma-semestre" data-semestre="5">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">05</span>
+
+                            <h3>Quinto semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <li data-pdf="">
+                                Aplicaciones móviles
+                            </li>
+
+                            <li data-pdf="">
+                                Desarrollo de aplicaciones web
+                            </li>
+
+                            <li data-pdf="">
+                                Aplicaciones web empresariales
+                            </li>
+
+                            <li data-pdf="">
+                                Virtualización de servidores
+                            </li>
+
+                            <li data-pdf="">
+                                Inteligencia artificial para negocios
+                            </li>
+
+                            <li data-pdf="">
+                                Fundamentos de Innovación Tecnológica
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                    <!-- SEMESTRE 6 -->
+
+                    <article class="ma-semestre" data-semestre="6">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">06</span>
+
+                            <h3>Sexto semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <li data-pdf="">
+                               Desarrollo de aplicaciones móviles empresariales
+                            </li>
+
+                            <li data-pdf="">
+                                Inteligencia de negocios
+                            </li>
+
+                            <li data-pdf="">
+                                Calidad de software
+                            </li>
+
+                            <li data-pdf="">
+                                Desarrollo de aplicaciones comerciales
+                            </li>
+
+    
+
+                            <li data-pdf="">
+                                Innovación Tecnológica
+                            </li>
+
+                            <li data-pdf="">
+                                Plan de Negocios
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+                <!-- =====================================
+             MALLA CURRICULAR ANTIGUA
+
+             Agrega aquí los cursos oficiales.
+        ====================================== -->
+
+                <div class="ma-semestres-grid" data-malla-plan="antigua" hidden>
+
+                    <!-- SEMESTRE 1 -->
+
+                    <article class="ma-semestre" data-semestre="1">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">01</span>
+
+                            <h3>Primer semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <!-- Aca van los Cursos -->
+
+                        </ul>
+
+                        <p class="ma-pendiente">
+                            Cursos pendientes de registrar.
+                        </p>
+
+                    </article>
+
+                    <!-- SEMESTRE 2 -->
+
+                    <article class="ma-semestre" data-semestre="2">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">02</span>
+
+                            <h3>Segundo semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+                            <!-- Aca van los Cursos -->
+
+
+                        </ul>
+
+                        <p class="ma-pendiente">
+                            Cursos pendientes de registrar.
+                        </p>
+
+                    </article>
+
+                    <!-- SEMESTRE 3 -->
+
+                    <article class="ma-semestre" data-semestre="3">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">03</span>
+
+                            <h3>Tercer semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <!-- Aca van los Cursos -->
+
+                        </ul>
+
+                        <p class="ma-pendiente">
+                            Cursos pendientes de registrar.
+                        </p>
+
+                    </article>
+
+                    <!-- SEMESTRE 4 -->
+
+                    <article class="ma-semestre" data-semestre="4">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">04</span>
+
+                            <h3>Cuarto semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <!-- Aca van los Cursos -->
+
+                        </ul>
+
+                        <p class="ma-pendiente">
+                            Cursos pendientes de registrar.
+                        </p>
+
+                    </article>
+
+                    <!-- SEMESTRE 5 -->
+
+                    <article class="ma-semestre" data-semestre="5">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">05</span>
+
+                            <h3>Quinto semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <!-- Aca van los Cursos -->
+
+                        </ul>
+
+                        <p class="ma-pendiente">
+                            Cursos pendientes de registrar.
+                        </p>
+
+                    </article>
+
+                    <!-- SEMESTRE 6 -->
+
+                    <article class="ma-semestre" data-semestre="6">
+
+                        <div class="ma-semestre-header">
+
+                            <span class="ma-semestre-numero">06</span>
+
+                            <h3>Sexto semestre</h3>
+
+                        </div>
+
+                        <ul class="ma-cursos">
+
+                            <!-- Aca van los Cursos -->
+
+                        </ul>
+
+                        <p class="ma-pendiente">
+                            Cursos pendientes de registrar.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================
+     09. BIBLIOTECA DE SÍLABOS
+
+     Los nombres se obtienen automáticamente
+     de los cursos de la malla seleccionada.
+========================================= -->
+
+        <section class="ma-seccion" id="silabus">
+
+            <div class="contenedor">
+
+                <div class="ma-titulo">
+
+                    <span class="ma-subtitulo">
+                        DOCUMENTACIÓN ACADÉMICA
+                    </span>
+
+                    <h2>Biblioteca de Sílabos</h2>
+
+                    <p>
+                        Consulta los documentos académicos
+                        directamente desde nuestra plataforma.
+                    </p>
+
+                </div>
+
+                <div class="ma-filtros">
+
+                    <!-- MALLA SELECCIONADA -->
+
+                    <div class="ma-campo">
+
+                        <span class="ma-label">
+                            Malla curricular seleccionada
+                        </span>
+
+                        <div class="ma-malla-activa">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            <span id="nombreMallaSilabus">
+                                Malla curricular moderna
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FILTRO POR SEMESTRE -->
+
+                    <div class="ma-campo">
+
+                        <label for="semestreSilabus">
+                            Semestre académico
+                        </label>
+
+                        <select id="semestreSilabus" class="ma-select">
+
+                            <option value="todos">Todos los semestres</option>
+
+                            <option value="1">Primer semestre</option>
+
+                            <option value="2">Segundo semestre</option>
+
+                            <option value="3">Tercer semestre</option>
+
+                            <option value="4">Cuarto semestre</option>
+
+                            <option value="5">Quinto semestre</option>
+
+                            <option value="6">Sexto semestre</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- BUSCADOR -->
+
+                    <div class="ma-campo">
+
+                        <label for="buscarSilabo">
+                            Buscar curso
+                        </label>
+
+                        <input type="search" id="buscarSilabo" class="ma-select"
+                            placeholder="Escribe el nombre del curso...">
+
+                    </div>
+
+                </div>
+
+                <div class="ma-biblioteca">
+
+                    <!-- LISTADO DE SÍLABOS -->
+
+                    <div class="ma-lista-panel">
+
+                        <div class="ma-lista-header">
+
+                            <i class="fa-solid fa-folder-open"></i>
+
+                            <h3>Documentos académicos</h3>
+
+                            <span id="cantidadSilabos">0</span>
+
+                        </div>
+
+                        <div class="ma-lista-silabus" id="listaSilabus">
+
+                        </div>
+
+                    </div>
+
+                    <!-- VISOR PDF -->
+
+                    <div class="ma-visor-pdf">
+
+                        <div class="ma-visor-header">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                            <strong id="tituloPDF">
+                                Visor de documentos
+                            </strong>
+
+                        </div>
+
+                        <div class="ma-visor-controles">
+
+                            <button id="pdfAnterior" type="button" title="Página anterior" aria-label="Página anterior"
+                                disabled>
+
+                                <i class="fa-solid fa-chevron-left"></i>
+
+                            </button>
+
+                            <span id="contadorPDF">0 / 0</span>
+
+                            <button id="pdfSiguiente" type="button" title="Página siguiente"
+                                aria-label="Página siguiente" disabled>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </button>
+
+                            <span class="ma-separador"></span>
+
+                            <button id="zoomMenos" type="button" title="Reducir zoom" aria-label="Reducir zoom"
+                                disabled>
+
+                                <i class="fa-solid fa-minus"></i>
+
+                            </button>
+
+                            <span id="porcentajeZoom">100%</span>
+
+                            <button id="zoomMas" type="button" title="Aumentar zoom" aria-label="Aumentar zoom"
+                                disabled>
+
+                                <i class="fa-solid fa-plus"></i>
+
+                            </button>
+
+                        </div>
+
+                        <div class="ma-visor-contenido" id="contenedorPDF">
+
+                            <div class="ma-visor-mensaje" id="mensajePDF" aria-live="polite">
+
+                                <i class="fa-solid fa-file-pdf"></i>
+
+                                <p id="textoMensajePDF">
+
+                                    Selecciona un sílabo para visualizarlo.
+
+                                </p>
+
+                            </div>
+
+                            <canvas id="pdfCanvas" hidden></canvas>
+
+                        </div>
+
+                        <div class="ma-visor-pie">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                            Documento académico · Consulta en línea
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================================
+     PLANTILLA DE TARJETA DE SÍLABO
+========================================= -->
+
+        <template id="plantillaSilabo">
+
+            <article class="ma-silabo-item">
+
+                <div class="ma-icono-pdf">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                </div>
+
+                <div class="ma-silabo-texto">
+
+                    <h4 class="ma-nombre-curso"></h4>
+
+                    <span class="ma-detalle-curso"></span>
+
+                </div>
+
+                <button class="ma-ver-pdf" type="button">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                </button>
+
+            </article>
+
+        </template>
+
+        <!-- =========================================
+     10. GALERÍA
+========================================= -->
+
+        <section class="ma-seccion ma-fondo-claro" id="galeria">
+
+            <div class="contenedor">
+
+                <div class="ma-titulo ma-reveal">
+
+                    <span class="ma-subtitulo">
+                        EXPERIENCIA ACADÉMICA
+                    </span>
+
+                    <h2>Conoce nuestra carrera</h2>
+
+                    <p>
+                        Descubre nuestros ambientes, proyectos
+                        y experiencias de aprendizaje.
+                    </p>
+
+                </div>
+
+                <div class="ma-galeria-grid">
+
+                    <button class="ma-foto ma-reveal" type="button">
+
+                        <img src="img/dsi/0030 JP.jfif" alt="Experiencia académica 1" loading="lazy">
+
+                        <span>
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+
+                    </button>
+
+                    <button class="ma-foto ma-reveal" type="button">
+
+                        <img src="img/dsi/0031 JP.jfif" alt="Experiencia académica 2" loading="lazy">
+
+                        <span>
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+
+                    </button>
+
+                    <button class="ma-foto ma-reveal" type="button">
+
+                        <img src="img/dsi/0032 JP.jfif" alt="Imagen referencial de la carrera"
+                            loading="lazy">
+
+                        <span>
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+
+                    </button>
+
+                    <button class="ma-foto ma-reveal" type="button">
+
+                        <img src="img/dsi/0033 JP.jfif" alt="Experiencia académica 3" loading="lazy">
+
+                        <span>
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+
+                    </button>
+
+                    <button class="ma-foto ma-reveal" type="button">
+
+                        <img src="img/dsi/0034 JP.jfif" alt="Experiencia académica 4" loading="lazy">
+
+                        <span>
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+
+                    </button>
+
+                    <button class="ma-foto ma-reveal" type="button">
+
+                        <img src="img/dsi/DSI10.jpg.jpeg" alt="Experiencia académica 5" loading="lazy">
+
+                        <span>
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MODAL DE GALERÍA -->
+
+        <dialog class="ma-modal" id="maModal">
+
+            <button class="ma-modal-cerrar" id="maCerrarModal" type="button" aria-label="Cerrar imagen">
+
+                &times;
+
+            </button>
+
+            <img id="maImagenModal" alt="Imagen ampliada">
+
+        </dialog>
+
+        <!-- =========================================
+     11. SOLICITAR INFORMACIÓN
+========================================= -->
+
+        <section class="ma-cta" id="solicitar-info">
+
+            <div class="contenedor">
+
+                <div class="ma-cta-contenido ma-reveal">
+
+                                    <span class="ma-hero-etiqueta">
+                        CONSTRUYE TU FUTURO
+                    </span>
+
+                    <h2>
+                        ¿Quieres estudiar Desarrollo de Sistemas de información?
+                    </h2>
+
+                    <p>
+                        Conoce nuestro proceso de admisión y comienza
+                        tu formación profesional para construir grandes proyectos
+                        y transformar el futuro.
+                    </p>
+
+                    <div class="ma-cta-botones">
+
+                        <a href="Admision.html" class="btn btn-primario">
+
+                            <i class="fa-solid fa-graduation-cap"></i>
+
+                            Conocer admisión
+
+                        </a>
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =========================================
+     12. FOOTER
+========================================= -->
+
+    <footer class="footer" id="contacto">
+
+        <div class="contenedor footer-contenido">
 
             <div>
 
-                <strong>Instituto José Pardo</strong>
+                <a href="index.html" class="header-logo">
+
+                    <img src="img/logo-solo.png" alt="Instituto José Pardo">
+
+                    <div class="nombre-instituto">
+
+                        Instituto José Pardo
+
+                        <span>Educación Superior Tecnológica</span>
+
+                    </div>
+
+                </a>
+
+                <p class="descripcion-footer">
+
+                    Comprometidos con brindar una educación
+                    tecnológica de calidad y formar profesionales
+                    para el futuro.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Enlaces rápidos</h4>
+
+                <a href="index.html">Inicio</a>
+
+                <a href="index.html#nosotros">Nosotros</a>
+
+                <a href="index.html#carreras">Programas de Estudio</a>
+
+                <a href="Admision.html">Admisión</a>
+
+            </div>
+
+            <div>
+
+                <h4>Contacto</h4>
 
                 <p>
-                    Tradición, innovación y excelencia tecnológica.
+                    Av. Miguel Grau 620 - La Victoria,
+                    Lima - Perú
                 </p>
+
+                <p>Teléfono: (01) 6804482</p>
+
+                <p>mesapartes@jpardo.edu.pe</p>
 
             </div>
 
@@ -1476,186 +1705,114 @@
 
         <div class="footer-final">
 
-            © <span id="anio"></span> Instituto José Pardo.
+            © 2026 Instituto José Pardo.
             Todos los derechos reservados.
 
         </div>
 
-    </div>
+    </footer>
 
-</footer>
-
-
-<!-- =========================================
-     JAVASCRIPT INTEGRADO
+    <!-- =========================================
+     13. BOTÓN VOLVER ARRIBA
 ========================================= -->
 
-<script>
+    <button class="btn-volver-arriba" type="button" aria-label="Volver arriba">
 
-    document.addEventListener("DOMContentLoaded", function () {
+        ↑
 
-        const menu = document.querySelector(".menu-hamburguesa");
+    </button>
 
-        const nav = document.querySelector(".nav");
+    <!-- =========================================
+     14. CHATBOT
+========================================= -->
 
-        const enlacesSubmenu =
-            document.querySelectorAll(".enlace-submenu");
+    <button class="chat-lanzador" id="abrirChat" type="button" aria-label="Abrir asistente virtual">
 
+        <i class="fa-solid fa-comments"></i>
 
-        /* CERRAR TODOS LOS SUBMENÚS */
+    </button>
 
-        function cerrarSubmenus() {
+    <section class="chat-panel" id="chatPanel" hidden>
 
-            enlacesSubmenu.forEach(function (enlace) {
+        <div class="chat-header">
 
-                enlace.parentElement.classList.remove("abierto");
+            <div>
 
-                enlace.setAttribute("aria-expanded", "false");
+                <strong>Asistente José Pardo</strong>
 
-            });
+                <p>Información institucional</p>
 
-        }
+            </div>
 
+            <button id="cerrarChat" type="button" aria-label="Cerrar chat">
 
-        /* CERRAR MENÚ RESPONSIVE */
+                &times;
 
-        function cerrarMenu() {
+            </button>
 
-            nav.classList.remove("abierto");
+        </div>
 
-            menu.setAttribute("aria-expanded", "false");
+        <div class="chat-mensajes" id="chatMensajes">
 
-            cerrarSubmenus();
+            <p class="mensaje bot">
 
-        }
+                ¡Hola! Bienvenido al Instituto José Pardo.
+                ¿En qué puedo ayudarte?
 
+            </p>
 
-        /* ABRIR MENÚ RESPONSIVE */
+        </div>
 
-        menu.addEventListener("click", function () {
+        <div class="chat-opciones">
 
-            const abierto = nav.classList.toggle("abierto");
+            <button type="button" data-pregunta="Carreras">
+                Carreras
+            </button>
 
-            menu.setAttribute("aria-expanded", String(abierto));
+            <button type="button" data-pregunta="Admisión">
+                Admisión
+            </button>
 
-            if (!abierto) {
+            <button type="button" data-pregunta="Ubicación">
+                Ubicación
+            </button>
 
-                cerrarSubmenus();
+            <button type="button" data-pregunta="Contacto">
+                Contacto
+            </button>
 
-            }
+        </div>
 
-        });
+        <form id="chatForm">
 
+            <input id="chatEntrada" type="text" placeholder="Escribe tu consulta..." autocomplete="off" required>
 
-        /* ABRIR SUBMENÚS */
+            <button type="submit">
 
-        enlacesSubmenu.forEach(function (enlace) {
+                <i class="fa-solid fa-paper-plane"></i>
 
-            enlace.setAttribute("aria-expanded", "false");
+            </button>
 
-            enlace.addEventListener("click", function (evento) {
+        </form>
 
-                evento.preventDefault();
+        <p class="chat-nota">
+            Asistente de información institucional.
+        </p>
 
-                const submenu = enlace.parentElement;
+    </section>
 
-                const estabaAbierto =
-                    submenu.classList.contains("abierto");
+    <template id="mensajePlantilla">
 
-                cerrarSubmenus();
+        <p class="mensaje"></p>
 
-                if (!estabaAbierto) {
+    </template>
 
-                    submenu.classList.add("abierto");
+    <!-- =========================================
+     15. JAVASCRIPT
+========================================= -->
+    <script src="js/carreras.js?v=2"></script>
 
-                    enlace.setAttribute("aria-expanded", "true");
-
-                }
-
-            });
-
-        });
-
-
-        /* CERRAR AL SELECCIONAR UN ENLACE */
-
-        document.querySelectorAll(
-            ".nav a:not(.enlace-submenu)"
-        ).forEach(function (enlace) {
-
-            enlace.addEventListener("click", cerrarMenu);
-
-        });
-
-
-        /* CERRAR AL HACER CLIC FUERA */
-
-        document.addEventListener("click", function (evento) {
-
-            if (!evento.target.closest(".header")) {
-
-                cerrarMenu();
-
-            }
-
-            if (!evento.target.closest(".nav-item-submenu")) {
-
-                cerrarSubmenus();
-
-            }
-
-        });
-
-
-        /* CERRAR CON ESCAPE */
-
-        document.addEventListener("keydown", function (evento) {
-
-            if (evento.key === "Escape") {
-
-                cerrarMenu();
-
-            }
-
-        });
-
-
-        /* REINICIAR MENÚ AL CAMBIAR RESOLUCIÓN */
-
-        window.matchMedia("(max-width: 1200px)")
-            .addEventListener("change", cerrarMenu);
-
-
-        /* BOTÓN REGRESAR */
-
-        document.getElementById("pc-regresar")
-            .addEventListener("click", function () {
-
-                if (
-                    document.referrer &&
-                    new URL(document.referrer).origin === location.origin &&
-                    history.length > 1
-                ) {
-
-                    history.back();
-
-                } else {
-
-                    window.location.href = "index.html";
-
-                }
-
-            });
-
-
-        /* AÑO AUTOMÁTICO DEL FOOTER */
-
-        document.getElementById("anio").textContent =
-            new Date().getFullYear();
-
-    });
-
-</script>
+    <script src="chatbot/chatbot.js"></script>
 
 </body>
 
